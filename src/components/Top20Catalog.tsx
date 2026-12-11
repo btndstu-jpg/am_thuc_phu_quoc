@@ -94,8 +94,8 @@ export function Top20Catalog({
             </h1>
             <p className="text-sm sm:text-base text-[#516B73] leading-relaxed">
               {lang === 'vi'
-                ? 'Phân loại theo Bar & Café, Nhà hàng và Quán ăn địa phương để chọn điểm dừng chân nhanh chóng.'
-                : 'Browse by Bar & Café, Restaurants, and Local Eateries to pick the right table effortlessly.'}
+                ? 'Phân loại theo Bar & cà-phê, Nhà hàng và Quán ăn địa phương để chọn điểm dừng chân nhanh chóng.'
+                : 'Browse by Bar & cà-phê, Restaurants, and Local Eateries to pick the right table effortlessly.'}
             </p>
           </div>
 

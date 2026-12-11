@@ -872,7 +872,7 @@ export const CULINARY_PLACES: CulinaryPlace[] = [
   },
   {
     id: 'sunset-story-ganh-dau',
-    name: 'Nhà hàng & Café Sunset Story',
+    name: 'Nhà hàng & cà-phê Sunset Story',
     shortName: 'Sunset Story Gành Dầu',
     category: 'hai-san',
     zone: 'bac-dao',

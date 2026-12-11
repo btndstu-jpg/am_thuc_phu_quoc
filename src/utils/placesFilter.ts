@@ -64,8 +64,8 @@ export const SUBFOLDER_ITEMS: SubfolderMeta[] = [
   },
   {
     id: 'bar-cafe',
-    labelVi: 'Bar & Café',
-    labelEn: 'Bar & Café',
+    labelVi: 'Bar & cà-phê',
+    labelEn: 'Bar & cà-phê',
   },
   {
     id: 'nha-hang',

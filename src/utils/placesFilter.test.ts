@@ -29,7 +29,7 @@ test('FOLDER_ITEMS contains exact 4 requested folders without Hanh trinh and lea
 test('SUBFOLDER_ITEMS matches the 4 requested subfolders and partitions all culinary places cleanly', () => {
   assert.deepEqual(
     SUBFOLDER_ITEMS.map((s) => s.labelVi),
-    ['Tất cả địa điểm', 'Bar & Café', 'Nhà hàng', 'Quán ăn địa phương']
+    ['Tất cả địa điểm', 'Bar & cà-phê', 'Nhà hàng', 'Quán ăn địa phương']
   );
 
   const barCafe = filterPlaces(CULINARY_PLACES, { subfolder: 'bar-cafe' });
