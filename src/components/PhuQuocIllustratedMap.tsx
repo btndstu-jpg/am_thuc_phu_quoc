@@ -252,11 +252,6 @@ export function PhuQuocIllustratedMap({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
           <div>
-            <p className="text-xs font-bold text-[#E1674C] mb-1.5">
-              {lang === 'vi'
-                ? 'Bản đồ OpenStreetMap · Kéo thả & Phóng to'
-                : 'OpenStreetMap Island Map · Drag & Zoom'}
-            </p>
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#141718] tracking-tight">
               {lang === 'vi' ? (
                 <>
