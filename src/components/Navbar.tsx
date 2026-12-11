@@ -1,21 +1,14 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { Menu, X } from 'lucide-react';
-import { AppLang, FOLDER_ITEMS, FolderId } from '../utils/placesFilter';
+import { FOLDER_ITEMS, FolderId } from '../utils/placesFilter';
 
 interface NavbarProps {
   activeFolder: FolderId;
-  lang: AppLang;
   onSelectFolder: (folder: FolderId) => void;
-  onToggleLang: () => void;
 }
 
-export function Navbar({
-  activeFolder,
-  lang,
-  onSelectFolder,
-  onToggleLang,
-}: NavbarProps) {
+export function Navbar({ activeFolder, onSelectFolder }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const handleSelect = (id: FolderId) => {
@@ -29,28 +22,17 @@ export function Navbar({
         <button
           type="button"
           onClick={() => handleSelect('ban-do-am-thuc')}
-          className="text-base sm:text-lg font-extrabold tracking-tight text-[#141718] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#E1674C] rounded-sm"
+          className="text-base sm:text-lg font-extrabold tracking-tight text-[#E1674C] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#E1674C] rounded-sm"
         >
-          {lang === 'vi' ? (
-            <>
-              <span className="text-[#141718]">Ẩm Thực</span>{' '}
-              <span className="text-[#E1674C]">Phú Quốc</span>
-            </>
-          ) : (
-            <>
-              <span className="text-[#141718]">Phú Quốc</span>{' '}
-              <span className="text-[#E1674C]">Culinary</span>
-            </>
-          )}
+          Ẩm thực Phú Quốc
         </button>
 
         <nav
-          aria-label={lang === 'vi' ? 'Danh mục thư mục' : 'Folder navigation'}
+          aria-label="Danh mục thư mục"
           className="hidden md:flex items-center gap-7 text-sm font-semibold"
         >
           {FOLDER_ITEMS.map((item) => {
             const isActive = activeFolder === item.id;
-            const label = lang === 'vi' ? item.labelVi : item.labelEn;
             return (
               <button
                 key={item.id}
@@ -63,36 +45,21 @@ export function Navbar({
                     : 'text-[#516B73] border-transparent hover:text-[#162E35] hover:border-[#E1674C]/45'
                 }`}
               >
-                {label}
+                {item.labelVi}
               </button>
             );
           })}
         </nav>
 
-        <div className="flex items-center gap-2 shrink-0">
-          <button
-            type="button"
-            onClick={onToggleLang}
-            aria-label={
-              lang === 'vi' ? 'Switch language to English' : 'Chuyển sang tiếng Việt'
-            }
-            className="inline-flex items-center gap-1 px-3.5 py-1.5 text-xs font-bold rounded-xl bg-white border border-[#162E35]/15 hover:border-[#E1674C] text-[#162E35] transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E1674C]"
-          >
-            <span className={lang === 'vi' ? 'text-[#E1674C]' : 'text-[#516B73]'}>VI</span>
-            <span className="text-[#516B73]/60">/</span>
-            <span className={lang === 'en' ? 'text-[#E1674C]' : 'text-[#516B73]'}>EN</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => setMobileOpen((prev) => !prev)}
-            aria-label={mobileOpen ? 'Đóng menu' : 'Mở menu điều hướng'}
-            aria-expanded={mobileOpen}
-            className="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl text-[#162E35] hover:bg-white transition-colors cursor-pointer"
-          >
-            {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={() => setMobileOpen((prev) => !prev)}
+          aria-label={mobileOpen ? 'Đóng menu' : 'Mở menu điều hướng'}
+          aria-expanded={mobileOpen}
+          className="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl text-[#162E35] hover:bg-white transition-colors cursor-pointer shrink-0"
+        >
+          {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+        </button>
       </div>
 
       <AnimatePresence>
@@ -108,7 +75,6 @@ export function Navbar({
             <div className="flex flex-col divide-y divide-[#162E35]/8">
               {FOLDER_ITEMS.map((item) => {
                 const isActive = activeFolder === item.id;
-                const label = lang === 'vi' ? item.labelVi : item.labelEn;
                 return (
                   <button
                     key={item.id}
@@ -121,7 +87,7 @@ export function Navbar({
                         : 'font-semibold text-[#162E35] hover:text-[#E1674C]'
                     }`}
                   >
-                    {label}
+                    {item.labelVi}
                   </button>
                 );
               })}

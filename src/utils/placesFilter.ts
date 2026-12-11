@@ -89,6 +89,14 @@ const BAR_CAFE_IDS = new Set([
   '40six-beach-haus',
   'sunshine-restaurant-coffee',
   'panorama-san-ga-cafe',
+  'the-gangs-sunset-town',
+  'draft-beer-sunset-town',
+  'lucia-phu-quoc-sunset-town',
+  'sun-bavaria-gastropub',
+  'gion-bar-sunset-town',
+  'eric-kayser-sunset-town',
+  'sunset-tiger-tea-sunset-town',
+  'cafe-runam-sunset-town',
 ]);
 
 const RESTAURANT_IDS = new Set([
@@ -106,6 +114,14 @@ const RESTAURANT_IDS = new Set([
   'mango-buffet-hon-thom',
   'coconut-garden-hon-thom',
   'slice-of-paradise-hon-thom',
+  'lagoon-bbq-sunset-town',
+  'green-tree-buffet-sunset-town',
+  'yushima-japanese-sunset-town',
+  'sorrento-restaurant-bar-sunset-town',
+  'nha-be-thuan-kieu-2',
+  'nha-hang-bien-xanh-ham-ninh',
+  'nha-hang-kim-cuong-ham-ninh',
+  'long-beach-resort-restaurant',
 ]);
 
 /**
@@ -152,6 +168,17 @@ const LOCAL_CUISINE_IDS = new Set([
   'com-nieu-ba-mien-grand-world',
   'cho-que-hon-thom',
   'nha-hang-bien-phuc-ngan',
+  'tau-hu-di-tu-sunset-town',
+  'nha-be-thuan-kieu-2',
+  'nha-be-be-ghe-ham-ninh',
+  'son-trang-quan-ham-ninh',
+  'nha-be-tinh-bien-ham-ninh',
+  'nha-hang-bien-xanh-ham-ninh',
+  'be-ha-quyen-ham-ninh',
+  'nha-hang-kim-cuong-ham-ninh',
+  'quan-my-lan-bai-sao',
+  'paradiso-bai-sao',
+  'quan-bai-sao',
 ]);
 
 /**
@@ -309,6 +336,102 @@ export function getAdjacentSpotlightIndex(
 ): number {
   if (total <= 0) return 0;
   return (((current + delta) % total) + total) % total;
+}
+
+export type EditorialCardVariant = 'featured' | 'editorial' | 'compact';
+
+export interface EditorialCardLayout {
+  variant: EditorialCardVariant;
+  colSpanClass: string;
+  mirrored: boolean;
+}
+
+/**
+ * Allocates alternating Featured (12-col), Editorial (6-col), and Compact (4-col)
+ * travel-magazine spreads across a 12-column desktop / 6-column tablet grid without orphan gaps.
+ */
+export function getEditorialCardLayout(
+  index: number,
+  total: number
+): EditorialCardLayout {
+  const safeTotal = Math.max(total, 1);
+  const fullCycles = Math.floor(safeTotal / 6);
+  const cycleLimit = fullCycles * 6;
+
+  if (index < cycleLimit) {
+    const pos = index % 6;
+    if (pos === 0) {
+      return {
+        variant: 'featured',
+        colSpanClass: 'md:col-span-6 lg:col-span-12',
+        mirrored: Math.floor(index / 6) % 2 === 1,
+      };
+    }
+    if (pos === 1 || pos === 2) {
+      return {
+        variant: 'editorial',
+        colSpanClass: 'md:col-span-6 lg:col-span-6',
+        mirrored: pos === 2,
+      };
+    }
+    return {
+      variant: 'compact',
+      colSpanClass: 'md:col-span-2 lg:col-span-4',
+      mirrored: false,
+    };
+  }
+
+  const rem = safeTotal - cycleLimit;
+  const remPos = index - cycleLimit;
+
+  if (rem === 1) {
+    return {
+      variant: 'featured',
+      colSpanClass: 'md:col-span-6 lg:col-span-12',
+      mirrored: true,
+    };
+  }
+  if (rem === 2) {
+    return {
+      variant: 'editorial',
+      colSpanClass: 'md:col-span-6 lg:col-span-6',
+      mirrored: remPos === 1,
+    };
+  }
+  if (rem === 3) {
+    return {
+      variant: 'compact',
+      colSpanClass: 'md:col-span-2 lg:col-span-4',
+      mirrored: false,
+    };
+  }
+  if (rem === 4) {
+    if (remPos === 0) {
+      return {
+        variant: 'featured',
+        colSpanClass: 'md:col-span-6 lg:col-span-12',
+        mirrored: true,
+      };
+    }
+    return {
+      variant: 'compact',
+      colSpanClass: 'md:col-span-2 lg:col-span-4',
+      mirrored: false,
+    };
+  }
+  // rem === 5: 2 Editorial (6+6=12) + 3 Compact (4+4+4=12)
+  if (remPos < 2) {
+    return {
+      variant: 'editorial',
+      colSpanClass: 'md:col-span-6 lg:col-span-6',
+      mirrored: remPos === 1,
+    };
+  }
+  return {
+    variant: 'compact',
+    colSpanClass: 'md:col-span-2 lg:col-span-4',
+    mirrored: false,
+  };
 }
 
 /**

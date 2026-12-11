@@ -57,12 +57,12 @@ const ZONE_CAMERAS: Record<IslandZone, CameraState> = {
     return { cx: p.x, cy: p.y, zoom: 4.2 };
   })(),
   'duong-to': (() => {
-    const p = projectLatLngToSvg(10.181, 103.968);
-    return { cx: p.x, cy: p.y, zoom: 3.1 };
+    const p = projectLatLngToSvg(10.180, 104.008);
+    return { cx: p.x, cy: p.y, zoom: 2.35 };
   })(),
   'nam-dao': (() => {
-    const p = projectLatLngToSvg(9.985, 104.013);
-    return { cx: p.x, cy: p.y, zoom: 2.25 };
+    const p = projectLatLngToSvg(10.002, 104.016);
+    return { cx: p.x, cy: p.y, zoom: 2.05 };
   })(),
 };
 
@@ -146,10 +146,10 @@ export function PhuQuocIllustratedMap({
       return { place, x: pt.x, y: pt.y };
     });
 
-    const minDist = camera.zoom >= 4.0 ? 13 : Math.max(13, 30 * markerScale);
+    const minDist = camera.zoom >= 4.0 ? 12.5 : Math.max(12.5, 28 * markerScale);
     const adjusted = base.map((item) => ({ ...item }));
 
-    for (let iter = 0; iter < 32; iter++) {
+    for (let iter = 0; iter < 40; iter++) {
       for (let i = 0; i < adjusted.length; i++) {
         for (let j = i + 1; j < adjusted.length; j++) {
           const dx = adjusted[j].x - adjusted[i].x;
@@ -203,7 +203,7 @@ export function PhuQuocIllustratedMap({
     setCamera((prev) => ({
       cx: p.x,
       cy: p.y,
-      zoom: Math.max(prev.zoom, place.zone === 'duong-dong' ? 3.8 : 2.3),
+      zoom: Math.max(prev.zoom, place.zone === 'duong-dong' ? 4.1 : 3.2),
     }));
   };
 

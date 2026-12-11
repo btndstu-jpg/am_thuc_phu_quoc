@@ -103,7 +103,7 @@ export function Top20Catalog({
             <div className="relative flex-1 sm:w-48 min-w-[170px]">
               <Search className="w-4 h-4 text-[#516B73] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
               <input
-                type="search"
+                type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder={

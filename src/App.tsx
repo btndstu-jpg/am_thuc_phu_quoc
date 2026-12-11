@@ -6,11 +6,7 @@ import { PhuQuocIllustratedMap } from './components/PhuQuocIllustratedMap';
 import { Top20Catalog } from './components/Top20Catalog';
 import { PhotoGallery } from './components/PhotoGallery';
 import { PlaceDetailModal } from './components/PlaceDetailModal';
-import {
-  AppLang,
-  FolderId,
-  resolveFolderId,
-} from './utils/placesFilter';
+import { FolderId, resolveFolderId } from './utils/placesFilter';
 
 export default function App() {
   const [activeFolder, setActiveFolder] = useState<FolderId>(() =>
@@ -18,7 +14,6 @@ export default function App() {
       ? resolveFolderId(window.location.hash)
       : 'ban-do-am-thuc'
   );
-  const [lang, setLang] = useState<AppLang>('vi');
   const [selectedPlace, setSelectedPlace] = useState<CulinaryPlace | null>(null);
   const [focusedPlace, setFocusedPlace] = useState<CulinaryPlace | null>(null);
 
@@ -43,15 +38,13 @@ export default function App() {
     <div className="min-h-screen bg-white text-[#162E35] flex flex-col">
       <Navbar
         activeFolder={activeFolder}
-        lang={lang}
         onSelectFolder={handleSelectFolder}
-        onToggleLang={() => setLang((prev) => (prev === 'vi' ? 'en' : 'vi'))}
       />
 
       <main className="flex-1">
         {activeFolder === 'am-thuc-ban-dia' && (
           <LocalCuisineFolder
-            lang={lang}
+            lang="vi"
             onJumpToMap={() => handleSelectFolder('ban-do-am-thuc')}
             onJumpToCatalog={() => handleSelectFolder('quan-ngon-quan-dep')}
             onSelectPlace={setSelectedPlace}
@@ -61,7 +54,7 @@ export default function App() {
 
         {activeFolder === 'quan-ngon-quan-dep' && (
           <Top20Catalog
-            lang={lang}
+            lang="vi"
             onSelectPlace={setSelectedPlace}
             onFocusOnMap={handleFocusOnMap}
           />
@@ -69,7 +62,7 @@ export default function App() {
 
         {activeFolder === 'ban-do-am-thuc' && (
           <PhuQuocIllustratedMap
-            lang={lang}
+            lang="vi"
             focusedPlace={focusedPlace}
             onOpenDetail={setSelectedPlace}
           />
@@ -77,7 +70,7 @@ export default function App() {
 
         {activeFolder === 'thu-vien-anh' && (
           <PhotoGallery
-            lang={lang}
+            lang="vi"
             onSelectPlace={setSelectedPlace}
             onFocusOnMap={handleFocusOnMap}
           />
@@ -85,7 +78,7 @@ export default function App() {
       </main>
 
       <PlaceDetailModal
-        lang={lang}
+        lang="vi"
         place={selectedPlace}
         onClose={() => setSelectedPlace(null)}
         onFocusOnMap={handleFocusOnMap}

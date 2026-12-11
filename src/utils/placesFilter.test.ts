@@ -9,6 +9,7 @@ import {
   filterPlaces,
   getAdjacentSpotlightIndex,
   getBentoSlot,
+  getEditorialCardLayout,
   getGreatAndScenicPlaces,
   getLocalCuisinePlaces,
   getPlaceSubfolder,
@@ -142,12 +143,22 @@ test('getAdjacentSpotlightIndex wraps cleanly across bounds', () => {
   assert.equal(getAdjacentSpotlightIndex(2, 1, 0), 0);
 });
 
-test('Vinpearl North Island and Hòn Thơm places are added cleanly without duplicates across subfolders', () => {
+test('Vinpearl, Hòn Thơm, Sunset Town, Hàm Ninh, and Bãi Sao places are added cleanly without duplicates', () => {
   const uniqueIds = new Set(CULINARY_PLACES.map((p) => p.id));
   const uniqueNames = new Set(CULINARY_PLACES.map((p) => p.name.toLowerCase()));
   assert.equal(uniqueIds.size, CULINARY_PLACES.length);
   assert.equal(uniqueNames.size, CULINARY_PLACES.length);
-  assert.equal(CULINARY_PLACES.length, 38);
+  assert.equal(CULINARY_PLACES.length, 64);
+
+  // Ensure Kungfu Noodle and Draft Beer each appear strictly once (deduplicated across articles)
+  assert.equal(
+    CULINARY_PLACES.filter((p) => p.name.toLowerCase().includes('kungfu')).length,
+    1
+  );
+  assert.equal(
+    CULINARY_PLACES.filter((p) => p.name.toLowerCase().includes('draft beer')).length,
+    1
+  );
 
   const barCafe = filterPlaces(CULINARY_PLACES, { subfolder: 'bar-cafe' });
   const restaurants = filterPlaces(CULINARY_PLACES, { subfolder: 'nha-hang' });
@@ -156,21 +167,56 @@ test('Vinpearl North Island and Hòn Thơm places are added cleanly without dupl
   assert.ok(barCafe.some((p) => p.id === 'sunset-story-ganh-dau'));
   assert.ok(barCafe.some((p) => p.id === '40six-beach-haus'));
   assert.ok(barCafe.some((p) => p.id === 'panorama-san-ga-cafe'));
+  assert.ok(barCafe.some((p) => p.id === 'sun-bavaria-gastropub'));
+  assert.ok(barCafe.some((p) => p.id === 'cafe-runam-sunset-town'));
+  assert.ok(barCafe.some((p) => p.id === 'eric-kayser-sunset-town'));
+  assert.ok(barCafe.some((p) => p.id === 'the-gangs-sunset-town'));
 
   assert.ok(restaurants.some((p) => p.id === 'taras-vinpearl-phu-quoc'));
-  assert.ok(restaurants.some((p) => p.id === 'seashell-nemo-vinpearl'));
-  assert.ok(restaurants.some((p) => p.id === 'almaz-phu-quoc'));
-  assert.ok(restaurants.some((p) => p.id === 'mango-buffet-hon-thom'));
-  assert.ok(restaurants.some((p) => p.id === 'slice-of-paradise-hon-thom'));
+  assert.ok(restaurants.some((p) => p.id === 'lagoon-bbq-sunset-town'));
+  assert.ok(restaurants.some((p) => p.id === 'sorrento-restaurant-bar-sunset-town'));
+  assert.ok(restaurants.some((p) => p.id === 'nha-be-thuan-kieu-2'));
+  assert.ok(restaurants.some((p) => p.id === 'nha-hang-bien-xanh-ham-ninh'));
+  assert.ok(restaurants.some((p) => p.id === 'long-beach-resort-restaurant'));
 
-  assert.ok(localEateries.some((p) => p.id === 'com-nieu-ba-mien-grand-world'));
-  assert.ok(localEateries.some((p) => p.id === 'cho-dem-grand-world'));
-  assert.ok(localEateries.some((p) => p.id === 'nha-hang-bien-phuc-ngan'));
-  assert.ok(localEateries.some((p) => p.id === 'cho-que-hon-thom'));
-  assert.ok(localEateries.some((p) => p.id === 'sun-buns-hon-thom'));
+  assert.ok(localEateries.some((p) => p.id === 'kungfu-noodle-sunset-town'));
+  assert.ok(localEateries.some((p) => p.id === 'tau-hu-di-tu-sunset-town'));
+  assert.ok(localEateries.some((p) => p.id === 'nha-be-be-ghe-ham-ninh'));
+  assert.ok(localEateries.some((p) => p.id === 'quan-my-lan-bai-sao'));
+  assert.ok(localEateries.some((p) => p.id === 'paradiso-bai-sao'));
+  assert.ok(localEateries.some((p) => p.id === 'quan-bai-sao'));
+  assert.ok(localEateries.some((p) => p.id === 'quan-ai-si-bungalow-bai-sao'));
 
   const localCuisine = getLocalCuisinePlaces(CULINARY_PLACES);
-  assert.ok(localCuisine.some((p) => p.id === 'com-nieu-ba-mien-grand-world'));
-  assert.ok(localCuisine.some((p) => p.id === 'cho-que-hon-thom'));
-  assert.ok(localCuisine.some((p) => p.id === 'nha-hang-bien-phuc-ngan'));
+  assert.ok(localCuisine.some((p) => p.id === 'nha-be-thuan-kieu-2'));
+  assert.ok(localCuisine.some((p) => p.id === 'quan-my-lan-bai-sao'));
+  assert.ok(localCuisine.some((p) => p.id === 'tau-hu-di-tu-sunset-town'));
+});
+
+test('getEditorialCardLayout alternates Featured, Editorial, and Compact cards in complete 12-col rows', () => {
+  const spanValue = (colSpanClass: string) => {
+    const match = colSpanClass.match(/lg:col-span-(\d+)/);
+    return match ? Number(match[1]) : 0;
+  };
+
+  for (const total of [1, 2, 3, 4, 5, 6, 12, 22]) {
+    const layouts = Array.from({ length: total }, (_, idx) =>
+      getEditorialCardLayout(idx, total)
+    );
+    const sum = layouts.reduce((acc, item) => acc + spanValue(item.colSpanClass), 0);
+    assert.equal(sum % 12, 0, `Total ${total} must fill exact 12-column rows`);
+  }
+
+  // For 22 items, verify all 3 archetypes appear in rhythm
+  const twentyTwo = Array.from({ length: 22 }, (_, idx) =>
+    getEditorialCardLayout(idx, 22)
+  );
+  assert.equal(twentyTwo[0].variant, 'featured');
+  assert.equal(twentyTwo[1].variant, 'editorial');
+  assert.equal(twentyTwo[2].variant, 'editorial');
+  assert.equal(twentyTwo[3].variant, 'compact');
+  assert.equal(twentyTwo[4].variant, 'compact');
+  assert.equal(twentyTwo[5].variant, 'compact');
+  assert.equal(twentyTwo[18].variant, 'featured');
+  assert.equal(twentyTwo[21].variant, 'compact');
 });
