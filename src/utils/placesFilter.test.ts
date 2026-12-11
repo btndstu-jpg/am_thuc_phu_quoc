@@ -1,0 +1,143 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { CULINARY_PLACES } from '../data/phuQuocData';
+import {
+  BENTO_LEADING_LIMIT,
+  FOLDER_ITEMS,
+  SUBFOLDER_ITEMS,
+  buildGalleryPhotos,
+  filterPlaces,
+  getAdjacentSpotlightIndex,
+  getBentoSlot,
+  getGreatAndScenicPlaces,
+  getLocalCuisinePlaces,
+  getPlaceSubfolder,
+  resolveFolderId,
+  splitBentoAndSpotlight,
+} from './placesFilter';
+
+test('FOLDER_ITEMS contains exact 4 requested folders without Hanh trinh', () => {
+  assert.equal(FOLDER_ITEMS.length, 4);
+  assert.deepEqual(
+    FOLDER_ITEMS.map((f) => f.labelVi),
+    ['Ẩm thực bản địa', 'Quán ngon, quán đẹp', 'Bản đồ ẩm thực', 'Thư viện ảnh']
+  );
+  assert.ok(!FOLDER_ITEMS.some((f) => f.labelVi.includes('Hành trình')));
+});
+
+test('SUBFOLDER_ITEMS matches the 4 requested subfolders and partitions all culinary places cleanly', () => {
+  assert.deepEqual(
+    SUBFOLDER_ITEMS.map((s) => s.labelVi),
+    ['Tất cả địa điểm', 'Bar & Café', 'Nhà hàng', 'Quán ăn địa phương']
+  );
+
+  const barCafe = filterPlaces(CULINARY_PLACES, { subfolder: 'bar-cafe' });
+  const restaurants = filterPlaces(CULINARY_PLACES, { subfolder: 'nha-hang' });
+  const localEateries = filterPlaces(CULINARY_PLACES, { subfolder: 'quan-an-dia-phuong' });
+
+  assert.ok(barCafe.some((p) => p.id === 'chuon-chuon-bistro'));
+  assert.ok(barCafe.some((p) => p.id === 'on-the-rocks'));
+  assert.ok(restaurants.some((p) => p.id === 'quan-ra-khoi'));
+  assert.ok(restaurants.some((p) => p.id === 'nha-hang-xin-chao'));
+  assert.ok(localEateries.some((p) => p.id === 'bun-quay-kien-xay'));
+  assert.ok(localEateries.some((p) => p.id === 'bun-ken-ut-luom'));
+
+  assert.equal(
+    barCafe.length + restaurants.length + localEateries.length,
+    CULINARY_PLACES.length
+  );
+  assert.equal(getPlaceSubfolder(CULINARY_PLACES[0]), 'quan-an-dia-phuong');
+});
+
+test('filterPlaces filters by category, zone, and Vietnamese search query', () => {
+  const dacSanDuongDong = filterPlaces(CULINARY_PLACES, {
+    category: 'dac-san',
+    zone: 'duong-dong',
+  });
+  assert.ok(dacSanDuongDong.length >= 4);
+  for (const p of dacSanDuongDong) {
+    assert.equal(p.category, 'dac-san');
+    assert.equal(p.zone, 'duong-dong');
+  }
+
+  const bunQuay = filterPlaces(CULINARY_PLACES, { query: 'bún quậy' });
+  assert.ok(bunQuay.some((p) => p.id === 'bun-quay-kien-xay'));
+
+  const bachDang = filterPlaces(CULINARY_PLACES, { query: 'Bạch Đằng' });
+  assert.ok(bachDang.length >= 1);
+});
+
+test('getLocalCuisinePlaces returns authentic Phú Quốc specialties', () => {
+  const local = getLocalCuisinePlaces(CULINARY_PLACES);
+  assert.ok(local.some((p) => p.id === 'bun-quay-kien-xay'));
+  assert.ok(local.some((p) => p.id === 'bun-ken-ut-luom'));
+  assert.ok(local.some((p) => p.id === 'hu-tieu-muc-tu-huong'));
+  assert.ok(local.some((p) => p.id === 'banh-canh-ghe-quoc-anh'));
+});
+
+test('getGreatAndScenicPlaces orders ranked top spots before unranked night hubs', () => {
+  const ordered = getGreatAndScenicPlaces(CULINARY_PLACES);
+  assert.equal(ordered[0].id, 'bun-quay-kien-xay');
+  assert.equal(ordered.length, CULINARY_PLACES.length);
+});
+
+test('buildGalleryPhotos returns deduplicated images and supports category filter', () => {
+  const allPhotos = buildGalleryPhotos(CULINARY_PLACES, 'all');
+  const uniqueUrls = new Set(allPhotos.map((item) => item.src));
+  assert.equal(allPhotos.length, uniqueUrls.size);
+  assert.ok(allPhotos.length > 20);
+
+  const bistroPhotos = buildGalleryPhotos(CULINARY_PLACES, 'bistro-au');
+  assert.ok(bistroPhotos.length >= 5);
+  for (const photo of bistroPhotos) {
+    assert.equal(photo.category, 'bistro-au');
+  }
+});
+
+test('resolveFolderId falls back safely to am-thuc-ban-dia', () => {
+  assert.equal(resolveFolderId('#ban-do-am-thuc'), 'ban-do-am-thuc');
+  assert.equal(resolveFolderId('thu-vien-anh'), 'thu-vien-anh');
+  assert.equal(resolveFolderId('hanh-trinh'), 'am-thuc-ban-dia');
+  assert.equal(resolveFolderId(undefined), 'am-thuc-ban-dia');
+});
+
+test('getBentoSlot produces balanced magazine spreads for full and partial groups', () => {
+  // 5-item spread: hero, compact, compact, wide, wide
+  assert.equal(getBentoSlot(0, 5).variant, 'hero');
+  assert.equal(getBentoSlot(1, 5).variant, 'compact');
+  assert.equal(getBentoSlot(2, 5).variant, 'compact');
+  assert.equal(getBentoSlot(3, 5).variant, 'wide');
+  assert.equal(getBentoSlot(4, 5).variant, 'wide');
+
+  // Remainders
+  assert.equal(getBentoSlot(0, 1).variant, 'full');
+  assert.equal(getBentoSlot(1, 2).variant, 'wide');
+  assert.equal(getBentoSlot(2, 3).variant, 'standard');
+  assert.equal(getBentoSlot(3, 4).variant, 'wide');
+  assert.equal(getBentoSlot(7, 8).variant, 'standard');
+});
+
+test('splitBentoAndSpotlight keeps first 2 Bento layouts (5 spots) and sends remaining to Spotlight', () => {
+  const ordered = getGreatAndScenicPlaces(CULINARY_PLACES);
+  const { bentoPlaces, spotlightPlaces } = splitBentoAndSpotlight(ordered);
+  assert.equal(bentoPlaces.length, BENTO_LEADING_LIMIT);
+  assert.equal(spotlightPlaces.length, ordered.length - BENTO_LEADING_LIMIT);
+  assert.equal(spotlightPlaces[0].id, ordered[5].id);
+
+  const fiveOnly = splitBentoAndSpotlight(ordered.slice(0, 5));
+  assert.equal(fiveOnly.bentoPlaces.length, 5);
+  assert.equal(fiveOnly.spotlightPlaces.length, 0);
+
+  const eightRestaurants = filterPlaces(ordered, { subfolder: 'nha-hang' });
+  const restSplit = splitBentoAndSpotlight(eightRestaurants);
+  assert.equal(restSplit.bentoPlaces.length, 5);
+  assert.equal(restSplit.spotlightPlaces.length, 3);
+});
+
+test('getAdjacentSpotlightIndex wraps cleanly across bounds', () => {
+  assert.equal(getAdjacentSpotlightIndex(0, 1, 18), 1);
+  assert.equal(getAdjacentSpotlightIndex(0, -1, 18), 17);
+  assert.equal(getAdjacentSpotlightIndex(17, 1, 18), 0);
+  assert.equal(getAdjacentSpotlightIndex(0, 1, 1), 0);
+  assert.equal(getAdjacentSpotlightIndex(2, 1, 0), 0);
+});

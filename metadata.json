@@ -1,0 +1,8 @@
+{
+  "name": "Remix Ẩm Thực Phú Quốc — Hành Trình Vị Giác Đảo Ngọc",
+  "description": "Khám phá bản đồ ẩm thực Phú Quốc tương tác từ OpenStreetMap, tuyển tập Top 20 quán ăn ngon và thiên đường ẩm thực đêm đảo Ngọc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
