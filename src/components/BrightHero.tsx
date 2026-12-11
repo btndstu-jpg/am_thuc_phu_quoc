@@ -31,7 +31,7 @@ export function BrightHero({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           <div className="lg:col-span-6">
             <p className="text-xs sm:text-sm font-semibold text-[#516B73] mb-3">
-              <span className="text-[#42AE85] font-bold">
+              <span className="text-[#E1674C] font-bold">
                 {lang === 'vi' ? 'Đảo Ngọc Phú Quốc' : 'Phú Quốc Pearl Island'}
               </span>
               <span aria-hidden="true" className="mx-2">·</span>
@@ -42,29 +42,29 @@ export function BrightHero({
               </span>
             </p>
 
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-[#162E35] leading-[1.12] tracking-tight mb-4">
+            <h1 className="text-3xl sm:text-5xl font-extrabold text-[#141718] leading-[1.12] tracking-tight mb-4">
               {lang === 'vi' ? (
                 <>
-                  Tinh hoa <span className="text-[#42AE85]">Ẩm thực bản địa</span> Phú Quốc
+                  Ẩm thực <span className="text-[#E1674C]">bản địa</span>
                 </>
               ) : (
                 <>
-                  Authentic <span className="text-[#42AE85]">Local Cuisine</span> of Phú Quốc
+                  Local <span className="text-[#E1674C]">Cuisine</span>
                 </>
               )}
             </h1>
 
             <p className="text-sm sm:text-base text-[#516B73] leading-relaxed max-w-xl mb-6">
               {lang === 'vi'
-                ? 'Từ tô bún quậy sợi tươi ép tại chỗ, bún kèn cá nhồng cốt dừa đến hủ tiếu mực, gỏi cá trích và nhịp sống làng chài đảo Ngọc.'
-                : 'Explore freshly pressed bún quậy, coconut-infused bún kèn, squid noodle soup, herring salad, and coastal fishing village kitchens.'}
+                ? 'Ẩm thực Phú Quốc hấp dẫn du khách bởi những món ăn mang đậm hương vị biển đảo, từ bún quậy với sợi bún tươi ép tại chỗ, bún kèn cá nhồng béo thơm vị cốt dừa đến hủ tiếu mực, gỏi cá trích. Mỗi món ăn không chỉ mang hương vị riêng mà còn góp phần tạo nên bản sắc ẩm thực đặc trưng, gắn liền với đời sống của người dân làng chài trên đảo Ngọc.'
+                : 'Phú Quốc cuisine captivates travelers with authentic island-sea flavors, from bún quậy with freshly pressed noodles and creamy coconut bún kèn to squid noodle soup and fresh herring salad. Each dish carries its own distinct taste and shapes a signature culinary heritage woven into fishing-village life across the Pearl Island.'}
             </p>
 
             <div className="flex flex-wrap items-center gap-3 mb-6">
               <button
                 type="button"
                 onClick={onJumpToMap}
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#42AE85] hover:bg-[#359671] text-white font-bold text-sm transition-colors cursor-pointer whitespace-nowrap"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#E1674C] hover:bg-[#cc553b] text-white font-bold text-sm transition-colors cursor-pointer whitespace-nowrap"
               >
                 <Compass className="w-4 h-4 shrink-0" />
                 <span>{lang === 'vi' ? 'Mở bản đồ ẩm thực' : 'Open food map'}</span>
@@ -73,7 +73,7 @@ export function BrightHero({
               <button
                 type="button"
                 onClick={onJumpToCatalog}
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#F4FAF8] hover:bg-[#E4F4EE] text-[#162E35] font-bold text-sm transition-colors cursor-pointer whitespace-nowrap"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#FFF5F2] hover:bg-[#FDE9E3] text-[#162E35] font-bold text-sm transition-colors cursor-pointer whitespace-nowrap"
               >
                 <span>{lang === 'vi' ? 'Xem quán ngon, quán đẹp' : 'Browse top spots'}</span>
                 <ArrowRight className="w-4 h-4 shrink-0" />
@@ -83,7 +83,11 @@ export function BrightHero({
             <p className="text-xs font-medium text-[#516B73] flex flex-wrap items-center gap-x-2.5 gap-y-1">
               <span>{lang === 'vi' ? '4 đặc sản trứ danh' : '4 signature dishes'}</span>
               <span aria-hidden="true">·</span>
-              <span>{lang === 'vi' ? '20 quán tuyển chọn' : '20 curated eateries'}</span>
+              <span>
+                {lang === 'vi'
+                  ? `${CULINARY_PLACES.length} điểm tuyển chọn`
+                  : `${CULINARY_PLACES.length} curated spots`}
+              </span>
               <span aria-hidden="true">·</span>
               <span>{lang === 'vi' ? 'Bản đồ OpenStreetMap' : 'OpenStreetMap island view'}</span>
             </p>
@@ -108,7 +112,7 @@ export function BrightHero({
               <div className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div className="min-w-0">
                   <p className="text-xs text-[#516B73] mb-0.5">
-                    <span className="font-bold text-[#42AE85]">
+                    <span className="font-bold text-[#E1674C]">
                       {lang === 'vi' ? 'Đặc sản #1' : 'Local #1'}
                     </span>
                     {' · '}
@@ -125,7 +129,7 @@ export function BrightHero({
                   <button
                     type="button"
                     onClick={() => onFocusOnMap(featured)}
-                    className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#F4FAF8] hover:bg-[#E4F4EE] text-xs font-bold text-[#24A4D3] transition-colors cursor-pointer whitespace-nowrap"
+                    className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#FFF5F2] hover:bg-[#FDE9E3] text-xs font-bold text-[#E1674C] transition-colors cursor-pointer whitespace-nowrap"
                   >
                     <MapPin className="w-3.5 h-3.5" />
                     <span>{lang === 'vi' ? 'Định vị' : 'Map'}</span>
@@ -133,7 +137,7 @@ export function BrightHero({
                   <button
                     type="button"
                     onClick={() => onSelectPlace(featured)}
-                    className="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-[#162E35] hover:bg-[#23454E] text-white text-xs font-bold transition-colors cursor-pointer whitespace-nowrap"
+                    className="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-[#162E35] hover:bg-[#E1674C] text-white text-xs font-bold transition-colors cursor-pointer whitespace-nowrap"
                   >
                     <span>{lang === 'vi' ? 'Chi tiết' : 'Details'}</span>
                     <ArrowRight className="w-3.5 h-3.5" />

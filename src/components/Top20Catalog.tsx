@@ -81,10 +81,16 @@ export function Top20Catalog({
                 ? `Đặc khu Phú Quốc · ${filtered.length} địa điểm phù hợp`
                 : `Phú Quốc Island · ${filtered.length} curated places`}
             </p>
-            <h1 className="text-2xl sm:text-4xl font-extrabold text-[#162E35] leading-tight tracking-tight mb-2">
-              {lang === 'vi'
-                ? 'Quán ngon, quán đẹp Phú Quốc'
-                : 'Great Eats & Scenic Spots in Phú Quốc'}
+            <h1 className="text-2xl sm:text-4xl font-extrabold text-[#141718] leading-tight tracking-tight mb-2">
+              {lang === 'vi' ? (
+                <>
+                  Quán ngon, <span className="text-[#E1674C]">quán đẹp</span> Phú Quốc
+                </>
+              ) : (
+                <>
+                  Great Eats & <span className="text-[#E1674C]">Scenic Spots</span> in Phú Quốc
+                </>
+              )}
             </h1>
             <p className="text-sm sm:text-base text-[#516B73] leading-relaxed">
               {lang === 'vi'
@@ -108,7 +114,7 @@ export function Top20Catalog({
                     ? 'Tìm kiếm quán ngon Phú Quốc'
                     : 'Search Phú Quốc restaurants'
                 }
-                className="w-full pl-10 pr-8 py-2 text-sm bg-white border border-[#162E35]/14 rounded-xl text-[#162E35] placeholder:text-[#516B73]/70 focus:outline-none focus:border-[#42AE85] focus:ring-2 focus:ring-[#42AE85]/20 transition-all"
+                className="w-full pl-10 pr-8 py-2 text-sm bg-white border border-[#162E35]/14 rounded-xl text-[#162E35] placeholder:text-[#516B73]/70 focus:outline-none focus:border-[#E1674C] focus:ring-2 focus:ring-[#E1674C]/20 transition-all"
               />
               {query && (
                 <button
@@ -137,7 +143,7 @@ export function Top20Catalog({
                 onClick={() => setViewMode('showcase')}
                 className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
                   viewMode === 'showcase'
-                    ? 'bg-[#42AE85] text-white'
+                    ? 'bg-[#E1674C] text-white'
                     : 'text-[#516B73] hover:text-[#162E35]'
                 }`}
               >
@@ -149,7 +155,7 @@ export function Top20Catalog({
                 onClick={() => setViewMode('list')}
                 className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
                   viewMode === 'list'
-                    ? 'bg-[#42AE85] text-white'
+                    ? 'bg-[#E1674C] text-white'
                     : 'text-[#516B73] hover:text-[#162E35]'
                 }`}
               >
@@ -197,7 +203,7 @@ export function Top20Catalog({
               id="catalog-zone-select"
               value={activeZone}
               onChange={(e) => setActiveZone(e.target.value as IslandZone | 'all')}
-              className="text-xs font-bold bg-white border border-[#162E35]/14 rounded-xl px-3 py-2 text-[#162E35] focus:outline-none focus:border-[#42AE85] cursor-pointer"
+              className="text-xs font-bold bg-white border border-[#162E35]/14 rounded-xl px-3 py-2 text-[#162E35] focus:outline-none focus:border-[#E1674C] cursor-pointer"
             >
               <option value="all">{lang === 'vi' ? 'Toàn đảo Phú Quốc' : 'All Phú Quốc'}</option>
               <option value="duong-dong">{ZONES['duong-dong'].label}</option>
@@ -226,7 +232,7 @@ export function Top20Catalog({
                 setActiveSubfolder('all');
                 setActiveZone('all');
               }}
-              className="px-5 py-2.5 rounded-xl bg-[#42AE85] text-white text-sm font-bold hover:bg-[#359671] transition-colors cursor-pointer"
+              className="px-5 py-2.5 rounded-xl bg-[#E1674C] text-white text-sm font-bold hover:bg-[#cc553b] transition-colors cursor-pointer"
             >
               {lang === 'vi' ? 'Xem tất cả địa điểm' : 'Show all places'}
             </button>
@@ -251,7 +257,7 @@ export function Top20Catalog({
                 return (
                   <article
                     key={place.id}
-                    className={`group bg-white rounded-2xl border border-[#162E35]/10 hover:border-[#42AE85]/50 overflow-hidden grid grid-cols-1 sm:grid-cols-12 transition-colors ${colSpanClass}`}
+                    className={`group bg-white rounded-2xl border border-[#162E35]/10 hover:border-[#E1674C]/50 overflow-hidden grid grid-cols-1 sm:grid-cols-12 transition-colors ${colSpanClass}`}
                   >
                     <button
                       type="button"
@@ -285,7 +291,7 @@ export function Top20Catalog({
                           onClick={() => onSelectPlace(place)}
                           className="text-left cursor-pointer"
                         >
-                          <h2 className="text-lg sm:text-xl font-extrabold text-[#162E35] group-hover:text-[#42AE85] transition-colors leading-snug mb-2">
+                          <h2 className="text-lg sm:text-xl font-extrabold text-[#162E35] group-hover:text-[#E1674C] transition-colors leading-snug mb-2">
                             {place.name}
                           </h2>
                         </button>
@@ -304,7 +310,7 @@ export function Top20Catalog({
                         <button
                           type="button"
                           onClick={() => onFocusOnMap(place)}
-                          className="inline-flex items-center gap-1.5 text-xs font-bold text-[#24A4D3] hover:text-[#162E35] transition-colors cursor-pointer whitespace-nowrap"
+                          className="inline-flex items-center gap-1.5 text-xs font-bold text-[#E1674C] hover:text-[#162E35] transition-colors cursor-pointer whitespace-nowrap"
                         >
                           <MapPin className="w-3.5 h-3.5 shrink-0" />
                           <span>{lang === 'vi' ? 'Xem trên bản đồ' : 'View on map'}</span>
@@ -313,7 +319,7 @@ export function Top20Catalog({
                         <button
                           type="button"
                           onClick={() => onSelectPlace(place)}
-                          className="inline-flex items-center gap-0.5 text-xs font-extrabold text-[#162E35] hover:text-[#42AE85] transition-colors cursor-pointer whitespace-nowrap"
+                          className="inline-flex items-center gap-0.5 text-xs font-extrabold text-[#162E35] hover:text-[#E1674C] transition-colors cursor-pointer whitespace-nowrap"
                         >
                           <span>{lang === 'vi' ? 'Chi tiết' : 'Details'}</span>
                           <ArrowUpRight className="w-3.5 h-3.5" />
@@ -328,7 +334,7 @@ export function Top20Catalog({
               return (
                 <article
                   key={place.id}
-                  className={`group bg-white rounded-2xl border border-[#162E35]/10 hover:border-[#42AE85]/50 overflow-hidden flex flex-col transition-colors ${colSpanClass}`}
+                  className={`group bg-white rounded-2xl border border-[#162E35]/10 hover:border-[#E1674C]/50 overflow-hidden flex flex-col transition-colors ${colSpanClass}`}
                 >
                   <button
                     type="button"
@@ -367,7 +373,7 @@ export function Top20Catalog({
                         className="text-left cursor-pointer"
                       >
                         <h2
-                          className={`font-extrabold text-[#162E35] group-hover:text-[#42AE85] transition-colors leading-snug mb-2 ${
+                          className={`font-extrabold text-[#162E35] group-hover:text-[#E1674C] transition-colors leading-snug mb-2 ${
                             isHero ? 'text-xl sm:text-2xl' : 'text-base sm:text-lg'
                           }`}
                         >
@@ -391,7 +397,7 @@ export function Top20Catalog({
                           </span>
                           {place.hours && (
                             <span className="inline-flex items-center gap-1 tabular-nums">
-                              <Clock className="w-3.5 h-3.5 text-[#24A4D3] shrink-0" />
+                              <Clock className="w-3.5 h-3.5 text-[#E1674C] shrink-0" />
                               {place.hours}
                             </span>
                           )}
@@ -403,7 +409,7 @@ export function Top20Catalog({
                       <button
                         type="button"
                         onClick={() => onFocusOnMap(place)}
-                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#24A4D3] hover:text-[#162E35] transition-colors cursor-pointer whitespace-nowrap"
+                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#E1674C] hover:text-[#162E35] transition-colors cursor-pointer whitespace-nowrap"
                       >
                         <MapPin className="w-3.5 h-3.5 shrink-0" />
                         <span>{lang === 'vi' ? 'Xem trên bản đồ' : 'View on map'}</span>
@@ -413,7 +419,7 @@ export function Top20Catalog({
                         type="button"
                         onClick={() => onSelectPlace(place)}
                         aria-label={`${lang === 'vi' ? 'Xem chi tiết' : 'Details'} ${place.name}`}
-                        className="inline-flex items-center gap-0.5 text-xs font-extrabold text-[#162E35] hover:text-[#42AE85] transition-colors cursor-pointer whitespace-nowrap"
+                        className="inline-flex items-center gap-0.5 text-xs font-extrabold text-[#162E35] hover:text-[#E1674C] transition-colors cursor-pointer whitespace-nowrap"
                       >
                         <span>{lang === 'vi' ? 'Chi tiết' : 'Details'}</span>
                         <ArrowUpRight className="w-3.5 h-3.5" />
@@ -450,7 +456,7 @@ export function Top20Catalog({
               return (
                 <div
                   key={place.id}
-                  className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center gap-4 hover:bg-[#F8FBFA] transition-colors"
+                  className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center gap-4 hover:bg-[#FFF9F7] transition-colors"
                 >
                   <div className="flex items-center gap-3.5 flex-1 min-w-0">
                     <span
@@ -477,7 +483,7 @@ export function Top20Catalog({
                         onClick={() => onSelectPlace(place)}
                         className="text-left cursor-pointer"
                       >
-                        <h2 className="text-sm sm:text-base font-extrabold text-[#162E35] hover:text-[#42AE85] transition-colors truncate">
+                        <h2 className="text-sm sm:text-base font-extrabold text-[#162E35] hover:text-[#E1674C] transition-colors truncate">
                           {place.name}
                         </h2>
                       </button>
@@ -493,7 +499,7 @@ export function Top20Catalog({
                     <button
                       type="button"
                       onClick={() => onFocusOnMap(place)}
-                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-bold text-[#24A4D3] bg-[#24A4D3]/10 hover:bg-[#24A4D3]/20 transition-colors cursor-pointer whitespace-nowrap"
+                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-bold text-[#E1674C] bg-[#FFF5F2] hover:bg-[#FDE9E3] transition-colors cursor-pointer whitespace-nowrap"
                     >
                       <MapPin className="w-3.5 h-3.5" />
                       <span>{lang === 'vi' ? 'Bản đồ' : 'Map'}</span>
@@ -501,7 +507,7 @@ export function Top20Catalog({
                     <button
                       type="button"
                       onClick={() => onSelectPlace(place)}
-                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-bold bg-[#F4FAF8] hover:bg-[#E4F4EE] text-[#162E35] transition-colors cursor-pointer whitespace-nowrap"
+                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-bold bg-[#FAF8F2] hover:bg-[#FDE9E3] text-[#162E35] transition-colors cursor-pointer whitespace-nowrap"
                     >
                       <span>{lang === 'vi' ? 'Chi tiết' : 'Details'}</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />

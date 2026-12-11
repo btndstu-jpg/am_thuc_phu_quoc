@@ -61,8 +61,8 @@ const ZONE_CAMERAS: Record<IslandZone, CameraState> = {
     return { cx: p.x, cy: p.y, zoom: 3.1 };
   })(),
   'nam-dao': (() => {
-    const p = projectLatLngToSvg(10.015, 104.01);
-    return { cx: p.x, cy: p.y, zoom: 3.0 };
+    const p = projectLatLngToSvg(9.985, 104.013);
+    return { cx: p.x, cy: p.y, zoom: 2.25 };
   })(),
 };
 
@@ -138,19 +138,18 @@ export function PhuQuocIllustratedMap({
     [selectedZone, selectedCategory]
   );
 
+  const markerScale = 1 / Math.pow(camera.zoom, 0.72);
+
   const projectedPlaces = useMemo(() => {
     const base = filteredPlaces.map((place) => {
       const pt = projectLatLngToSvg(place.lat, place.lng);
       return { place, x: pt.x, y: pt.y };
     });
 
-    if (camera.zoom >= 2.8) return base;
-
-    const spreadFactor = Math.max(0, (2.8 - camera.zoom) / 1.8);
-    const minDist = 17 * spreadFactor;
+    const minDist = camera.zoom >= 4.0 ? 13 : Math.max(13, 30 * markerScale);
     const adjusted = base.map((item) => ({ ...item }));
 
-    for (let iter = 0; iter < 12; iter++) {
+    for (let iter = 0; iter < 32; iter++) {
       for (let i = 0; i < adjusted.length; i++) {
         for (let j = i + 1; j < adjusted.length; j++) {
           const dx = adjusted[j].x - adjusted[i].x;
@@ -169,7 +168,7 @@ export function PhuQuocIllustratedMap({
       }
     }
     return adjusted;
-  }, [filteredPlaces, camera.zoom]);
+  }, [filteredPlaces, camera.zoom, markerScale]);
 
   const viewBox = useMemo(() => {
     const vw = OSM_MAP_VIEWBOX.width / camera.zoom;
@@ -179,11 +178,16 @@ export function PhuQuocIllustratedMap({
     return `${minX.toFixed(1)} ${minY.toFixed(1)} ${vw.toFixed(1)} ${vh.toFixed(1)}`;
   }, [camera]);
 
-  const markerScale = 1 / Math.pow(camera.zoom, 0.72);
-
   const handleZoneSelect = (zone: IslandZone | 'all') => {
     setSelectedZone(zone);
     setCamera(zone === 'all' ? DEFAULT_CAMERA : ZONE_CAMERAS[zone]);
+    const nextPlaces = filterPlaces(CULINARY_PLACES, {
+      zone,
+      category: selectedCategory,
+    });
+    if (nextPlaces.length > 0 && !nextPlaces.some((p) => p.id === activePlace.id)) {
+      setActivePlace(nextPlaces[0]);
+    }
   };
 
   const handleZoomStep = (delta: number) => {
@@ -248,13 +252,21 @@ export function PhuQuocIllustratedMap({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
           <div>
-            <p className="text-xs font-bold text-[#24A4D3] mb-1.5">
+            <p className="text-xs font-bold text-[#E1674C] mb-1.5">
               {lang === 'vi'
                 ? 'Bản đồ OpenStreetMap · Kéo thả & Phóng to'
                 : 'OpenStreetMap Island Map · Drag & Zoom'}
             </p>
-            <h1 className="text-2xl sm:text-4xl font-extrabold text-[#162E35] tracking-tight">
-              {lang === 'vi' ? 'Bản đồ Ẩm thực Phú Quốc' : 'Phú Quốc Culinary Map'}
+            <h1 className="text-2xl sm:text-4xl font-extrabold text-[#141718] tracking-tight">
+              {lang === 'vi' ? (
+                <>
+                  Bản đồ <span className="text-[#E1674C]">Ẩm thực</span> Phú Quốc
+                </>
+              ) : (
+                <>
+                  Phú Quốc <span className="text-[#E1674C]">Culinary</span> Map
+                </>
+              )}
             </h1>
           </div>
 
@@ -264,12 +276,12 @@ export function PhuQuocIllustratedMap({
               onClick={() => setShowRoads((v) => !v)}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border transition-colors cursor-pointer whitespace-nowrap ${
                 showRoads
-                  ? 'bg-[#F4FAF8] text-[#162E35] border-[#42AE85]/40'
+                  ? 'bg-[#FFF5F2] text-[#162E35] border-[#E1674C]/40'
                   : 'bg-white text-[#516B73] border-[#162E35]/12'
               }`}
             >
               {showRoads ? (
-                <Eye className="w-3.5 h-3.5 text-[#42AE85]" />
+                <Eye className="w-3.5 h-3.5 text-[#E1674C]" />
               ) : (
                 <EyeOff className="w-3.5 h-3.5" />
               )}
@@ -281,11 +293,11 @@ export function PhuQuocIllustratedMap({
               onClick={() => setShowLabels((v) => !v)}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border transition-colors cursor-pointer whitespace-nowrap ${
                 showLabels
-                  ? 'bg-[#F4FAF8] text-[#162E35] border-[#42AE85]/40'
+                  ? 'bg-[#FFF5F2] text-[#162E35] border-[#E1674C]/40'
                   : 'bg-white text-[#516B73] border-[#162E35]/12'
               }`}
             >
-              <Compass className="w-3.5 h-3.5 text-[#42AE85]" />
+              <Compass className="w-3.5 h-3.5 text-[#E1674C]" />
               <span>{lang === 'vi' ? 'Địa danh' : 'Labels'}</span>
             </button>
           </div>
@@ -299,8 +311,8 @@ export function PhuQuocIllustratedMap({
               onClick={() => handleZoneSelect('all')}
               className={`px-3.5 py-2 rounded-xl text-xs font-bold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                 selectedZone === 'all'
-                  ? 'bg-[#162E35] text-white'
-                  : 'bg-[#F4FAF8] text-[#162E35] hover:bg-[#E4F4EE]'
+                  ? 'bg-[#E1674C] text-white'
+                  : 'bg-[#FAF8F2] text-[#162E35] hover:bg-[#FDE9E3]'
               }`}
             >
               {lang === 'vi' ? 'Toàn Đảo' : 'All Island'} ({CULINARY_PLACES.length})
@@ -315,8 +327,8 @@ export function PhuQuocIllustratedMap({
                   onClick={() => handleZoneSelect(zId)}
                   className={`px-3.5 py-2 rounded-xl text-xs font-bold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                     selectedZone === zId
-                      ? 'bg-[#24A4D3] text-white'
-                      : 'bg-[#F4FAF8] text-[#162E35] hover:bg-[#E4F4EE]'
+                      ? 'bg-[#E1674C] text-white'
+                      : 'bg-[#FAF8F2] text-[#162E35] hover:bg-[#FDE9E3]'
                   }`}
                 >
                   {zone.label} ({count})
@@ -333,7 +345,7 @@ export function PhuQuocIllustratedMap({
               id="map-category-select"
               value={selectedCategory}
               onChange={(e) => setSelectedCategory(e.target.value as CulinaryCategory | 'all')}
-              className="text-xs font-bold bg-[#F4FAF8] border border-[#162E35]/12 rounded-xl px-3 py-2 text-[#162E35] focus:outline-none focus:border-[#42AE85] cursor-pointer"
+              className="text-xs font-bold bg-[#FAF8F2] border border-[#162E35]/12 rounded-xl px-3 py-2 text-[#162E35] focus:outline-none focus:border-[#E1674C] cursor-pointer"
             >
               <option value="all">{lang === 'vi' ? 'Tất cả hương vị' : 'All cuisines'}</option>
               {(Object.keys(CATEGORIES) as CulinaryCategory[]).map((catId) => (
@@ -534,83 +546,92 @@ export function PhuQuocIllustratedMap({
                 </g>
               )}
 
-              {/* Culinary Pins */}
+              {/* Culinary Pins (stable DOM order so hover/focus never cancels clicks) */}
               <g>
-                {[...projectedPlaces]
-                  .sort((a, b) => {
-                    const aRank =
-                      a.place.id === activePlace.id ? 2 : a.place.id === hoveredId ? 1 : 0;
-                    const bRank =
-                      b.place.id === activePlace.id ? 2 : b.place.id === hoveredId ? 1 : 0;
-                    return aRank - bRank;
-                  })
-                  .map(({ place, x, y }) => {
-                    const cat = CATEGORIES[place.category];
-                    const isActive = activePlace.id === place.id;
-                    const isHovered = hoveredId === place.id;
-                    const r = (isActive ? 15.5 : isHovered ? 14 : 12) * markerScale;
-                    const label = place.rank ? String(place.rank) : '★';
+                {projectedPlaces.map(({ place, x, y }) => {
+                  const cat = CATEGORIES[place.category];
+                  const isActive = activePlace.id === place.id;
+                  const isHovered = hoveredId === place.id;
+                  const r = (isActive ? 15.5 : isHovered ? 14 : 12) * markerScale;
+                  const label = place.rank ? String(place.rank) : '★';
 
+                  return (
+                    <g
+                      key={place.id}
+                      data-pin="true"
+                      transform={`translate(${x}, ${y})`}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        handleSelectPlace(place);
+                      }}
+                      onMouseEnter={() => setHoveredId(place.id)}
+                      onMouseLeave={() => setHoveredId(null)}
+                      style={{ cursor: 'pointer', outline: 'none' }}
+                      className="outline-none focus:outline-none"
+                      role="button"
+                      tabIndex={0}
+                      aria-label={`${place.name} - ${cat.shortLabel}`}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          handleSelectPlace(place);
+                        }
+                      }}
+                    >
+                      {isActive && (
+                        <circle
+                          r={r + 5.5 * markerScale}
+                          fill={cat.color}
+                          fillOpacity="0.24"
+                        />
+                      )}
+
+                      <circle
+                        r={r}
+                        fill={cat.color}
+                        stroke={isActive ? '#141718' : '#FFFFFF'}
+                        strokeWidth={(isActive ? 2.6 : 2.2) * markerScale}
+                      />
+
+                      <text
+                        textAnchor="middle"
+                        dominantBaseline="central"
+                        fontSize={(isActive ? 11 : 9.5) * markerScale}
+                        fontWeight={800}
+                        fill={cat.textOnColor}
+                        pointerEvents="none"
+                      >
+                        {label}
+                      </text>
+                    </g>
+                  );
+                })}
+              </g>
+
+              {/* Floating Pin Labels Layer (non-interactive overlay) */}
+              <g pointerEvents="none">
+                {projectedPlaces
+                  .filter(({ place }) => place.id === activePlace.id || place.id === hoveredId)
+                  .map(({ place, x, y }) => {
+                    const isActive = activePlace.id === place.id;
+                    const r = (isActive ? 15.5 : 14) * markerScale;
                     return (
                       <g
-                        key={place.id}
-                        data-pin="true"
-                        transform={`translate(${x}, ${y})`}
-                        onClick={() => handleSelectPlace(place)}
-                        onMouseEnter={() => setHoveredId(place.id)}
-                        onMouseLeave={() => setHoveredId(null)}
-                        style={{ cursor: 'pointer' }}
-                        role="button"
-                        tabIndex={0}
-                        aria-label={`${place.name} - ${cat.shortLabel}`}
-                        onKeyDown={(e) => {
-                          if (e.key === 'Enter' || e.key === ' ') {
-                            e.preventDefault();
-                            handleSelectPlace(place);
-                          }
-                        }}
+                        key={`lbl-${place.id}`}
+                        transform={`translate(${x}, ${y - r - 9 * markerScale})`}
                       >
-                        {isActive && (
-                          <circle
-                            r={r + 5.5 * markerScale}
-                            fill={cat.color}
-                            fillOpacity="0.22"
-                          />
-                        )}
-
-                        <circle
-                          r={r}
-                          fill={cat.color}
-                          stroke="#FFFFFF"
-                          strokeWidth={2.3 * markerScale}
-                        />
-
                         <text
                           textAnchor="middle"
-                          dominantBaseline="central"
-                          fontSize={(isActive ? 11 : 9.5) * markerScale}
+                          fontSize={11.5 * markerScale}
                           fontWeight={800}
-                          fill={cat.textOnColor}
+                          fill="#162E35"
+                          paintOrder="stroke"
+                          stroke="#FFFFFF"
+                          strokeWidth={4 * markerScale}
+                          strokeLinejoin="round"
                         >
-                          {label}
+                          {place.shortName}
                         </text>
-
-                        {(isHovered || isActive) && (
-                          <g transform={`translate(0, ${-r - 10 * markerScale})`} pointerEvents="none">
-                            <text
-                              textAnchor="middle"
-                              fontSize={11.5 * markerScale}
-                              fontWeight={800}
-                              fill="#162E35"
-                              paintOrder="stroke"
-                              stroke="#FFFFFF"
-                              strokeWidth={4 * markerScale}
-                              strokeLinejoin="round"
-                            >
-                              {place.shortName}
-                            </text>
-                          </g>
-                        )}
                       </g>
                     );
                   })}
@@ -684,7 +705,7 @@ export function PhuQuocIllustratedMap({
                       {activePlace.name}
                     </h2>
                     <p className="text-xs text-[#516B73] flex items-start gap-1">
-                      <MapPin className="w-3.5 h-3.5 text-[#42AE85] shrink-0 mt-0.5" />
+                      <MapPin className="w-3.5 h-3.5 text-[#E1674C] shrink-0 mt-0.5" />
                       <span className="line-clamp-2">{activePlace.address}</span>
                     </p>
                   </div>
@@ -697,7 +718,7 @@ export function PhuQuocIllustratedMap({
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#516B73] pb-3.5 border-b border-[#162E35]/8">
                   {activePlace.hours && (
                     <span className="inline-flex items-center gap-1 tabular-nums font-medium text-[#162E35]">
-                      <Clock className="w-3.5 h-3.5 text-[#24A4D3]" />
+                      <Clock className="w-3.5 h-3.5 text-[#E1674C]" />
                       {activePlace.hours}
                     </span>
                   )}
@@ -711,7 +732,7 @@ export function PhuQuocIllustratedMap({
                   <button
                     type="button"
                     onClick={() => onOpenDetail(activePlace)}
-                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#42AE85] hover:bg-[#359671] text-white text-xs font-bold transition-colors cursor-pointer whitespace-nowrap"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#E1674C] hover:bg-[#cc553b] text-white text-xs font-bold transition-colors cursor-pointer whitespace-nowrap"
                   >
                     <span>{lang === 'vi' ? 'Đọc chi tiết' : 'Read details'}</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
@@ -721,7 +742,7 @@ export function PhuQuocIllustratedMap({
             </AnimatePresence>
 
             <div className="bg-white rounded-2xl border border-[#162E35]/10 flex-1 flex flex-col overflow-hidden min-h-[260px] max-h-[360px]">
-              <div className="px-4 py-2.5 border-b border-[#162E35]/8 flex items-center justify-between bg-[#F8FBFA]">
+              <div className="px-4 py-2.5 border-b border-[#162E35]/8 flex items-center justify-between bg-[#FAF8F2]">
                 <span className="text-xs font-extrabold text-[#162E35]">
                   {lang === 'vi' ? 'Địa điểm trên bản đồ' : 'Map directory'} ({filteredPlaces.length})
                 </span>
@@ -739,7 +760,7 @@ export function PhuQuocIllustratedMap({
                       type="button"
                       onClick={() => handleSelectPlace(place)}
                       className={`w-full text-left px-4 py-2.5 flex items-center gap-3 transition-colors cursor-pointer ${
-                        isAct ? 'bg-[#EEF9F4]' : 'hover:bg-[#F8FBFA]'
+                        isAct ? 'bg-[#FFF5F2]' : 'hover:bg-[#FAF8F2]'
                       }`}
                     >
                       <span
@@ -761,7 +782,7 @@ export function PhuQuocIllustratedMap({
                       </div>
                       <MapPin
                         className={`w-3.5 h-3.5 shrink-0 ${
-                          isAct ? 'text-[#42AE85]' : 'text-[#516B73]/35'
+                          isAct ? 'text-[#E1674C]' : 'text-[#516B73]/35'
                         }`}
                       />
                     </button>

@@ -86,19 +86,25 @@ export function PhotoGallery({
   };
 
   return (
-    <section className="py-12 sm:py-16 bg-[#F8FBFA] border-b border-[#162E35]/10">
+    <section className="py-12 sm:py-16 bg-[#FAF8F2] border-b border-[#162E35]/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-7">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold text-[#AB69CE] mb-1.5">
+            <p className="text-xs font-bold text-[#E1674C] mb-1.5">
               {lang === 'vi'
                 ? `Thư viện tư liệu · ${photos.length} khung hình`
                 : `Curated Visual Archive · ${photos.length} photographs`}
             </p>
-            <h1 className="text-2xl sm:text-4xl font-extrabold text-[#162E35] tracking-tight mb-2">
-              {lang === 'vi'
-                ? 'Thư viện ảnh Ẩm thực Phú Quốc'
-                : 'Phú Quốc Culinary Photo Gallery'}
+            <h1 className="text-2xl sm:text-4xl font-extrabold text-[#141718] tracking-tight mb-2">
+              {lang === 'vi' ? (
+                <>
+                  Thư viện ảnh <span className="text-[#E1674C]">Ẩm thực</span> Phú Quốc
+                </>
+              ) : (
+                <>
+                  Phú Quốc <span className="text-[#E1674C]">Culinary</span> Photo Gallery
+                </>
+              )}
             </h1>
             <p className="text-sm sm:text-base text-[#516B73] leading-relaxed">
               {lang === 'vi'
@@ -140,7 +146,7 @@ export function PhotoGallery({
                 }}
                 className={`px-3.5 py-2 rounded-xl text-xs font-bold border transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                   isActive
-                    ? 'bg-[#42AE85] text-white border-[#42AE85]'
+                    ? 'bg-[#E1674C] text-white border-[#E1674C]'
                     : 'bg-white text-[#162E35] border-[#162E35]/12 hover:border-[#162E35]/30'
                 }`}
               >
@@ -157,7 +163,7 @@ export function PhotoGallery({
             return (
               <article
                 key={photo.id}
-                className={`group bg-white rounded-2xl border border-[#162E35]/10 hover:border-[#42AE85]/50 overflow-hidden flex flex-col transition-colors ${
+                className={`group bg-white rounded-2xl border border-[#162E35]/10 hover:border-[#E1674C]/50 overflow-hidden flex flex-col transition-colors ${
                   isFeature ? 'sm:col-span-2 lg:row-span-2' : ''
                 }`}
               >
@@ -193,7 +199,7 @@ export function PhotoGallery({
                   <button
                     type="button"
                     onClick={() => handleOpenPlaceFromPhoto(photo)}
-                    className="inline-flex items-center gap-1 text-xs font-bold text-[#42AE85] hover:text-[#162E35] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                    className="inline-flex items-center gap-1 text-xs font-bold text-[#E1674C] hover:text-[#162E35] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                   >
                     <span>{lang === 'vi' ? 'Xem quán' : 'Place'}</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
@@ -271,7 +277,7 @@ export function PhotoGallery({
 
             <div className="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="min-w-0">
-                <p className="text-xs font-bold text-[#42AE85] mb-1">
+                <p className="text-xs font-bold text-[#E1674C] mb-1">
                   {activePhoto.categoryLabel} · {activePhoto.zoneLabel}
                 </p>
                 <h2 className="text-lg sm:text-xl font-extrabold text-[#162E35] truncate">
@@ -283,7 +289,7 @@ export function PhotoGallery({
                 <button
                   type="button"
                   onClick={() => handleMapFromPhoto(activePhoto)}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#F4FAF8] hover:bg-[#E4F4EE] text-xs font-bold text-[#24A4D3] transition-colors cursor-pointer whitespace-nowrap"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#FFF5F2] hover:bg-[#FDE9E3] text-xs font-bold text-[#E1674C] transition-colors cursor-pointer whitespace-nowrap"
                 >
                   <MapPin className="w-3.5 h-3.5" />
                   <span>{lang === 'vi' ? 'Định vị trên bản đồ' : 'View on map'}</span>
@@ -291,7 +297,7 @@ export function PhotoGallery({
                 <button
                   type="button"
                   onClick={() => handleOpenPlaceFromPhoto(activePhoto)}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#42AE85] hover:bg-[#359671] text-white text-xs font-bold transition-colors cursor-pointer whitespace-nowrap"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#E1674C] hover:bg-[#cc553b] text-white text-xs font-bold transition-colors cursor-pointer whitespace-nowrap"
                 >
                   <span>{lang === 'vi' ? 'Xem chi tiết quán' : 'Open place details'}</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />

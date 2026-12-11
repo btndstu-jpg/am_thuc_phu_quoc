@@ -16,11 +16,11 @@ import {
   splitBentoAndSpotlight,
 } from './placesFilter';
 
-test('FOLDER_ITEMS contains exact 4 requested folders without Hanh trinh', () => {
+test('FOLDER_ITEMS contains exact 4 requested folders without Hanh trinh and leads with Ban do am thuc', () => {
   assert.equal(FOLDER_ITEMS.length, 4);
   assert.deepEqual(
     FOLDER_ITEMS.map((f) => f.labelVi),
-    ['Ẩm thực bản địa', 'Quán ngon, quán đẹp', 'Bản đồ ẩm thực', 'Thư viện ảnh']
+    ['Bản đồ ẩm thực', 'Ẩm thực bản địa', 'Quán ngon, quán đẹp', 'Thư viện ảnh']
   );
   assert.ok(!FOLDER_ITEMS.some((f) => f.labelVi.includes('Hành trình')));
 });
@@ -94,11 +94,11 @@ test('buildGalleryPhotos returns deduplicated images and supports category filte
   }
 });
 
-test('resolveFolderId falls back safely to am-thuc-ban-dia', () => {
+test('resolveFolderId falls back safely to ban-do-am-thuc', () => {
   assert.equal(resolveFolderId('#ban-do-am-thuc'), 'ban-do-am-thuc');
   assert.equal(resolveFolderId('thu-vien-anh'), 'thu-vien-anh');
-  assert.equal(resolveFolderId('hanh-trinh'), 'am-thuc-ban-dia');
-  assert.equal(resolveFolderId(undefined), 'am-thuc-ban-dia');
+  assert.equal(resolveFolderId('hanh-trinh'), 'ban-do-am-thuc');
+  assert.equal(resolveFolderId(undefined), 'ban-do-am-thuc');
 });
 
 test('getBentoSlot produces balanced magazine spreads for full and partial groups', () => {
@@ -128,10 +128,10 @@ test('splitBentoAndSpotlight keeps first 2 Bento layouts (5 spots) and sends rem
   assert.equal(fiveOnly.bentoPlaces.length, 5);
   assert.equal(fiveOnly.spotlightPlaces.length, 0);
 
-  const eightRestaurants = filterPlaces(ordered, { subfolder: 'nha-hang' });
-  const restSplit = splitBentoAndSpotlight(eightRestaurants);
-  assert.equal(restSplit.bentoPlaces.length, 5);
-  assert.equal(restSplit.spotlightPlaces.length, 3);
+  const allRestaurants = filterPlaces(ordered, { subfolder: 'nha-hang' });
+  const restSplit = splitBentoAndSpotlight(allRestaurants);
+  assert.equal(restSplit.bentoPlaces.length, BENTO_LEADING_LIMIT);
+  assert.equal(restSplit.spotlightPlaces.length, allRestaurants.length - BENTO_LEADING_LIMIT);
 });
 
 test('getAdjacentSpotlightIndex wraps cleanly across bounds', () => {
@@ -140,4 +140,37 @@ test('getAdjacentSpotlightIndex wraps cleanly across bounds', () => {
   assert.equal(getAdjacentSpotlightIndex(17, 1, 18), 0);
   assert.equal(getAdjacentSpotlightIndex(0, 1, 1), 0);
   assert.equal(getAdjacentSpotlightIndex(2, 1, 0), 0);
+});
+
+test('Vinpearl North Island and Hòn Thơm places are added cleanly without duplicates across subfolders', () => {
+  const uniqueIds = new Set(CULINARY_PLACES.map((p) => p.id));
+  const uniqueNames = new Set(CULINARY_PLACES.map((p) => p.name.toLowerCase()));
+  assert.equal(uniqueIds.size, CULINARY_PLACES.length);
+  assert.equal(uniqueNames.size, CULINARY_PLACES.length);
+  assert.equal(CULINARY_PLACES.length, 38);
+
+  const barCafe = filterPlaces(CULINARY_PLACES, { subfolder: 'bar-cafe' });
+  const restaurants = filterPlaces(CULINARY_PLACES, { subfolder: 'nha-hang' });
+  const localEateries = filterPlaces(CULINARY_PLACES, { subfolder: 'quan-an-dia-phuong' });
+
+  assert.ok(barCafe.some((p) => p.id === 'sunset-story-ganh-dau'));
+  assert.ok(barCafe.some((p) => p.id === '40six-beach-haus'));
+  assert.ok(barCafe.some((p) => p.id === 'panorama-san-ga-cafe'));
+
+  assert.ok(restaurants.some((p) => p.id === 'taras-vinpearl-phu-quoc'));
+  assert.ok(restaurants.some((p) => p.id === 'seashell-nemo-vinpearl'));
+  assert.ok(restaurants.some((p) => p.id === 'almaz-phu-quoc'));
+  assert.ok(restaurants.some((p) => p.id === 'mango-buffet-hon-thom'));
+  assert.ok(restaurants.some((p) => p.id === 'slice-of-paradise-hon-thom'));
+
+  assert.ok(localEateries.some((p) => p.id === 'com-nieu-ba-mien-grand-world'));
+  assert.ok(localEateries.some((p) => p.id === 'cho-dem-grand-world'));
+  assert.ok(localEateries.some((p) => p.id === 'nha-hang-bien-phuc-ngan'));
+  assert.ok(localEateries.some((p) => p.id === 'cho-que-hon-thom'));
+  assert.ok(localEateries.some((p) => p.id === 'sun-buns-hon-thom'));
+
+  const localCuisine = getLocalCuisinePlaces(CULINARY_PLACES);
+  assert.ok(localCuisine.some((p) => p.id === 'com-nieu-ba-mien-grand-world'));
+  assert.ok(localCuisine.some((p) => p.id === 'cho-que-hon-thom'));
+  assert.ok(localCuisine.some((p) => p.id === 'nha-hang-bien-phuc-ngan'));
 });

@@ -38,18 +38,24 @@ export function LocalCuisineFolder({
       />
 
       {/* Signature Local Specialties */}
-      <section className="py-12 sm:py-16 bg-[#F8FBFA] border-b border-[#162E35]/10">
+      <section className="py-12 sm:py-16 bg-[#FAF8F2] border-b border-[#162E35]/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-8">
-            <p className="text-xs font-bold text-[#42AE85] mb-1.5">
+            <p className="text-xs font-bold text-[#E1674C] mb-1.5">
               {lang === 'vi'
                 ? 'Bản sắc Đảo Ngọc · Món ngon địa phương'
                 : 'Island Heritage · Authentic Local Plates'}
             </p>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#162E35] tracking-tight mb-2">
-              {lang === 'vi'
-                ? 'Món ăn bản địa nhất định phải thử'
-                : 'Signature Local Dishes of Phú Quốc'}
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#141718] tracking-tight mb-2">
+              {lang === 'vi' ? (
+                <>
+                  Món ăn <span className="text-[#E1674C]">bản địa</span> nhất định phải thử
+                </>
+              ) : (
+                <>
+                  Signature <span className="text-[#E1674C]">Local Dishes</span> of Phú Quốc
+                </>
+              )}
             </h2>
             <p className="text-sm sm:text-base text-[#516B73] leading-relaxed">
               {lang === 'vi'
@@ -64,7 +70,7 @@ export function LocalCuisineFolder({
               return (
                 <article
                   key={place.id}
-                  className="group bg-white rounded-2xl border border-[#162E35]/10 hover:border-[#42AE85]/50 overflow-hidden flex flex-col transition-colors"
+                  className="group bg-white rounded-2xl border border-[#162E35]/10 hover:border-[#E1674C]/50 overflow-hidden flex flex-col transition-colors"
                 >
                   <button
                     type="button"
@@ -83,7 +89,7 @@ export function LocalCuisineFolder({
                   <div className="p-5 flex-1 flex flex-col justify-between">
                     <div>
                       <p className="text-xs text-[#516B73] mb-1.5 truncate">
-                        <span className="font-extrabold text-[#42AE85] tabular-nums mr-1">
+                        <span className="font-extrabold text-[#E1674C] tabular-nums mr-1">
                           {String(idx + 1).padStart(2, '0')}.
                         </span>
                         <span className="font-bold text-[#162E35]">{cat.shortLabel}</span>
@@ -96,7 +102,7 @@ export function LocalCuisineFolder({
                         onClick={() => onSelectPlace(place)}
                         className="text-left cursor-pointer"
                       >
-                        <h3 className="text-lg font-extrabold text-[#162E35] group-hover:text-[#42AE85] transition-colors leading-snug mb-2">
+                        <h3 className="text-lg font-extrabold text-[#162E35] group-hover:text-[#E1674C] transition-colors leading-snug mb-2">
                           {place.name}
                         </h3>
                       </button>
@@ -112,7 +118,7 @@ export function LocalCuisineFolder({
                         </p>
                         {place.hours && (
                           <p className="inline-flex items-center gap-1 tabular-nums">
-                            <Clock className="w-3.5 h-3.5 text-[#24A4D3] shrink-0" />
+                            <Clock className="w-3.5 h-3.5 text-[#E1674C] shrink-0" />
                             <span>{place.hours}</span>
                           </p>
                         )}
@@ -123,7 +129,7 @@ export function LocalCuisineFolder({
                       <button
                         type="button"
                         onClick={() => onFocusOnMap(place)}
-                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#24A4D3] hover:text-[#162E35] transition-colors cursor-pointer whitespace-nowrap"
+                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#E1674C] hover:text-[#162E35] transition-colors cursor-pointer whitespace-nowrap"
                       >
                         <MapPin className="w-3.5 h-3.5 shrink-0" />
                         <span>{lang === 'vi' ? 'Xem trên bản đồ' : 'Show on map'}</span>
@@ -132,7 +138,7 @@ export function LocalCuisineFolder({
                       <button
                         type="button"
                         onClick={() => onSelectPlace(place)}
-                        className="inline-flex items-center gap-1 text-xs font-extrabold text-[#162E35] hover:text-[#42AE85] transition-colors cursor-pointer whitespace-nowrap"
+                        className="inline-flex items-center gap-1 text-xs font-extrabold text-[#162E35] hover:text-[#E1674C] transition-colors cursor-pointer whitespace-nowrap"
                       >
                         <span>{lang === 'vi' ? 'Chi tiết' : 'Details'}</span>
                         <ArrowUpRight className="w-3.5 h-3.5" />

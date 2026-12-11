@@ -125,7 +125,7 @@ export function PlaceDetailModal({
                   aria-label={`${lang === 'vi' ? 'Xem ảnh' : 'View photo'} ${idx + 1}`}
                   className={`w-16 h-12 rounded-xl overflow-hidden shrink-0 border-2 transition-all cursor-pointer ${
                     photoIdx === idx
-                      ? 'border-[#42AE85] opacity-100'
+                      ? 'border-[#E1674C] opacity-100'
                       : 'border-transparent opacity-60 hover:opacity-100'
                   }`}
                 >
@@ -178,7 +178,7 @@ export function PlaceDetailModal({
                   {lang === 'vi' ? 'Địa chỉ chính' : 'Address'}
                 </dt>
                 <dd className="font-bold text-[#162E35] flex items-start gap-1.5">
-                  <MapPin className="w-4 h-4 text-[#42AE85] shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-[#E1674C] shrink-0 mt-0.5" />
                   <span>{place.address}</span>
                 </dd>
               </div>
@@ -188,7 +188,7 @@ export function PlaceDetailModal({
                     {lang === 'vi' ? 'Giờ mở cửa' : 'Opening hours'}
                   </dt>
                   <dd className="font-bold text-[#162E35] flex items-center gap-1.5 tabular-nums">
-                    <Clock className="w-4 h-4 text-[#24A4D3] shrink-0" />
+                    <Clock className="w-4 h-4 text-[#E1674C] shrink-0" />
                     <span>{place.hours}</span>
                   </dd>
                 </div>
@@ -222,7 +222,7 @@ export function PlaceDetailModal({
                   onClose();
                   onFocusOnMap(place);
                 }}
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#42AE85] hover:bg-[#359671] text-white text-sm font-bold transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#E1674C] hover:bg-[#cc553b] text-white text-sm font-bold transition-colors cursor-pointer"
               >
                 <MapPin className="w-4 h-4" />
                 <span>

@@ -93,15 +93,23 @@ export function SpotlightDeck({
     >
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-5">
         <div>
-          <p className="text-xs font-bold text-[#24A4D3] mb-1">
+          <p className="text-xs font-bold text-[#E1674C] mb-1">
             {lang === 'vi'
               ? 'Thẻ Spotlight · Lướt từng quán'
               : 'Spotlight Deck · Swipe spot by spot'}
           </p>
-          <h2 className="text-xl sm:text-2xl font-extrabold text-[#162E35] tracking-tight">
-            {lang === 'vi'
-              ? `Khám phá tiếp ${places.length} địa điểm nổi bật`
-              : `Explore ${places.length} more curated spots`}
+          <h2 className="text-xl sm:text-2xl font-extrabold text-[#141718] tracking-tight">
+            {lang === 'vi' ? (
+              <>
+                Khám phá tiếp{' '}
+                <span className="text-[#E1674C]">{places.length} địa điểm</span> nổi bật
+              </>
+            ) : (
+              <>
+                Explore{' '}
+                <span className="text-[#E1674C]">{places.length} more</span> curated spots
+              </>
+            )}
           </h2>
         </div>
 
@@ -116,7 +124,7 @@ export function SpotlightDeck({
             type="button"
             onClick={() => goStep(-1)}
             aria-label={lang === 'vi' ? 'Quán trước' : 'Previous spot'}
-            className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-white border border-[#162E35]/14 hover:border-[#42AE85] text-[#162E35] transition-colors cursor-pointer"
+            className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-white border border-[#162E35]/14 hover:border-[#E1674C] text-[#162E35] transition-colors cursor-pointer"
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
@@ -124,7 +132,7 @@ export function SpotlightDeck({
             type="button"
             onClick={() => goStep(1)}
             aria-label={lang === 'vi' ? 'Quán tiếp theo' : 'Next spot'}
-            className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-white border border-[#162E35]/14 hover:border-[#42AE85] text-[#162E35] transition-colors cursor-pointer"
+            className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-white border border-[#162E35]/14 hover:border-[#E1674C] text-[#162E35] transition-colors cursor-pointer"
           >
             <ChevronRight className="w-5 h-5" />
           </button>
@@ -140,7 +148,7 @@ export function SpotlightDeck({
           if (e.key === 'ArrowLeft') goStep(-1);
         }}
         tabIndex={0}
-        className="bg-white rounded-2xl border border-[#162E35]/12 overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch focus:outline-none focus-visible:ring-2 focus-visible:ring-[#42AE85]"
+        className="bg-white rounded-2xl border border-[#162E35]/12 overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E1674C]"
       >
         <button
           type="button"
@@ -175,7 +183,7 @@ export function SpotlightDeck({
               onClick={() => onSelectPlace(activePlace)}
               className="text-left cursor-pointer"
             >
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-[#162E35] hover:text-[#42AE85] transition-colors leading-snug mb-3">
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-[#162E35] hover:text-[#E1674C] transition-colors leading-snug mb-3">
                 {activePlace.name}
               </h3>
             </button>
@@ -192,7 +200,7 @@ export function SpotlightDeck({
               <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 {activePlace.hours && (
                   <span className="inline-flex items-center gap-1.5 tabular-nums">
-                    <Clock className="w-3.5 h-3.5 text-[#24A4D3] shrink-0" />
+                    <Clock className="w-3.5 h-3.5 text-[#E1674C] shrink-0" />
                     {activePlace.hours}
                   </span>
                 )}
@@ -205,7 +213,7 @@ export function SpotlightDeck({
             <button
               type="button"
               onClick={() => onFocusOnMap(activePlace)}
-              className="inline-flex items-center gap-1.5 min-h-[44px] px-2 text-xs sm:text-sm font-bold text-[#24A4D3] hover:text-[#162E35] transition-colors cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 min-h-[44px] px-2 text-xs sm:text-sm font-bold text-[#E1674C] hover:text-[#162E35] transition-colors cursor-pointer whitespace-nowrap"
             >
               <MapPin className="w-4 h-4 shrink-0" />
               <span>{lang === 'vi' ? 'Xem trên bản đồ' : 'View on map'}</span>
@@ -214,7 +222,7 @@ export function SpotlightDeck({
             <button
               type="button"
               onClick={() => onSelectPlace(activePlace)}
-              className="inline-flex items-center gap-1.5 min-h-[44px] px-5 py-2.5 rounded-xl bg-[#141718] hover:bg-[#42AE85] text-white text-xs sm:text-sm font-bold transition-colors cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 min-h-[44px] px-5 py-2.5 rounded-xl bg-[#141718] hover:bg-[#E1674C] text-white text-xs sm:text-sm font-bold transition-colors cursor-pointer whitespace-nowrap"
             >
               <span>{lang === 'vi' ? 'Xem chi tiết' : 'View details'}</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -247,7 +255,7 @@ export function SpotlightDeck({
               className={`min-w-[225px] max-w-[245px] snap-start text-left p-2.5 rounded-xl border transition-colors cursor-pointer flex items-center gap-3 shrink-0 ${
                 isCurrent
                   ? 'bg-[#141718] text-white border-[#141718]'
-                  : 'bg-white text-[#162E35] border-[#162E35]/12 hover:border-[#42AE85]/60'
+                  : 'bg-white text-[#162E35] border-[#162E35]/12 hover:border-[#E1674C]/60'
               }`}
             >
               <SmartImage
@@ -259,7 +267,7 @@ export function SpotlightDeck({
               <div className="min-w-0 flex-1">
                 <p
                   className={`text-xs font-extrabold tabular-nums mb-0.5 ${
-                    isCurrent ? 'text-[#FFCC00]' : 'text-[#516B73]'
+                    isCurrent ? 'text-[#E1674C]' : 'text-[#516B73]'
                   }`}
                 >
                   {itemNum}.

@@ -35,6 +35,11 @@ export interface SubfolderMeta {
 
 export const FOLDER_ITEMS: FolderMeta[] = [
   {
+    id: 'ban-do-am-thuc',
+    labelVi: 'Bản đồ ẩm thực',
+    labelEn: 'Food Map',
+  },
+  {
     id: 'am-thuc-ban-dia',
     labelVi: 'Ẩm thực bản địa',
     labelEn: 'Local Cuisine',
@@ -43,11 +48,6 @@ export const FOLDER_ITEMS: FolderMeta[] = [
     id: 'quan-ngon-quan-dep',
     labelVi: 'Quán ngon, quán đẹp',
     labelEn: 'Great & Scenic Spots',
-  },
-  {
-    id: 'ban-do-am-thuc',
-    labelVi: 'Bản đồ ẩm thực',
-    labelEn: 'Food Map',
   },
   {
     id: 'thu-vien-anh',
@@ -85,6 +85,10 @@ const BAR_CAFE_IDS = new Set([
   'tree-house-phu-quoc',
   'nha-hang-hai-dang',
   'sunset-town-phu-quoc',
+  'sunset-story-ganh-dau',
+  '40six-beach-haus',
+  'sunshine-restaurant-coffee',
+  'panorama-san-ga-cafe',
 ]);
 
 const RESTAURANT_IDS = new Set([
@@ -96,6 +100,12 @@ const RESTAURANT_IDS = new Set([
   'nha-hang-la-gom',
   'bbq-koze',
   'trung-duong-marina',
+  'taras-vinpearl-phu-quoc',
+  'seashell-nemo-vinpearl',
+  'almaz-phu-quoc',
+  'mango-buffet-hon-thom',
+  'coconut-garden-hon-thom',
+  'slice-of-paradise-hon-thom',
 ]);
 
 /**
@@ -139,6 +149,9 @@ const LOCAL_CUISINE_IDS = new Set([
   'quan-viet-phu-quoc',
   'con-sao-quan',
   'cho-dem-duong-dong',
+  'com-nieu-ba-mien-grand-world',
+  'cho-que-hon-thom',
+  'nha-hang-bien-phuc-ngan',
 ]);
 
 /**
@@ -254,7 +267,7 @@ export function buildGalleryPhotos(
 export function resolveFolderId(raw: string | null | undefined): FolderId {
   const cleaned = (raw ?? '').replace(/^#/, '');
   const match = FOLDER_ITEMS.find((item) => item.id === cleaned);
-  return match ? match.id : 'am-thuc-ban-dia';
+  return match ? match.id : 'ban-do-am-thuc';
 }
 
 export type BentoCardVariant = 'hero' | 'compact' | 'wide' | 'full' | 'standard';
