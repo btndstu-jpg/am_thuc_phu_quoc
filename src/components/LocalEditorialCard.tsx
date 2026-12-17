@@ -1,6 +1,7 @@
 import { ArrowUpRight, Clock, MapPin } from 'lucide-react';
 import { CATEGORIES, CulinaryPlace } from '../data/phuQuocData';
-import { AppLang, EditorialCardVariant } from '../utils/placesFilter';
+import { useI18n } from '../i18n/I18nContext';
+import { EditorialCardVariant } from '../utils/placesFilter';
 import { SmartImage } from './SmartImage';
 
 interface LocalEditorialCardProps {
@@ -9,7 +10,6 @@ interface LocalEditorialCardProps {
   variant: EditorialCardVariant;
   mirrored: boolean;
   colSpanClass: string;
-  lang: AppLang;
   onSelectPlace: (place: CulinaryPlace) => void;
   onFocusOnMap: (place: CulinaryPlace) => void;
 }
@@ -20,11 +20,12 @@ export function LocalEditorialCard({
   variant,
   mirrored,
   colSpanClass,
-  lang,
   onSelectPlace,
   onFocusOnMap,
 }: LocalEditorialCardProps) {
+  const { dict } = useI18n();
   const cat = CATEGORIES[place.category];
+  const catTr = dict.categories[place.category];
   const numberLabel = String(index + 1).padStart(2, '0');
 
   if (variant === 'featured') {
@@ -43,7 +44,7 @@ export function LocalEditorialCard({
             <button
               type="button"
               onClick={() => onSelectPlace(place)}
-              aria-label={`${lang === 'vi' ? 'Xem hồ sơ' : 'Open feature'} ${place.name}`}
+              aria-label={`${dict.localCuisine.openFeatureAriaPrefix} ${place.name}`}
               className="relative block w-full aspect-[16/10] lg:aspect-[16/9] min-h-[260px] lg:min-h-[420px] overflow-hidden cursor-pointer text-left"
             >
               <SmartImage
@@ -69,7 +70,7 @@ export function LocalEditorialCard({
             >
               <div className={`text-white ${mirrored ? 'lg:text-right' : ''}`}>
                 <p className="text-xs font-semibold tracking-wide text-[#EFE7D6] mb-1">
-                  {lang === 'vi' ? 'Điểm nhấn bản địa' : 'Local Highlight'}
+                  {dict.localCuisine.localHighlight}
                   {' · '}
                   {place.zoneLabel}
                 </p>
@@ -90,7 +91,7 @@ export function LocalEditorialCard({
 
           {/* Overlapping Cream-Sand Editorial Sheet */}
           <div
-            className={`lg:col-span-4 relative z-10 bg-[#FFFFFF] border border-[#162E35]/15 p-6 sm:p-7 lg:p-8 flex flex-col justify-between transition-transform duration-300 ${
+            className={`lg:col-span-4 relative z-10 bg-[#FFFFFF] border border-[#162E35]/15 p-6 sm:p-7 lg:p-8 flex flex-col justify-between transition-transform duration-300 min-w-0 ${
               mirrored
                 ? 'lg:order-1 lg:-mr-14 lg:my-6'
                 : 'lg:order-2 lg:-ml-14 lg:my-6'
@@ -98,15 +99,15 @@ export function LocalEditorialCard({
           >
             <div>
               <div className="flex items-center justify-between gap-3 pb-3 mb-4 border-b border-[#E4D8BE]">
-                <p className="text-xs font-bold text-[#0D5266] truncate">
-                  {cat.shortLabel}
+                <p className="text-xs font-bold text-[#0D5266] truncate min-w-0">
+                  {catTr.shortLabel}
                   <span className="text-[#516B73] font-medium">
                     {' · '}
                     {place.zoneLabel}
                   </span>
                 </p>
                 <span className="text-xs font-extrabold text-[#E1674C] tabular-nums shrink-0">
-                  No. {numberLabel}
+                  {dict.localCuisine.issueNoPrefix} {numberLabel}
                 </span>
               </div>
 
@@ -127,7 +128,7 @@ export function LocalEditorialCard({
               <div className="bg-[#FAF5E8] border border-[#E4D8BE] px-4 py-3 space-y-1.5 mb-5">
                 <p className="text-xs sm:text-sm font-semibold text-[#162E35] leading-snug">
                   <span className="text-[#E1674C] font-bold">
-                    {lang === 'vi' ? 'Nên thử: ' : 'Try: '}
+                    {dict.localCuisine.tryPrefix}
                   </span>
                   {place.signatureDishes[0]}
                 </p>
@@ -144,14 +145,14 @@ export function LocalEditorialCard({
               </p>
             </div>
 
-            <div className="pt-4 border-t border-[#162E35]/12 flex items-center justify-between gap-3">
+            <div className="pt-4 border-t border-[#162E35]/12 flex flex-wrap items-center justify-between gap-3">
               <button
                 type="button"
                 onClick={() => onFocusOnMap(place)}
                 className="inline-flex items-center gap-1.5 py-2 text-xs font-bold text-[#0D5266] hover:text-[#E1674C] transition-colors cursor-pointer whitespace-nowrap shrink-0"
               >
                 <MapPin className="w-3.5 h-3.5 shrink-0" />
-                <span>{lang === 'vi' ? 'Xem trên bản đồ' : 'Show on map'}</span>
+                <span>{dict.localCuisine.showOnMap}</span>
               </button>
 
               <button
@@ -159,7 +160,7 @@ export function LocalEditorialCard({
                 onClick={() => onSelectPlace(place)}
                 className="inline-flex items-center gap-1.5 px-4 py-2 rounded-sm bg-[#162E35] hover:bg-[#E1674C] text-white text-xs font-bold transition-colors cursor-pointer whitespace-nowrap shrink-0"
               >
-                <span>{lang === 'vi' ? 'Chi tiết' : 'Details'}</span>
+                <span>{dict.localCuisine.details}</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </button>
             </div>
@@ -184,7 +185,7 @@ export function LocalEditorialCard({
           <button
             type="button"
             onClick={() => onSelectPlace(place)}
-            aria-label={`${lang === 'vi' ? 'Xem ảnh và thông tin' : 'Inspect'} ${place.name}`}
+            aria-label={`${dict.localCuisine.inspectAriaPrefix} ${place.name}`}
             className="block w-full h-full cursor-pointer text-left"
           >
             <SmartImage
@@ -217,7 +218,7 @@ export function LocalEditorialCard({
         >
           <div>
             <p className="text-xs font-bold text-[#0D5266] mb-2 truncate">
-              <span>{cat.shortLabel}</span>
+              <span>{catTr.shortLabel}</span>
               <span className="text-[#516B73] font-medium">
                 {' · '}
                 {place.zoneLabel}
@@ -241,7 +242,7 @@ export function LocalEditorialCard({
             <div className="pt-3 border-t border-[#E4D8BE] text-xs space-y-1.5 mb-4">
               <p className="font-semibold text-[#162E35] leading-snug">
                 <span className="text-[#E1674C] font-bold">
-                  {lang === 'vi' ? 'Nên thử: ' : 'Try: '}
+                  {dict.localCuisine.tryPrefix}
                 </span>
                 {place.signatureDishes[0]}
               </p>
@@ -254,14 +255,14 @@ export function LocalEditorialCard({
             </div>
           </div>
 
-          <div className="pt-3 border-t border-[#162E35]/10 flex items-center justify-between gap-3">
+          <div className="pt-3 border-t border-[#162E35]/10 flex flex-wrap items-center justify-between gap-2.5">
             <button
               type="button"
               onClick={() => onFocusOnMap(place)}
               className="inline-flex items-center gap-1.5 py-1.5 text-xs font-bold text-[#0D5266] hover:text-[#E1674C] transition-colors cursor-pointer whitespace-nowrap shrink-0"
             >
               <MapPin className="w-3.5 h-3.5 shrink-0" />
-              <span>{lang === 'vi' ? 'Xem trên bản đồ' : 'Show on map'}</span>
+              <span>{dict.localCuisine.showOnMap}</span>
             </button>
 
             <button
@@ -269,7 +270,7 @@ export function LocalEditorialCard({
               onClick={() => onSelectPlace(place)}
               className="inline-flex items-center gap-1 py-1.5 text-xs font-extrabold text-[#141718] hover:text-[#E1674C] transition-colors cursor-pointer whitespace-nowrap shrink-0"
             >
-              <span>{lang === 'vi' ? 'Chi tiết' : 'Details'}</span>
+              <span>{dict.localCuisine.details}</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </button>
           </div>
@@ -282,14 +283,14 @@ export function LocalEditorialCard({
   return (
     <article
       data-card-variant="compact"
-      className={`${colSpanClass} group bg-white border border-[#162E35]/14 hover:border-[#E1674C]/65 transition-colors flex flex-col justify-between overflow-hidden`}
+      className={`${colSpanClass} group bg-white border border-[#162E35]/14 hover:border-[#E1674C]/65 transition-colors flex flex-col justify-between overflow-hidden min-w-0`}
     >
       <div>
         <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#EFE7D6]">
           <button
             type="button"
             onClick={() => onSelectPlace(place)}
-            aria-label={`${lang === 'vi' ? 'Xem ảnh và thông tin' : 'Inspect'} ${place.name}`}
+            aria-label={`${dict.localCuisine.inspectAriaPrefix} ${place.name}`}
             className="block w-full h-full cursor-pointer text-left"
           >
             <SmartImage
@@ -308,7 +309,7 @@ export function LocalEditorialCard({
 
         <div className="p-5 pb-4">
           <p className="text-xs font-bold text-[#0D5266] mb-1.5 truncate">
-            <span>{cat.shortLabel}</span>
+            <span>{catTr.shortLabel}</span>
             <span className="text-[#516B73] font-medium">
               {' · '}
               {place.zoneLabel}
@@ -332,7 +333,7 @@ export function LocalEditorialCard({
           <div className="text-xs space-y-1">
             <p className="font-semibold text-[#162E35] truncate">
               <span className="text-[#E1674C] font-bold">
-                {lang === 'vi' ? 'Nên thử: ' : 'Try: '}
+                {dict.localCuisine.tryPrefix}
               </span>
               {place.signatureDishes[0]}
             </p>
@@ -346,14 +347,14 @@ export function LocalEditorialCard({
         </div>
       </div>
 
-      <div className="px-5 py-3.5 border-t border-[#E4D8BE] bg-[#FAF6EC]/50 flex items-center justify-between gap-3">
+      <div className="px-5 py-3.5 border-t border-[#E4D8BE] bg-[#FAF6EC]/50 flex flex-wrap items-center justify-between gap-2.5">
         <button
           type="button"
           onClick={() => onFocusOnMap(place)}
           className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0D5266] hover:text-[#E1674C] transition-colors cursor-pointer whitespace-nowrap shrink-0"
         >
           <MapPin className="w-3.5 h-3.5 shrink-0" />
-          <span>{lang === 'vi' ? 'Xem trên bản đồ' : 'Show on map'}</span>
+          <span>{dict.localCuisine.showOnMap}</span>
         </button>
 
         <button
@@ -361,7 +362,7 @@ export function LocalEditorialCard({
           onClick={() => onSelectPlace(place)}
           className="inline-flex items-center gap-1 text-xs font-extrabold text-[#141718] hover:text-[#E1674C] transition-colors cursor-pointer whitespace-nowrap shrink-0"
         >
-          <span>{lang === 'vi' ? 'Chi tiết' : 'Details'}</span>
+          <span>{dict.localCuisine.details}</span>
           <ArrowUpRight className="w-3.5 h-3.5" />
         </button>
       </div>

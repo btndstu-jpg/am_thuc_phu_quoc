@@ -7,20 +7,17 @@ import {
   X,
 } from 'lucide-react';
 import {
-  CATEGORIES,
-  CULINARY_PLACES,
   CulinaryCategory,
   CulinaryPlace,
 } from '../data/phuQuocData';
+import { useI18n } from '../i18n/I18nContext';
 import {
-  AppLang,
   GalleryPhotoItem,
   buildGalleryPhotos,
 } from '../utils/placesFilter';
 import { SmartImage } from './SmartImage';
 
 interface PhotoGalleryProps {
-  lang: AppLang;
   onSelectPlace: (place: CulinaryPlace) => void;
   onFocusOnMap: (place: CulinaryPlace) => void;
 }
@@ -35,16 +32,21 @@ const GALLERY_CATEGORIES: CulinaryCategory[] = [
 ];
 
 export function PhotoGallery({
-  lang,
   onSelectPlace,
   onFocusOnMap,
 }: PhotoGalleryProps) {
+  const { dict, localizedPlaces, placesById, formatTemplate } = useI18n();
   const [activeCategory, setActiveCategory] = useState<CulinaryCategory | 'all'>('all');
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
 
+  const allPhotosCount = useMemo(
+    () => buildGalleryPhotos(localizedPlaces, 'all', dict).length,
+    [localizedPlaces, dict]
+  );
+
   const photos = useMemo(
-    () => buildGalleryPhotos(CULINARY_PLACES, activeCategory),
-    [activeCategory]
+    () => buildGalleryPhotos(localizedPlaces, activeCategory, dict),
+    [localizedPlaces, activeCategory, dict]
   );
 
   const activePhoto: GalleryPhotoItem | null =
@@ -70,7 +72,7 @@ export function PhotoGallery({
   }, [lightboxIdx, photos.length]);
 
   const handleOpenPlaceFromPhoto = (photo: GalleryPhotoItem) => {
-    const place = CULINARY_PLACES.find((p) => p.id === photo.placeId);
+    const place = placesById.get(photo.placeId);
     if (place) {
       setLightboxIdx(null);
       onSelectPlace(place);
@@ -78,7 +80,7 @@ export function PhotoGallery({
   };
 
   const handleMapFromPhoto = (photo: GalleryPhotoItem) => {
-    const place = CULINARY_PLACES.find((p) => p.id === photo.placeId);
+    const place = placesById.get(photo.placeId);
     if (place) {
       setLightboxIdx(null);
       onFocusOnMap(place);
@@ -89,27 +91,19 @@ export function PhotoGallery({
     <section className="py-12 sm:py-16 bg-[#FAF8F2] border-b border-[#162E35]/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-7">
-          <div className="max-w-2xl">
+          <div className="max-w-2xl min-w-0">
             <p className="text-xs font-bold text-[#E1674C] mb-1.5">
-              {lang === 'vi'
-                ? `Thư viện tư liệu · ${photos.length} khung hình`
-                : `Curated Visual Archive · ${photos.length} photographs`}
+              {formatTemplate(dict.gallery.kickerTemplate, {
+                count: photos.length,
+              })}
             </p>
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#141718] tracking-tight mb-2">
-              {lang === 'vi' ? (
-                <>
-                  Thư viện ảnh <span className="text-[#E1674C]">Ẩm thực</span> Phú Quốc
-                </>
-              ) : (
-                <>
-                  Phú Quốc <span className="text-[#E1674C]">Culinary</span> Photo Gallery
-                </>
-              )}
+              {dict.gallery.titlePrefix}{' '}
+              <span className="text-[#E1674C]">{dict.gallery.titleHighlight}</span>{' '}
+              {dict.gallery.titleSuffix}
             </h1>
             <p className="text-sm sm:text-base text-[#516B73] leading-relaxed">
-              {lang === 'vi'
-                ? 'Góc nhìn cận cảnh món đặc sản, hải sản tươi sống và không gian ven biển đảo Ngọc.'
-                : 'A visual tour across local morning dishes, coastal seafood tables, and island night markets.'}
+              {dict.gallery.subtitle}
             </p>
           </div>
         </div>
@@ -128,13 +122,12 @@ export function PhotoGallery({
                 : 'bg-white text-[#162E35] border border-[#162E35]/12 hover:border-[#162E35]/30'
             }`}
           >
-            {lang === 'vi' ? 'Tất cả ảnh' : 'All photos'} (
-            {buildGalleryPhotos(CULINARY_PLACES, 'all').length})
+            {dict.gallery.allPhotos} ({allPhotosCount})
           </button>
 
           {GALLERY_CATEGORIES.map((catId) => {
-            const cat = CATEGORIES[catId];
-            const count = buildGalleryPhotos(CULINARY_PLACES, catId).length;
+            const catTr = dict.categories[catId];
+            const count = buildGalleryPhotos(localizedPlaces, catId, dict).length;
             const isActive = activeCategory === catId;
             return (
               <button
@@ -150,7 +143,7 @@ export function PhotoGallery({
                     : 'bg-white text-[#162E35] border-[#162E35]/12 hover:border-[#162E35]/30'
                 }`}
               >
-                {cat.shortLabel} ({count})
+                {catTr.shortLabel} ({count})
               </button>
             );
           })}
@@ -170,7 +163,7 @@ export function PhotoGallery({
                 <button
                   type="button"
                   onClick={() => setLightboxIdx(idx)}
-                  aria-label={`${lang === 'vi' ? 'Phóng to ảnh' : 'Open photo'}: ${photo.shortName}`}
+                  aria-label={`${dict.gallery.openPhotoAriaPrefix}: ${photo.shortName}`}
                   className={`relative block w-full overflow-hidden cursor-pointer text-left ${
                     isFeature ? 'aspect-[16/10] lg:aspect-auto lg:flex-1 lg:min-h-[420px]' : 'aspect-[4/3]'
                   }`}
@@ -201,7 +194,7 @@ export function PhotoGallery({
                     onClick={() => handleOpenPlaceFromPhoto(photo)}
                     className="inline-flex items-center gap-1 text-xs font-bold text-[#E1674C] hover:text-[#162E35] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                   >
-                    <span>{lang === 'vi' ? 'Xem quán' : 'Place'}</span>
+                    <span>{dict.gallery.placeBtn}</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </button>
                 </div>
@@ -236,7 +229,7 @@ export function PhotoGallery({
               <button
                 type="button"
                 onClick={() => setLightboxIdx(null)}
-                aria-label={lang === 'vi' ? 'Đóng ảnh' : 'Close viewer'}
+                aria-label={dict.gallery.closeAria}
                 className="absolute top-3.5 right-3.5 w-10 h-10 rounded-full bg-white/95 text-[#162E35] hover:bg-[#FFCC00] flex items-center justify-center shadow-md transition-colors cursor-pointer"
               >
                 <X className="w-5 h-5" />
@@ -249,7 +242,7 @@ export function PhotoGallery({
                     onClick={() =>
                       setLightboxIdx((lightboxIdx - 1 + photos.length) % photos.length)
                     }
-                    aria-label={lang === 'vi' ? 'Ảnh trước' : 'Previous photo'}
+                    aria-label={dict.gallery.prevAria}
                     className="absolute left-3.5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-[#162E35] flex items-center justify-center shadow-md transition-colors cursor-pointer"
                   >
                     <ChevronLeft className="w-5 h-5" />
@@ -257,7 +250,7 @@ export function PhotoGallery({
                   <button
                     type="button"
                     onClick={() => setLightboxIdx((lightboxIdx + 1) % photos.length)}
-                    aria-label={lang === 'vi' ? 'Ảnh tiếp theo' : 'Next photo'}
+                    aria-label={dict.gallery.nextAria}
                     className="absolute right-3.5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-[#162E35] flex items-center justify-center shadow-md transition-colors cursor-pointer"
                   >
                     <ChevronRight className="w-5 h-5" />
@@ -265,11 +258,11 @@ export function PhotoGallery({
                 </>
               )}
 
-              <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
-                <span className="bg-white/95 text-[#162E35] font-medium px-3 py-1 rounded-lg">
+              <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs gap-2">
+                <span className="bg-white/95 text-[#162E35] font-medium px-3 py-1 rounded-lg truncate">
                   {activePhoto.credit}
                 </span>
-                <span className="bg-white/95 text-[#162E35] font-extrabold tabular-nums px-2.5 py-1 rounded-lg">
+                <span className="bg-white/95 text-[#162E35] font-extrabold tabular-nums px-2.5 py-1 rounded-lg shrink-0">
                   {lightboxIdx + 1} / {photos.length}
                 </span>
               </div>
@@ -292,14 +285,14 @@ export function PhotoGallery({
                   className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#FFF5F2] hover:bg-[#FDE9E3] text-xs font-bold text-[#E1674C] transition-colors cursor-pointer whitespace-nowrap"
                 >
                   <MapPin className="w-3.5 h-3.5" />
-                  <span>{lang === 'vi' ? 'Định vị trên bản đồ' : 'View on map'}</span>
+                  <span>{dict.gallery.viewOnMap}</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => handleOpenPlaceFromPhoto(activePhoto)}
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#E1674C] hover:bg-[#cc553b] text-white text-xs font-bold transition-colors cursor-pointer whitespace-nowrap"
                 >
-                  <span>{lang === 'vi' ? 'Xem chi tiết quán' : 'Open place details'}</span>
+                  <span>{dict.gallery.openDetails}</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </button>
               </div>

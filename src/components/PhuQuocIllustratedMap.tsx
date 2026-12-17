@@ -13,7 +13,6 @@ import {
 } from 'lucide-react';
 import {
   CATEGORIES,
-  CULINARY_PLACES,
   CulinaryCategory,
   CulinaryPlace,
   IslandZone,
@@ -26,12 +25,12 @@ import {
   PHU_QUOC_ROAD_PATHS,
   projectLatLngToSvg,
 } from '../data/phuQuocOsmMap';
-import { AppLang, filterPlaces } from '../utils/placesFilter';
+import { useI18n } from '../i18n/I18nContext';
+import { filterPlaces } from '../utils/placesFilter';
 import { SmartImage } from './SmartImage';
 
 interface PhuQuocIllustratedMapProps {
-  lang: AppLang;
-  focusedPlace: CulinaryPlace | null;
+  focusedPlace: { place: CulinaryPlace; token: number } | null;
   onOpenDetail: (place: CulinaryPlace) => void;
 }
 
@@ -94,19 +93,20 @@ const SECONDARY_ROADS_D = PHU_QUOC_ROAD_PATHS.filter(
   .join(' ');
 
 export function PhuQuocIllustratedMap({
-  lang,
   focusedPlace,
   onOpenDetail,
 }: PhuQuocIllustratedMapProps) {
+  const { dict, localizedPlaces, placesById } = useI18n();
   const [camera, setCamera] = useState<CameraState>(DEFAULT_CAMERA);
   const [selectedZone, setSelectedZone] = useState<IslandZone | 'all'>('all');
   const [selectedCategory, setSelectedCategory] = useState<CulinaryCategory | 'all'>('all');
   const [showRoads, setShowRoads] = useState(true);
   const [showLabels, setShowLabels] = useState(true);
-  const [activePlace, setActivePlace] = useState<CulinaryPlace>(CULINARY_PLACES[0]);
+  const [activePlaceId, setActivePlaceId] = useState<string>(localizedPlaces[0].id);
   const [hoveredId, setHoveredId] = useState<string | null>(null);
 
   const svgRef = useRef<SVGSVGElement | null>(null);
+  const lastFocusedTokenRef = useRef<number | null>(null);
   const dragRef = useRef<{
     active: boolean;
     startX: number;
@@ -118,24 +118,32 @@ export function PhuQuocIllustratedMap({
 
   useEffect(() => {
     if (!focusedPlace) return;
+    if (lastFocusedTokenRef.current === focusedPlace.token) return;
+    lastFocusedTokenRef.current = focusedPlace.token;
+    const { place } = focusedPlace;
     setSelectedZone('all');
     setSelectedCategory('all');
-    setActivePlace(focusedPlace);
-    const p = projectLatLngToSvg(focusedPlace.lat, focusedPlace.lng);
+    setActivePlaceId(place.id);
+    const p = projectLatLngToSvg(place.lat, place.lng);
     setCamera({
       cx: p.x,
       cy: p.y,
-      zoom: focusedPlace.zone === 'duong-dong' ? 4.4 : 2.9,
+      zoom: place.zone === 'duong-dong' ? 4.4 : 2.9,
     });
   }, [focusedPlace]);
 
+  const activePlace = useMemo(
+    () => placesById.get(activePlaceId) ?? localizedPlaces[0],
+    [placesById, activePlaceId, localizedPlaces]
+  );
+
   const filteredPlaces = useMemo(
     () =>
-      filterPlaces(CULINARY_PLACES, {
+      filterPlaces(localizedPlaces, {
         zone: selectedZone,
         category: selectedCategory,
       }),
-    [selectedZone, selectedCategory]
+    [localizedPlaces, selectedZone, selectedCategory]
   );
 
   const markerScale = 1 / Math.pow(camera.zoom, 0.72);
@@ -181,12 +189,12 @@ export function PhuQuocIllustratedMap({
   const handleZoneSelect = (zone: IslandZone | 'all') => {
     setSelectedZone(zone);
     setCamera(zone === 'all' ? DEFAULT_CAMERA : ZONE_CAMERAS[zone]);
-    const nextPlaces = filterPlaces(CULINARY_PLACES, {
+    const nextPlaces = filterPlaces(localizedPlaces, {
       zone,
       category: selectedCategory,
     });
     if (nextPlaces.length > 0 && !nextPlaces.some((p) => p.id === activePlace.id)) {
-      setActivePlace(nextPlaces[0]);
+      setActivePlaceId(nextPlaces[0].id);
     }
   };
 
@@ -198,7 +206,7 @@ export function PhuQuocIllustratedMap({
   };
 
   const handleSelectPlace = (place: CulinaryPlace) => {
-    setActivePlace(place);
+    setActivePlaceId(place.id);
     const p = projectLatLngToSvg(place.lat, place.lng);
     setCamera((prev) => ({
       cx: p.x,
@@ -241,6 +249,7 @@ export function PhuQuocIllustratedMap({
   };
 
   const activeCat = CATEGORIES[activePlace.category];
+  const activeCatTr = dict.categories[activePlace.category];
 
   const cableStart = projectLatLngToSvg(10.0254, 104.0082);
   const cableEnd = projectLatLngToSvg(9.961, 104.018);
@@ -251,21 +260,15 @@ export function PhuQuocIllustratedMap({
     <section className="py-12 sm:py-16 bg-white border-b border-[#162E35]/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
-          <div>
+          <div className="min-w-0">
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#141718] tracking-tight">
-              {lang === 'vi' ? (
-                <>
-                  Bản đồ <span className="text-[#E1674C]">Ẩm thực</span> Phú Quốc
-                </>
-              ) : (
-                <>
-                  Phú Quốc <span className="text-[#E1674C]">Culinary</span> Map
-                </>
-              )}
+              {dict.map.titlePrefix}{' '}
+              <span className="text-[#E1674C]">{dict.map.titleHighlight}</span>{' '}
+              {dict.map.titleSuffix}
             </h1>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2 shrink-0">
             <button
               type="button"
               onClick={() => setShowRoads((v) => !v)}
@@ -280,7 +283,7 @@ export function PhuQuocIllustratedMap({
               ) : (
                 <EyeOff className="w-3.5 h-3.5" />
               )}
-              <span>{lang === 'vi' ? 'Đường xá' : 'Roads'}</span>
+              <span>{dict.map.roadsToggle}</span>
             </button>
 
             <button
@@ -293,7 +296,7 @@ export function PhuQuocIllustratedMap({
               }`}
             >
               <Compass className="w-3.5 h-3.5 text-[#E1674C]" />
-              <span>{lang === 'vi' ? 'Địa danh' : 'Labels'}</span>
+              <span>{dict.map.labelsToggle}</span>
             </button>
           </div>
         </div>
@@ -310,11 +313,11 @@ export function PhuQuocIllustratedMap({
                   : 'bg-[#FAF8F2] text-[#162E35] hover:bg-[#FDE9E3]'
               }`}
             >
-              {lang === 'vi' ? 'Toàn Đảo' : 'All Island'} ({CULINARY_PLACES.length})
+              {dict.map.allIsland} ({localizedPlaces.length})
             </button>
             {(Object.keys(ZONES) as IslandZone[]).map((zId) => {
-              const zone = ZONES[zId];
-              const count = CULINARY_PLACES.filter((p) => p.zone === zId).length;
+              const zoneTr = dict.zones[zId];
+              const count = localizedPlaces.filter((p) => p.zone === zId).length;
               return (
                 <button
                   key={zId}
@@ -326,7 +329,7 @@ export function PhuQuocIllustratedMap({
                       : 'bg-[#FAF8F2] text-[#162E35] hover:bg-[#FDE9E3]'
                   }`}
                 >
-                  {zone.label} ({count})
+                  {zoneTr.label} ({count})
                 </button>
               );
             })}
@@ -334,7 +337,7 @@ export function PhuQuocIllustratedMap({
 
           <div className="flex items-center gap-2 shrink-0">
             <label htmlFor="map-category-select" className="text-xs font-bold text-[#516B73]">
-              {lang === 'vi' ? 'Nhóm món:' : 'Cuisine:'}
+              {dict.map.cuisineLabel}
             </label>
             <select
               id="map-category-select"
@@ -342,10 +345,10 @@ export function PhuQuocIllustratedMap({
               onChange={(e) => setSelectedCategory(e.target.value as CulinaryCategory | 'all')}
               className="text-xs font-bold bg-[#FAF8F2] border border-[#162E35]/12 rounded-xl px-3 py-2 text-[#162E35] focus:outline-none focus:border-[#E1674C] cursor-pointer"
             >
-              <option value="all">{lang === 'vi' ? 'Tất cả hương vị' : 'All cuisines'}</option>
+              <option value="all">{dict.map.allCuisines}</option>
               {(Object.keys(CATEGORIES) as CulinaryCategory[]).map((catId) => (
                 <option key={catId} value={catId}>
-                  {CATEGORIES[catId].shortLabel}
+                  {dict.categories[catId].shortLabel}
                 </option>
               ))}
             </select>
@@ -359,7 +362,7 @@ export function PhuQuocIllustratedMap({
               <button
                 type="button"
                 onClick={() => handleZoomStep(0.75)}
-                aria-label={lang === 'vi' ? 'Phóng to bản đồ' : 'Zoom in'}
+                aria-label={dict.map.zoomInAria}
                 className="w-9 h-9 rounded-lg hover:bg-[#F4FAF8] text-[#162E35] flex items-center justify-center transition-colors cursor-pointer"
               >
                 <Plus className="w-4 h-4" />
@@ -367,7 +370,7 @@ export function PhuQuocIllustratedMap({
               <button
                 type="button"
                 onClick={() => handleZoomStep(-0.75)}
-                aria-label={lang === 'vi' ? 'Thu nhỏ bản đồ' : 'Zoom out'}
+                aria-label={dict.map.zoomOutAria}
                 className="w-9 h-9 rounded-lg hover:bg-[#F4FAF8] text-[#162E35] flex items-center justify-center transition-colors cursor-pointer"
               >
                 <Minus className="w-4 h-4" />
@@ -375,7 +378,7 @@ export function PhuQuocIllustratedMap({
               <button
                 type="button"
                 onClick={() => handleZoneSelect('all')}
-                aria-label={lang === 'vi' ? 'Đặt lại toàn đảo' : 'Reset map view'}
+                aria-label={dict.map.resetViewAria}
                 className="w-9 h-9 rounded-lg hover:bg-[#F4FAF8] text-[#24A4D3] flex items-center justify-center transition-colors cursor-pointer border-t border-[#162E35]/8"
               >
                 <RotateCcw className="w-4 h-4" />
@@ -383,7 +386,7 @@ export function PhuQuocIllustratedMap({
             </div>
 
             <div className="absolute top-3.5 left-3.5 z-20 bg-white/95 px-3 py-1.5 rounded-xl border border-[#162E35]/10 text-xs text-[#162E35] pointer-events-none">
-              <span className="font-extrabold">Phú Quốc</span>
+              <span className="font-extrabold">{dict.map.islandBadge}</span>
               <span className="text-[#516B73] mx-1.5">·</span>
               <span className="text-[#516B73] tabular-nums">{camera.zoom.toFixed(1)}x</span>
             </div>
@@ -396,7 +399,7 @@ export function PhuQuocIllustratedMap({
               onPointerUp={handlePointerUp}
               onPointerCancel={handlePointerUp}
               role="img"
-              aria-label="Bản đồ minh họa ẩm thực đảo Phú Quốc vẽ lại từ OpenStreetMap"
+              aria-label={dict.map.svgAriaLabel}
               className={`w-full h-full flex-1 select-none touch-none ${
                 isDragging ? 'cursor-grabbing' : 'cursor-grab'
               }`}
@@ -512,6 +515,7 @@ export function PhuQuocIllustratedMap({
                     const isCity = lbl.kind === 'city';
                     const isPark = lbl.kind === 'park';
                     const fontSize = (isCity ? 13 : 10.5) * markerScale;
+                    const translatedGeo = dict.geoLabels[lbl.name] ?? lbl.name;
                     return (
                       <text
                         key={lbl.name}
@@ -534,7 +538,7 @@ export function PhuQuocIllustratedMap({
                         strokeWidth={3.2 * markerScale}
                         strokeLinejoin="round"
                       >
-                        {lbl.name}
+                        {translatedGeo}
                       </text>
                     );
                   })}
@@ -545,6 +549,7 @@ export function PhuQuocIllustratedMap({
               <g>
                 {projectedPlaces.map(({ place, x, y }) => {
                   const cat = CATEGORIES[place.category];
+                  const catTr = dict.categories[place.category];
                   const isActive = activePlace.id === place.id;
                   const isHovered = hoveredId === place.id;
                   const r = (isActive ? 15.5 : isHovered ? 14 : 12) * markerScale;
@@ -565,7 +570,7 @@ export function PhuQuocIllustratedMap({
                       className="outline-none focus:outline-none"
                       role="button"
                       tabIndex={0}
-                      aria-label={`${place.name} - ${cat.shortLabel}`}
+                      aria-label={`${place.name} - ${catTr.shortLabel}`}
                       onKeyDown={(e) => {
                         if (e.key === 'Enter' || e.key === ' ') {
                           e.preventDefault();
@@ -643,22 +648,20 @@ export function PhuQuocIllustratedMap({
                   fontWeight="800"
                   fill="#162E35"
                 >
-                  {lang === 'vi' ? 'BẮC' : 'N'}
+                  {dict.map.compassNorth}
                 </text>
               </g>
             </svg>
 
             <div className="px-4 py-2 bg-white/95 border-t border-[#24A4D3]/20 flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#516B73]">
-              <span>OpenStreetMap · Đảo Phú Quốc</span>
+              <span>{dict.map.osmSourceLabel}</span>
               <span className="font-semibold text-[#162E35]">
-                {lang === 'vi'
-                  ? 'Kéo để di chuyển · Nhấn ghim để xem quán'
-                  : 'Drag to pan · Click pin to inspect spot'}
+                {dict.map.dragHint}
               </span>
             </div>
           </div>
 
-          <div className="lg:col-span-5 flex flex-col gap-4">
+          <div className="lg:col-span-5 flex flex-col gap-4 min-w-0">
             <AnimatePresence mode="wait">
               <motion.article
                 key={activePlace.id}
@@ -666,6 +669,7 @@ export function PhuQuocIllustratedMap({
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -4 }}
                 transition={{ duration: 0.18 }}
+                data-testid="map-inspector-card"
                 className="bg-white rounded-2xl border border-[#162E35]/10 p-4 sm:p-5"
               >
                 <div className="flex items-start gap-4 mb-3.5">
@@ -691,7 +695,7 @@ export function PhuQuocIllustratedMap({
                         }}
                       >
                         {activePlace.rank ? `#${activePlace.rank} · ` : ''}
-                        {activeCat.shortLabel}
+                        {activeCatTr.shortLabel}
                       </span>
                       {' · '}
                       {activePlace.zoneLabel}
@@ -718,7 +722,7 @@ export function PhuQuocIllustratedMap({
                     </span>
                   )}
                   <span className="font-semibold text-[#162E35]">
-                    {lang === 'vi' ? 'Nên thử: ' : 'Must-try: '}
+                    {dict.map.mustTryPrefix}
                     {activePlace.signatureDishes[0]}
                   </span>
                 </div>
@@ -729,7 +733,7 @@ export function PhuQuocIllustratedMap({
                     onClick={() => onOpenDetail(activePlace)}
                     className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#E1674C] hover:bg-[#cc553b] text-white text-xs font-bold transition-colors cursor-pointer whitespace-nowrap"
                   >
-                    <span>{lang === 'vi' ? 'Đọc chi tiết' : 'Read details'}</span>
+                    <span>{dict.map.readDetails}</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </button>
                 </div>
@@ -737,17 +741,18 @@ export function PhuQuocIllustratedMap({
             </AnimatePresence>
 
             <div className="bg-white rounded-2xl border border-[#162E35]/10 flex-1 flex flex-col overflow-hidden min-h-[260px] max-h-[360px]">
-              <div className="px-4 py-2.5 border-b border-[#162E35]/8 flex items-center justify-between bg-[#FAF8F2]">
+              <div className="px-4 py-2.5 border-b border-[#162E35]/8 flex flex-wrap items-center justify-between gap-2 bg-[#FAF8F2]">
                 <span className="text-xs font-extrabold text-[#162E35]">
-                  {lang === 'vi' ? 'Địa điểm trên bản đồ' : 'Map directory'} ({filteredPlaces.length})
+                  {dict.map.directoryTitle} ({filteredPlaces.length})
                 </span>
                 <span className="text-[11px] font-medium text-[#516B73]">
-                  {lang === 'vi' ? 'Nhấn để phóng tới vị trí' : 'Click to focus'}
+                  {dict.map.directoryHint}
                 </span>
               </div>
               <div className="flex-1 overflow-y-auto divide-y divide-[#162E35]/8 pq-scroll">
                 {filteredPlaces.map((place) => {
                   const cat = CATEGORIES[place.category];
+                  const catTr = dict.categories[place.category];
                   const isAct = place.id === activePlace.id;
                   return (
                     <button
@@ -772,7 +777,7 @@ export function PhuQuocIllustratedMap({
                           {place.shortName}
                         </p>
                         <p className="text-[11px] text-[#516B73] truncate">
-                          {cat.shortLabel} · {place.zoneLabel}
+                          {catTr.shortLabel} · {place.zoneLabel}
                         </p>
                       </div>
                       <MapPin

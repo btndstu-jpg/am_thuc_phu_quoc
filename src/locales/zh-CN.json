@@ -1,0 +1,1188 @@
+{
+  "meta": {
+    "title": "富国岛美食——珍珠岛味觉探索之旅",
+    "description": "探索基于 OpenStreetMap 绘制的富国岛互动美食地图，精选20家特色餐馆、当地风味菜肴及珍珠岛夜间美食集市。"
+  },
+  "nav": {
+    "brand": "富国岛美食",
+    "navAriaLabel": "主导航栏目",
+    "mobileNavAriaLabel": "移动端导航",
+    "openMenuAria": "打开导航菜单",
+    "closeMenuAria": "关闭菜单",
+    "langButtonAria": "选择显示语言",
+    "langMenuAria": "语言选项列表",
+    "folders": {
+      "ban-do-am-thuc": "美食地图",
+      "am-thuc-ban-dia": "本土美食",
+      "quan-ngon-quan-dep": "精选好店",
+      "thu-vien-anh": "影像画廊"
+    }
+  },
+  "hero": {
+    "islandBadge": "珍珠岛·富国岛",
+    "archiveTag": "地道风味与特区文献",
+    "titlePrefix": "本土",
+    "titleHighlight": "风味",
+    "description": "富国岛美食以浓郁的海洋与海岛风味吸引着四方宾客：从现场手压鲜粉的手拌粉（Bun Quay）、散发椰奶与香茅清香的鲭鱼茸粉（Bun Ken），到鲜鱿鱼粿条和生拌青鱼沙拉。每一道菜肴都独具韵味，共同塑造了深植于珍珠岛渔村生活的特色饮食文化。",
+    "ctaMap": "打开美食地图",
+    "ctaCatalog": "浏览精选好店",
+    "statDishes": "4道著名地方特产",
+    "statSpotsTemplate": "{count}处精选点位",
+    "statOsm": "OpenStreetMap 全岛地图",
+    "featuredBadge": "招牌特产 #1",
+    "mapBtn": "定位",
+    "detailsBtn": "详情"
+  },
+  "localCuisine": {
+    "kickerTemplate": "富国岛旅游指南 · {count}道本土风味体验",
+    "titlePrefix": "不可错过的",
+    "titleHighlight": "本土",
+    "titleSuffix": "风味菜肴",
+    "subtitle": "从阳东的清晨烟火到勒韦姆渔村的海上鱼排，这些菜肴紧扣着富国岛居民的日常生活。",
+    "localHighlight": "本土亮点",
+    "tryPrefix": "推荐尝试：",
+    "showOnMap": "在地图中查看",
+    "details": "详情",
+    "inspectAriaPrefix": "查看图片与详情：",
+    "openFeatureAriaPrefix": "查看专题：",
+    "issueNoPrefix": "第"
+  },
+  "map": {
+    "titlePrefix": "富国岛",
+    "titleHighlight": "美食",
+    "titleSuffix": "地图",
+    "roadsToggle": "道路网",
+    "labelsToggle": "地名标注",
+    "allIsland": "全岛",
+    "cuisineLabel": "菜系分类：",
+    "allCuisines": "全部风味",
+    "zoomInAria": "放大地图",
+    "zoomOutAria": "缩小地图",
+    "resetViewAria": "重置全岛视角",
+    "islandBadge": "富国岛",
+    "svgAriaLabel": "基于 OpenStreetMap 重绘的富国岛手绘风格美食地图",
+    "compassNorth": "北",
+    "osmSourceLabel": "OpenStreetMap · 富国岛",
+    "dragHint": "拖动平移 · 点击图钉查看点位",
+    "mustTryPrefix": "推荐尝试：",
+    "readDetails": "阅读详情",
+    "directoryTitle": "地图点位名录",
+    "directoryHint": "点击定位至该点"
+  },
+  "catalog": {
+    "kickerTemplate": "富国特区 · 共{count}处符合条件的地点",
+    "titlePrefix": "富国岛",
+    "titleHighlight": "人气餐厅",
+    "titleSuffix": "与景观美店",
+    "subtitle": "按酒吧与咖啡馆、正餐餐厅及本土风味餐馆分类筛选，快速锁定心仪餐桌。",
+    "searchPlaceholder": "搜索店铺、菜品...",
+    "searchAria": "搜索富国岛人气餐厅与美食",
+    "clearSearchAria": "清除关键词",
+    "surprisePick": "随机推荐",
+    "viewCurated": "精选视图",
+    "viewList": "列表视图",
+    "tablistAria": "精选好店子栏目",
+    "zoneLabel": "区域：",
+    "allZones": "富国全岛",
+    "emptyTitle": "未找到匹配的地点",
+    "emptyDesc": "请尝试清除搜索关键词，或切换回“全部地点”浏览完整名录。",
+    "showAllBtn": "查看全部地点",
+    "featuredPrefix": "招牌特色：",
+    "mustTryPrefix": "推荐尝试：",
+    "viewOnMap": "在地图中查看",
+    "mapShort": "地图",
+    "details": "详情",
+    "detailsAriaPrefix": "查看详情：",
+    "subfolders": {
+      "all": "全部地点",
+      "bar-cafe": "酒吧与咖啡馆",
+      "nha-hang": "正餐餐厅",
+      "quan-an-dia-phuong": "本土餐馆"
+    }
+  },
+  "spotlight": {
+    "ariaLabel": "互动点位轮播卡",
+    "kicker": "焦点推荐 · 逐家浏览",
+    "titlePrefix": "继续探索",
+    "titleHighlightTemplate": "{count}处",
+    "titleSuffix": "精选人气点位",
+    "prevAria": "上一家",
+    "nextAria": "下一家",
+    "openPhotoAriaPrefix": "打开图片：",
+    "featuredPrefix": "招牌特色：",
+    "viewOnMap": "在地图中查看",
+    "viewDetails": "查看详情",
+    "stripAria": "快速浏览列表"
+  },
+  "gallery": {
+    "kickerTemplate": "资料影像库 · 共{count}幅画面",
+    "titlePrefix": "富国岛",
+    "titleHighlight": "美食",
+    "titleSuffix": "影像画廊",
+    "subtitle": "近距离领略珍珠岛特色名吃、鲜活海鲜盛宴与蔚蓝海岸线上的餐饮风光。",
+    "allPhotos": "全部影像",
+    "openPhotoAriaPrefix": "放大图片",
+    "placeBtn": "查看店铺",
+    "closeAria": "关闭大图",
+    "prevAria": "上一张",
+    "nextAria": "下一张",
+    "viewOnMap": "在地图中定位",
+    "openDetails": "查看店铺详情",
+    "heroAlt": "富国岛特色美食——资料来源 Visit Phu Quoc",
+    "heroTitle": "珍珠岛富国岛特色美食总览",
+    "heroShortName": "珍珠岛美食",
+    "heroZoneLabel": "富国岛",
+    "heroCredit": "Visit Phu Quoc",
+    "fallbackCredit": "富国岛档案资料"
+  },
+  "modal": {
+    "photoAltTemplate": "{name} - 图片 {index}",
+    "closeAria": "关闭详情",
+    "prevAria": "上一张图片",
+    "nextAria": "下一张图片",
+    "viewPhotoAriaPrefix": "查看图片",
+    "fallbackCredit": "富国岛档案图片",
+    "topPrefix": "精选 #{rank}",
+    "addressLabel": "主店地址",
+    "hoursLabel": "营业时间",
+    "dishesLabel": "必尝招牌菜品",
+    "branchesLabel": "富国岛分店分布",
+    "locateOnMap": "在美食地图中定位"
+  },
+  "categories": {
+    "dac-san": {
+      "label": "本土特色风味",
+      "shortLabel": "本土特产",
+      "description": "手拌粉、椰奶鱼茸粉、海蟹米线粉与鲜鱿鱼粿条，尽显珍珠岛地道本味。"
+    },
+    "hai-san": {
+      "label": "鲜活海鲜与渔村",
+      "shortLabel": "海鲜",
+      "description": "当日出海捕捞海鲜、海上渔排餐厅以及闻名的生拌青鱼沙拉。"
+    },
+    "nuong-lau": {
+      "label": "烧烤、火锅与夜宵",
+      "shortLabel": "烧烤火锅",
+      "description": "药膳羊肉锅、炭火烧烤、平价夜宵馆及海滨篝火晚宴。"
+    },
+    "bistro-au": {
+      "label": "欧亚融合、餐酒馆与高空吧",
+      "shortLabel": "西餐餐酒",
+      "description": "创意青鱼披萨、日落海景餐桌及全景山丘高空酒吧。"
+    },
+    "chay-xanh": {
+      "label": "绿色健康与素食",
+      "shortLabel": "绿色素食",
+      "description": "古树荫下的自种香草食材与精致典雅的越南素食料理。"
+    },
+    "cho-dem": {
+      "label": "夜市与日落小镇",
+      "shortLabel": "夜市风情",
+      "description": "热闹非凡的夜间美食广场、海岸餐吧与绚丽海上烟花秀。"
+    }
+  },
+  "zones": {
+    "bac-dao": {
+      "label": "岛屿北部（北岛）",
+      "subtitle": "甘油 · 勒韦姆 · 库阿坎 · 库阿阳"
+    },
+    "duong-dong": {
+      "label": "阳东中心区",
+      "subtitle": "美食核心区 · 15处知名打卡地"
+    },
+    "duong-to": {
+      "label": "阳丝 – 咸宁",
+      "subtitle": "陈兴道主轴 · 咸宁渔村"
+    },
+    "nam-dao": {
+      "label": "岛屿南部 – 日落小镇",
+      "subtitle": "日落小镇 · 白沙滩 · 香岛"
+    }
+  },
+  "geoLabels": {
+    "Mũi Gành Dầu": "甘油角",
+    "Làng chài Rạch Vẹm": "勒韦姆渔村",
+    "Vườn Quốc gia Phú Quốc": "富国国家公园",
+    "Bãi Thơm": "香滩（Bai Thom）",
+    "Bãi Dài": "长滩（Bai Dai）",
+    "Cửa Cạn": "库阿坎",
+    "Bãi Ông Lang": "翁朗海滩",
+    "Dương Đông": "阳东",
+    "Làng chài Hàm Ninh": "咸宁渔村",
+    "Bãi Trường": "长海滩（Bai Truong）",
+    "Sân bay Phú Quốc": "富国国际机场",
+    "Bãi Sao": "白沙滩（Bai Sao）",
+    "Thị trấn Hoàng Hôn": "日落小镇",
+    "An Thới": "安泰",
+    "Hòn Thơm": "香岛"
+  },
+  "places": {
+    "bun-quay-kien-xay": {
+      "name": "Kien - Xay 手拌粉馆",
+      "shortName": "Kien - Xay 手拌粉",
+      "zoneLabel": "阳东坊",
+      "address": "富国岛阳东坊白藤街28号",
+      "branches": [
+        "1号店：阳东坊白藤街28号（周一至周四 7:00–00:00；周五至周日 6:45–00:00）",
+        "2号店：阳东坊陈兴道街71A号（7:00–21:15）",
+        "3号店：阳东坊陈富街222号对面巷内（7:00–10:30 及 17:00–22:30）",
+        "4号店：阳东坊阮忠直街（17:30–22:30）",
+        "5号店：甘油长滩 Grand World 上海街区 SA-01-43"
+      ],
+      "hours": "06:45 – 00:00（视分店而定）",
+      "summary": "店内现场挤压的新鲜米粉搭配手工虾滑、鱼饼、牛肉与鲜鱿，再淋上食客亲手调配的酸橘辣椒蘸酱。",
+      "story": "手拌粉（Bun Quay）是富国岛最具代表性的民间名吃。其最大特色在于现压现烫的新鲜米粉，配以弹性十足的自制虾滑、鱼糕、牛肉片和鲜鱿鱼。点睛之笔在于食客亲自用糖、盐、青金橘和研磨辣椒调制蘸料，清甜汤底搭配酸辣蘸汁，令人回味无穷。",
+      "signatureDishes": [
+        "虾滑鱼糕手拌粉",
+        "鲜鱿牛肉手拌粉",
+        "自调青橘辣椒蘸酱"
+      ],
+      "imageCredit": "Kien - Xay 手拌粉 · 富国特区电子信息门户"
+    },
+    "pizza-regina": {
+      "name": "Pizza Regina 富国岛",
+      "shortName": "Pizza Regina",
+      "zoneLabel": "阳东坊",
+      "address": "富国岛阳东坊第7街区陈兴道街100/2c号",
+      "hours": "11:00 – 22:00",
+      "summary": "换换西式口味的好去处，提供多种风味的手工披萨与汉堡，空间宽敞整洁，配料明码标价。",
+      "story": "如果想在海岛之旅中品尝西餐风味，Pizza Regina 是阳东备受好评的披萨专门店。店内提供多种配料丰富的披萨和汉堡，食材与价格透明直观，就餐环境宽敞整洁、轻松舒适。",
+      "signatureDishes": [
+        "意式烘焙披萨",
+        "牛肉与海鲜汉堡",
+        "鲜酱意面"
+      ],
+      "imageCredit": "富国特区电子信息门户"
+    },
+    "bun-ken-ut-luom": {
+      "name": "Ut Luom 椰奶鱼茸粉（Bun Ken）",
+      "shortName": "Ut Luom 椰奶鱼茸粉",
+      "zoneLabel": "阳东坊",
+      "address": "富国岛阳东坊4月30日街42号",
+      "hours": "06:00 – 12:00",
+      "summary": "富国岛传统风味粉面，细碎银鱼或梭鱼肉炒至酥香，融入浓醇椰浆、香茅与蒜香汤底。",
+      "story": "虽然在越南内陆鲜少见到，但 Bun Ken 在富国岛却深受食客喜爱。一碗正宗的椰奶鱼茸粉由细碎鱼茸、浓郁椰浆、青木瓜丝、新鲜香草和细米粉组成，经香茅、蒜末与辣椒翻炒出香的鱼茸更是整碗粉的灵魂所在。",
+      "signatureDishes": [
+        "椰浆梭鱼茸粉",
+        "酥香银鱼茸粉",
+        "青木瓜丝配海岛香草"
+      ],
+      "imageCredit": "富国特区电子信息门户"
+    },
+    "quan-ra-khoi": {
+      "name": "Ra Khoi 海鲜餐馆",
+      "shortName": "Ra Khoi 餐馆",
+      "zoneLabel": "阳东坊",
+      "address": "富国岛阳东坊4月30日街131号",
+      "hours": "09:00 – 22:00",
+      "summary": "阳东市中心老字号活鲜海鲜馆，玻璃水箱现挑现煮，以生拌青鱼沙拉、大龙虾、皮皮虾与海胆闻名。",
+      "story": "Ra Khoi 是阳东颇具口碑的活鲜餐厅。每日现捕海鲜养在透明海鲜池中供宾客现场挑选清蒸、白灼或炭烤。菜品丰富，涵盖大号龙虾、皮皮虾、海胆、石头鱼以及地道生拌青鱼沙拉。",
+      "signatureDishes": [
+        "招牌生拌青鱼沙拉",
+        "鲜活龙虾与皮皮虾",
+        "海胆与石头鱼"
+      ],
+      "imageCredit": "富国特区电子信息门户"
+    },
+    "lau-de-cay-duong": {
+      "name": "Cay Duong 羊肉火锅",
+      "shortName": "Cay Duong 羊肉锅",
+      "zoneLabel": "阳东坊",
+      "address": "富国岛阳东坊莫玖街54号",
+      "hours": "16:00 – 23:00",
+      "summary": "当地居民熟知的聚餐老店，羊肉经细致腌制入味，药膳火锅与炭烤风味浓郁，大厅宽敞。",
+      "story": "Cay Duong 羊肉火锅是岛民与食客夜晚聚会常去的熟悉去处。各种羊肉菜式在烹调前均经过充分腌制以去膻提香，宽敞的大厅十分适合家庭聚餐与朋友小酌。",
+      "signatureDishes": [
+        "药膳清炖羊肉火锅",
+        "原味炭烤羊肉",
+        "香炒入味羊肉"
+      ],
+      "imageCredit": "Lau De Cay Duong Phu Quoc"
+    },
+    "nha-hang-xin-chao": {
+      "name": "Xin Chao 富国岛海鲜餐厅",
+      "shortName": "Xin Chao 海鲜餐厅",
+      "zoneLabel": "阳东坊",
+      "address": "富国岛阳东坊陈兴道街66号",
+      "hours": "06:00 – 23:00",
+      "summary": "紧邻沙滩的双层海景餐厅：一层品尝当日新鲜海产与本土菜，二层为全海景休闲酒吧。",
+      "story": "Xin Chao 海鲜餐厅坐落于浪漫海岸线旁，深受游客与本地居民喜爱。鱼、虾、青蟹、鱿鱼、花蟹和生蚝等海产每日新鲜到店并按秘制配方烹调，一楼用餐区开阔通透，二楼酒吧则可伴海风小酌欣赏海天风光。",
+      "signatureDishes": [
+        "秘制配方鲜活海鲜",
+        "烤花蟹与烤生蚝",
+        "二层海景特调鸡尾酒"
+      ],
+      "imageCredit": "Xin Chao 富国岛餐厅"
+    },
+    "hu-tieu-muc-tu-huong": {
+      "name": "Tu Huong 鲜鱿鱼粿条馆",
+      "shortName": "Tu Huong 鲜鱿粿条",
+      "zoneLabel": "阳东坊",
+      "address": "富国岛阳东坊第1街区4月30日街42号",
+      "hours": "06:00 – 22:00",
+      "summary": "满满一碗脆嫩鲜鱿鱼、大虾仁与肉沫，搭配清澈鲜甜的大海风味高汤。",
+      "story": "来到富国岛若错过鲜鱿鱼粿条实属遗憾。Tu Huong 凭借满满海鲜的热气腾腾大碗粿条留住食客——脆甜的鲜鱿、饱满鲜虾、瘦肉末与脆蔬浸在清甜醇厚的高汤中，口口鲜香。",
+      "signatureDishes": [
+        "招牌特级鲜鱿鱼粿条",
+        "鲜虾鱿鱼肉沫粿条",
+        "酸辣海鲜蘸汁"
+      ],
+      "imageCredit": "Hu Tieu Muc Tu Huong"
+    },
+    "nha-ghe-phu-quoc": {
+      "name": "富国岛蟹屋（Crab House）",
+      "shortName": "富国岛蟹屋",
+      "zoneLabel": "阳东坊",
+      "address": "富国岛阳东坊阮廌街26号",
+      "hours": "07:00 – 22:00",
+      "summary": "温馨的双层海蟹主题餐厅，以帝王蟹、小龙虾、金瓯青蟹、蟹肉酥盒及清晨蟹肉粗粉闻名。",
+      "story": "Crab House 从醒目的外观到舒适宽敞的双层室内皆具特色。除帝王蟹、波士顿龙虾、金瓯青蟹等高端海味外，香气四溢的蟹肉千层酥（Pateso）与早晨供应的蟹肉粗面粉（Banh Canh Ghe）同样颇受欢迎。",
+      "signatureDishes": [
+        "特调酱汁帝王蟹与金瓯蟹",
+        "知名酥皮蟹肉酥盒",
+        "早市蟹肉粗粉"
+      ],
+      "imageCredit": "Crab House / Nha Ghe Phu Quoc"
+    },
+    "the-home-pizza": {
+      "name": "The Home Pizza 陈兴道店",
+      "shortName": "The Home Pizza",
+      "zoneLabel": "阳东坊",
+      "address": "富国岛阳东坊陈兴道街128号",
+      "hours": "11:00 – 23:00",
+      "summary": "将意式传统披萨工艺与越南本土食材创意结合——招牌青鱼披萨成为独特味觉符号。",
+      "story": "The Home Pizza 的独特之处在于用意式烤制技艺融合富国岛海产与越南各地鲜蔬香料。其中极具创意的富国岛青鱼披萨看似新奇，却口感和谐，是仅此一家能吃到的地道创新菜。",
+      "signatureDishes": [
+        "富国岛特色青鱼披萨",
+        "越南风味创意手工披萨",
+        "手工现制鲜意面"
+      ],
+      "imageCredit": "The Home Pizza Phu Quoc"
+    },
+    "quan-viet-phu-quoc": {
+      "name": "Quan Viet 富国岛家常菜馆",
+      "shortName": "Quan Viet 富国岛",
+      "zoneLabel": "阳东坊",
+      "address": "富国岛阳东坊阮忠直街261号",
+      "hours": "09:00 – 22:00",
+      "summary": "清爽通透的用餐环境，主打生拌青鱼沙拉、白千层菇汤、清蒸花蟹及陶煲焖军曹鱼等海岛家常宴。",
+      "story": "环境舒爽宜人的 Quan Viet 是寻觅清淡正宗海岛家常餐的理想去处。菜单汇聚生拌青鱼沙拉、富国岛时令白千层菇（Nam Tram）、鲜甜清蒸蟹、海鲜羹及醇厚陶煲鱼等经典风味。",
+      "signatureDishes": [
+        "生拌青鱼沙拉",
+        "富国岛白千层菇海鲜汤",
+        "清蒸花蟹与陶煲军曹鱼"
+      ],
+      "imageCredit": "Quan Viet Phu Quoc"
+    },
+    "nha-hang-la-gom": {
+      "name": "La Gom 素食餐厅（Vegetarian Kitchen）",
+      "shortName": "La Gom 素食餐厅",
+      "zoneLabel": "阳丝乡",
+      "address": "富国岛阳丝乡陈兴道街",
+      "hours": "10:00 – 22:00",
+      "summary": "雅致洁净的用餐空间，精制纯正越式菜肴与清雅素食，连初次尝试素食的宾客亦赞不绝口。",
+      "story": "La Gom 营造出静谧高雅的氛围，用心呈现纯正越南风味，尤以精致素食料理见长。调味层次丰富和谐，配合周到细致的服务，令素食爱好者与普通食客皆倍感愉悦。",
+      "signatureDishes": [
+        "精致越式素食套餐",
+        "养生菌菇火锅",
+        "本土鲜蔬沙拉"
+      ],
+      "imageCredit": "La Gom – Vegetarian Kitchen"
+    },
+    "bbq-koze": {
+      "name": "BBQ KOZE 富国岛烤肉",
+      "shortName": "BBQ KOZE 烤肉",
+      "zoneLabel": "阳丝乡",
+      "address": "富国岛阳丝乡陈兴道街129号",
+      "hours": "11:00 – 22:30",
+      "summary": "宽敞无烟排风桌边烤肉店，严选鲜牛肉拼盘，另有炒和牛粿条、冰爽冷面与香辣炒章鱼。",
+      "story": "面向岛上烤肉爱好者，BBQ KOZE 选用经过精挑细选的新鲜牛肉并配备高效排烟系统，用餐舒适无油烟负担。除桌边现烤外，和牛炒粿条、韩式冷面及辣炒八爪鱼也深受家庭与朋友聚会欢迎。",
+      "signatureDishes": [
+        "精选牛肉烤肉套餐",
+        "炒和牛粿条",
+        "冷面与辣炒章鱼"
+      ],
+      "imageCredit": "富国特区电子信息门户"
+    },
+    "trung-duong-marina": {
+      "name": "Trung Duong Marina 海鲜大酒楼",
+      "shortName": "Trung Duong Marina",
+      "zoneLabel": "阳东坊",
+      "address": "富国岛阳东坊4月30日街136号",
+      "hours": "09:00 – 23:00",
+      "summary": "场地宽敞大气的高端海鲜餐厅，以粒粒分明的蟹肉炒饭、海鲜火锅、青鱼沙拉与沙爹鱿鱼著称。",
+      "story": "Trung Duong Marina 凭借鲜活海产与稳定出品广获好评。蟹肉炒饭、鲜美海鲜火锅、青鱼沙拉与沙爹炒鱿鱼是多年热销招牌，大厅格局宽阔，适合团体及家庭宴请。",
+      "signatureDishes": [
+        "招牌蟹肉炒饭",
+        "鲜活海鲜火锅",
+        "青鱼沙拉与沙爹鱿鱼"
+      ],
+      "imageCredit": "Trung Duong Marina Phu Quoc"
+    },
+    "on-the-rocks": {
+      "name": "On The Rocks 悬石餐厅",
+      "shortName": "On The Rocks (Mango Bay)",
+      "zoneLabel": "库阿阳乡（翁朗）",
+      "address": "富国岛库阿阳乡黎叔雅街8巷 Mango Bay 内",
+      "hours": "07:00 – 22:30",
+      "summary": "建于翁朗天然海滨礁石之上——富国岛最浪漫的日落餐厅之一，主打精致欧亚融合料理。",
+      "story": "背靠葱郁林木、立于 Mango Bay 天然滨海礁岩上的 On The Rocks 是傍晚最受追捧的日落坐标。宾客可一边品尝融合当地海鲜与精妙调味的欧亚佳肴，一边静赏夕阳缓缓沉入海面。",
+      "signatureDishes": [
+        "精致欧亚融合料理",
+        "海岛风味炭烤海鲜",
+        "礁石畔日落鸡尾酒"
+      ],
+      "imageCredit": "On The Rock and On The Sand · Mango Bay Resort"
+    },
+    "banh-canh-ghe-quoc-anh": {
+      "name": "Quoc Anh 海蟹粗粉（Banh Canh Ghe）",
+      "shortName": "Quoc Anh 海蟹粉",
+      "zoneLabel": "阳东坊",
+      "address": "富国岛阳东坊阮忠直街176号",
+      "hours": "07:00 – 22:00",
+      "summary": "米线粉筋道爽滑，蟹肉饱满鲜甜，浸润在色泽红亮、浓稠适中的海鲜清汤之中。",
+      "story": "游览海鲜天堂富国岛怎能少了一碗 Quoc Anh 海蟹粗粉。修长弹滑的米粉不易软烂，配上紧实鲜甜的海蟹肉和久熬呈自然橙红色的微稠高汤，色香味俱佳。",
+      "signatureDishes": [
+        "整只海蟹粗粉",
+        "手拆蟹肉粗粉",
+        "佐餐马鲛鱼饼"
+      ],
+      "imageCredit": "富国特区电子信息门户"
+    },
+    "con-sao-quan": {
+      "name": "Con Sao 餐馆 – 勒韦姆海上鱼排",
+      "shortName": "Con Sao 渔排 (勒韦姆)",
+      "zoneLabel": "勒韦姆渔村",
+      "address": "富国岛勒韦姆村第5组",
+      "hours": "08:00 – 21:00",
+      "summary": "架设在勒韦姆碧蓝海水之上的茅草木屋鱼排——现场在网箱中亲手捞选鲜活海鲜即时烹制。",
+      "story": "Con Sao 餐馆以延伸至勒韦姆渔村浅海面的质朴木构草屋令人印象深刻。餐厅直接在屋底网箱养殖海鲜，保证极佳鲜度，食客可亲自挑选花蟹、海鲡鱼与海胆请店家即时烹调。",
+      "signatureDishes": [
+        "网箱现捞花蟹与军曹鱼",
+        "葱油烤海胆",
+        "北岛石斑鱼火锅"
+      ],
+      "imageCredit": "富国特区电子信息门户"
+    },
+    "quan-quen-ganh-dau": {
+      "name": "Quan Quen – 甘油平民餐馆",
+      "shortName": "Quan Quen 甘油店",
+      "zoneLabel": "甘油乡",
+      "address": "富国岛甘油乡连邑7号",
+      "hours": "10:00 – 22:30",
+      "summary": "北岛实惠整洁、服务亲切的平民海鲜馆，主打青鱼沙拉、海鲜火锅与农家鸡肉锅。",
+      "story": "Quan Quen 凭借洁净舒适的空间、迅速热情的服务以及亲民的价格赢得北岛游客青睐。招牌包括新鲜青鱼沙拉、热气腾腾的海鲜火锅、鸡肉火锅及各类时令小海鲜。",
+      "signatureDishes": [
+        "甘油生拌青鱼沙拉",
+        "平价鲜活海鲜锅",
+        "鸡肉火锅与烤海鲜"
+      ],
+      "imageCredit": "富国特区电子信息门户"
+    },
+    "tree-house-phu-quoc": {
+      "name": "Tree House 树屋餐厅",
+      "shortName": "Tree House 库阿坎",
+      "zoneLabel": "库阿坎乡",
+      "address": "富国岛库阿坎乡第4村",
+      "hours": "09:00 – 21:30",
+      "summary": "坐落于百年古树浓荫下的自然庭院，采用当地渔民直供海鲜搭配园内自种有机蔬果香草。",
+      "story": "Tree House 在天然古树蔽日形成的凉爽庭院中打造回归自然的用餐体验。所有海鲜均直接向周边渔民每日采购，再配以小院自栽时蔬与芳香草本，食材清鲜备至。",
+      "signatureDishes": [
+        "本地渔民当日直供海鲜",
+        "自种田园香草沙拉",
+        "地道海岛风味烹调"
+      ],
+      "imageCredit": "Tree House Phu Quoc"
+    },
+    "chuon-chuon-bistro": {
+      "name": "Chuon Chuon 山顶餐酒馆与高空吧",
+      "shortName": "Chuon Chuon 餐酒馆",
+      "zoneLabel": "阳东金星山（Sao Mai）",
+      "address": "富国岛阳东坊陈兴道街69号金星山顶",
+      "hours": "07:30 – 22:30",
+      "summary": "雄踞金星山高处俯瞰阳东全景与蔚蓝海岸，专注欧式料理、早午餐及日落全景鸡尾酒。",
+      "story": "占据金星山绝佳制高点的 Chuon Chuon Bistro & Skybar 饱览海滨小城与壮阔海景，是每逢黄昏最聚人气的打卡地。精致西餐与手工饮品伴着山巅海风，带来浪漫悠闲的云端时光。",
+      "signatureDishes": [
+        "山顶欧式正餐与早午餐",
+        "落日特调鸡尾酒",
+        "全景手冲咖啡与甜点"
+      ],
+      "imageCredit": "Chuon Chuon Bistro & Bar"
+    },
+    "nha-hang-hai-dang": {
+      "name": "Hai Dang 海灯餐厅 – 甘油",
+      "shortName": "Hai Dang 餐厅",
+      "zoneLabel": "甘油乡",
+      "address": "富国岛甘油区",
+      "hours": "09:00 – 23:00",
+      "summary": "背依葱郁山林、面朝开阔海滩，入夜后以沙滩酒吧与欢快海岸篝火聚会闻名。",
+      "story": "背靠青山、面向广阔甘油海滩的 Hai Dang 餐厅一到夜晚便焕发出勃勃生机。海滨酒吧、团队欢宴及沙滩篝火让宾客尽情融入珍珠岛自由奔放的夜生活。",
+      "signatureDishes": [
+        "沙滩炭火海鲜烧烤",
+        "夜间沙滩酒吧与篝火晚宴",
+        "甘油鲜活海鱼料理"
+      ],
+      "imageCredit": "编辑配图 · 地点源自富国特区门户"
+    },
+    "cho-dem-duong-dong": {
+      "name": "富国岛阳东夜市",
+      "shortName": "阳东夜市",
+      "zoneLabel": "阳东中心区",
+      "address": "富国岛阳东坊白藤街与武氏六街交汇处",
+      "hours": "17:00 – 23:30",
+      "summary": "珍珠岛最具烟火气的夜市中心——感受当地人夜生活与品尝炭烤海鲜街头美味的首选之地。",
+      "story": "阳东夜市以熙攘喧闹的灯火夜景吸引着络绎不绝的游人，是读懂海岛生活风貌的重要窗口，沿街林立炭火现烤鲜海产摊位与丰富街头小吃。",
+      "signatureDishes": [
+        "摊位现选炭烤海鲜",
+        "传统龙须糖与泰式炒冰",
+        "法式风味花生与胡椒特产"
+      ],
+      "imageCredit": "Visit Phu Quoc"
+    },
+    "cho-dem-vui-phet": {
+      "name": "VUI-Fest Bazaar 欢乐海滨夜市",
+      "shortName": "VUI-Fest Bazaar",
+      "zoneLabel": "南岛·日落小镇",
+      "address": "富国岛南部安泰坊日落小镇",
+      "hours": "16:00 – 00:00",
+      "summary": "越南首座滨海创意夜市，汇聚40余家特色美食与全国风物摊位及 Vietnam Selected 精选馆。",
+      "story": "VUI-Fest Bazaar 开创了越南海滨创意夜市先河，汇集40余处地方风味餐饮摊档、各地土特产以及 Vietnam Selected 精品超市，将逛吃、海滨漫步与街头艺术表演融为一体。",
+      "signatureDishes": [
+        "40+海滨与南北风味美食摊",
+        "冰爽精酿啤酒",
+        "Vietnam Selected 特色手信"
+      ],
+      "imageCredit": "Visit Phu Quoc"
+    },
+    "sunset-town-phu-quoc": {
+      "name": "日落小镇 – Sunset Town",
+      "shortName": "日落小镇",
+      "zoneLabel": "南岛·安泰",
+      "address": "富国岛南部安泰坊",
+      "hours": "全天开放 · 每晚烟花表演",
+      "summary": "绚丽的地中海风情滨海美食娱乐街区，云集临海餐厅、咖啡馆、酒吧及盛大海上艺术烟花秀。",
+      "story": "夜幕降临后的日落小镇化身为流光溢彩的美食演艺世界。南岛海岸线旁分布着一排排海景餐厅、咖啡厅与餐吧，游人举杯小酌之际即可仰望海上绽放的璀璨艺术烟花。",
+      "signatureDishes": [
+        "临海欧亚风情餐厅与酒吧",
+        "Sun Bavaria 百款国际自助",
+        "Kiss Bazaar 41家海滨市集"
+      ],
+      "imageCredit": "Visit Phu Quoc"
+    },
+    "taras-vinpearl-phu-quoc": {
+      "name": "Taras & The Delight 餐厅",
+      "shortName": "Taras 餐厅",
+      "zoneLabel": "北岛 Vinpearl 长滩",
+      "address": "富国岛甘油长滩 Vinpearl Wonderworld Taras 会所",
+      "hours": "06:00 – 22:00",
+      "summary": "逾1,350平方米典雅餐饮空间，供应国际风味自助与牛排、煎三文鱼及烤羊排等精品单点。",
+      "story": "位于长滩海岸 Vinpearl Wonderworld 内的 Taras 与 The Delight 带来五星级餐饮体验，超过1,350平方米的大厅同时提供丰盛东西方自助餐与星级厨师现烹牛排、羊排和香煎三文鱼。",
+      "signatureDishes": [
+        "精致牛排与烤羊排",
+        "香草黄油煎三文鱼",
+        "高档欧亚国际自助餐"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Vinpearl 富国岛"
+    },
+    "seashell-nemo-vinpearl": {
+      "name": "Seashell & Nemo 海景餐厅",
+      "shortName": "Seashell & Nemo",
+      "zoneLabel": "北岛 Vinpearl 长滩",
+      "address": "富国岛甘油长滩 Vinpearl Resort & Spa Ocean 与 Coral 翼楼",
+      "hours": "06:00 – 22:00",
+      "summary": "面向长滩的新古典主义海滨餐厅，专营富国岛鲜活海鲜自助盛宴与传统越南民族佳肴。",
+      "story": "设于 Vinpearl 度假酒店 Ocean 与 Coral 楼底层的两家餐厅面向长滩翡翠碧海，以新古典建筑拱廊配鲜活现烹海鲜台、传统越南美食及民族风情演出。",
+      "signatureDishes": [
+        "长滩鲜活海鲜自助",
+        "烤生蚝与清蒸龙虾",
+        "越南传统经典菜系"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Vinpearl 富国岛"
+    },
+    "almaz-phu-quoc": {
+      "name": "Almaz 富国岛国际美食中心",
+      "shortName": "Almaz 美食中心",
+      "zoneLabel": "甘油·长滩",
+      "address": "富国岛甘油乡长滩 Almaz Corona 美食中心",
+      "hours": "11:00 – 22:00",
+      "summary": "毗邻 Vinpearl 的国际餐饮街区，集合 Ozone 海鲜、百佳中餐厅、Bow Thai 泰菜、Chingu 韩式烤肉及 Topaz Ruby。",
+      "story": "坐落于富国岛联合中心（Phu Quoc United Center）的 Almaz 汇集多国名厨美食街区：既可在 Ozone 享用高端海鲜，亦可在百佳品尝烤鸭，或感受 Bow Thai 泰餐、Chingu 韩式烧烤及 Topaz Ruby 意式佳酿。",
+      "signatureDishes": [
+        "Ozone 高端海鲜与 Bow Thai 泰餐",
+        "百佳北京烤鸭与 Chingu 烤肉",
+        "Topaz Ruby 意式欧陆西餐"
+      ],
+      "imageCredit": "Vinpearl / Almaz Phu Quoc"
+    },
+    "com-nieu-ba-mien-grand-world": {
+      "name": "三域瓦煲饭（Com Nieu Ba Mien）– Grand World",
+      "shortName": "三域瓦煲饭",
+      "zoneLabel": "甘油 Grand World",
+      "address": "富国岛甘油乡长滩 Grand World 节庆大道",
+      "hours": "10:00 – 21:30",
+      "summary": "Grand World 内亲切温馨的越式家庭瓦煲饭，锅巴香脆，配焦糖瓦罐鱼、酸汤及白切肉渍茄。",
+      "story": "置身喧闹游乐的 Grand World，三域瓦煲饭成为家庭游客寻找平实家常味、价格合理的安心之选：香脆锅巴搭配焦香陶煲军曹鱼、清爽越式酸汤与脆爽渍茄，贴心暖胃。",
+      "signatureDishes": [
+        "金黄香脆瓦煲饭",
+        "陶煲焖鱼与越式酸汤",
+        "三域风味白切肉配渍茄"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Vinpearl 富国岛"
+    },
+    "cho-dem-grand-world": {
+      "name": "Grand World 夜市与水岸美食街",
+      "shortName": "Grand World 夜市",
+      "zoneLabel": "北岛 Grand World",
+      "address": "富国岛甘油长滩 Grand World 威尼斯运河及广场区",
+      "hours": "15:00 – 00:00",
+      "summary": "威尼斯运河畔的繁华美食带，云集 Mai Huong 活海鲜、海鲜大王餐厅及数十座夜间炭火烧烤档。",
+      "story": "被誉为北岛不夜美食地标的 Grand World 美食街与夜市，不仅包含 Mai Huong、Vua Hai San 等玻璃水池现选餐厅，更有成排炭火海鲜摊、手拌粉、咸宁花蟹及风味小食。",
+      "signatureDishes": [
+        "Mai Huong 水箱鲜活海鲜",
+        "咸宁花蟹与炭烤鱿鱼",
+        "威尼斯运河畔街头美食"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Vinpearl 富国岛"
+    },
+    "sunset-story-ganh-dau": {
+      "name": "Sunset Story 海岸海鲜咖啡厅",
+      "shortName": "Sunset Story 甘油",
+      "zoneLabel": "甘油角",
+      "address": "富国岛甘油乡甘油村第1组",
+      "hours": "09:00 – 22:00",
+      "summary": "甘油海滨极佳日落观景海鲜餐厅与咖啡厅，并提供往返 Vinpearl 及 Grand World 免费接驳车。",
+      "story": "坐落于甘油西岸微风海岸的 Sunset Story 屡屡入选 Vinpearl 周边高分赏落日海鲜地标。宾客可在海鲜池现挑龙虾、花蟹或芝士烤生蚝，悠然直面夕阳入海，且配备度假区接驳巴士十分便利。",
+      "signatureDishes": [
+        "蒜蓉黄油龙虾与清蒸花蟹",
+        "芝士烤生蚝与太阳晒干鱿鱼",
+        "西海岸落日景观咖啡"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Vinpearl 富国岛"
+    },
+    "40six-beach-haus": {
+      "name": "40six Beach Haus 甘油沙滩吧",
+      "shortName": "40six Beach Haus",
+      "zoneLabel": "甘油角",
+      "address": "富国岛甘油乡甘油村 DT45 省道第1组",
+      "hours": "10:00 – 22:00（周一休息）",
+      "summary": "紧贴甘油沙滩浪花的年轻海滨餐吧，以手工鸡尾酒与泰意创意融合小食倍受欢迎。",
+      "story": "距离 Vinpearl 仅数分钟车程，40six Beach Haus 以沙滩上的自由松弛感打动游人。海滨懒人沙发、轻柔音乐配手工特调鸡尾酒、海鲜 Tapas 与泰意融合料理，尽享惬意黄昏。",
+      "signatureDishes": [
+        "热带鸡尾酒与精酿啤酒",
+        "海鲜 Tapas 与香煎扇贝",
+        "海滩泰意风味融合菜"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Vinpearl 富国岛"
+    },
+    "nha-hang-bien-phuc-ngan": {
+      "name": "Phuc Ngan 海滨渔村餐馆",
+      "shortName": "Phuc Ngan 海鲜馆",
+      "zoneLabel": "甘油渔村",
+      "address": "富国岛甘油乡甘油渔村海滨",
+      "hours": "08:30 – 23:00",
+      "summary": "甘油渔村沙滩旁朴实亲民的地道海鲜小馆，价格实在，擅长青鱼沙拉、跳螺与椒盐烤扇贝柱。",
+      "story": "若想走出度假酒店寻找北岛渔家本味，Phuc Ngan 海滨餐馆便是合适去处。紧临潮汐海浪，米纸卷生拌青鱼、辣盐烤扇贝柱与香茅煮海螺价廉物美，鲜甜自然。",
+      "signatureDishes": [
+        "甘油生拌青鱼沙拉",
+        "辣盐炭烤扇贝柱（Coi Bien Mai）",
+        "跳螺与渔村时鲜海味"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Vinpearl 富国岛"
+    },
+    "mango-buffet-hon-thom": {
+      "name": "Mango Buffet 芒果海景自助餐厅 – 香岛",
+      "shortName": "Mango Buffet 香岛",
+      "zoneLabel": "南岛·香岛",
+      "address": "富国岛南部安泰 Sun World Hon Thom 香岛园区",
+      "hours": "11:00 – 15:00",
+      "summary": "香岛规模最大的高人气海景自助厅，集结越式菜肴、欧亚美馔、鲜海鲜与丰富热带甜点台。",
+      "story": "Mango Buffet Restaurant 凭借坐拥南岛碧海的开阔空间成为香岛最耀眼的午餐地标，琳琅满目的自助长台汇集富国岛海产、鲜蔬沙拉、烧烤档及越亚欧佳肴，为全天游玩补充元气。",
+      "signatureDishes": [
+        "香岛海鲜与烧烤自助",
+        "越南及欧亚丰盛菜品",
+        "沙拉台与热带甜品"
+      ],
+      "imageCredit": "Sun Paradise Land · 香岛"
+    },
+    "coconut-garden-hon-thom": {
+      "name": "Coconut Garden 椰林自助餐厅 – 香岛",
+      "shortName": "Coconut Garden",
+      "zoneLabel": "南岛·香岛",
+      "address": "富国岛安泰 Sun World Hon Thom 热带美食区",
+      "hours": "10:30 – 15:30",
+      "summary": "以热带椰林为灵感打造的绿意餐厅，供应老少皆宜的越南北中南三域风味传统自助。",
+      "story": "Coconut Garden 专为偏爱传统越南口味的香岛旅客而设。餐厅以亲切的热带椰树风貌营造舒适空间，奉上老少咸宜的三域经典家常自助美食。",
+      "signatureDishes": [
+        "越南三域风味自助",
+        "新鲜地道家庭料理",
+        "热带沙拉与海岛风味菜"
+      ],
+      "imageCredit": "Sun Paradise Land · 香岛"
+    },
+    "cho-que-hon-thom": {
+      "name": "Cho Que 乡集餐厅 – 香岛",
+      "shortName": "Cho Que 香岛",
+      "zoneLabel": "南岛·香岛",
+      "address": "富国岛安泰 Sun World Hon Thom 香岛园区",
+      "hours": "10:00 – 16:30",
+      "summary": "再现质朴越南乡村市集风貌的餐馆，主打民俗小吃与蕴含富国岛地方气息的风味料理。",
+      "story": "Cho Que 餐厅将传统越南农村集市的亲切景致搬到香岛，为在大型自助之外寻求轻巧地道民间菜肴和海岛特产的宾客带来惬意选择。",
+      "signatureDishes": [
+        "越南民间风味与地方名吃",
+        "青鱼沙拉与海岛风味粉面",
+        "传统民俗糕点"
+      ],
+      "imageCredit": "Sun Paradise Land · 香岛"
+    },
+    "slice-of-paradise-hon-thom": {
+      "name": "Slice of Paradise – 香岛",
+      "shortName": "Slice of Paradise",
+      "zoneLabel": "香岛 Aquatopia 水上乐园",
+      "address": "富国岛安泰 Sun World Hon Thom 近 Aquatopia 水上乐园",
+      "hours": "10:00 – 17:00",
+      "summary": "紧邻 Aquatopia 水上乐园的热带风情小馆，主打薄脆窑烤披萨、鲜酱意面与现代意式简餐。",
+      "story": "专为想在香岛换上西式口福的游客打造，Slice of Paradise 毗邻 Aquatopia 水上乐园，以脆底披萨、意面及冰饮提供轻便快捷的能量补给。",
+      "signatureDishes": [
+        "意式现烤披萨",
+        "意面与现代西式主食",
+        "热带清凉特饮"
+      ],
+      "imageCredit": "Sun Paradise Land · 香岛"
+    },
+    "sun-buns-hon-thom": {
+      "name": "Sun Buns 汉堡站 – 香岛 Aquatopia",
+      "shortName": "Sun Buns 香岛",
+      "zoneLabel": "香岛 Aquatopia 水上乐园",
+      "address": "富国岛安泰 Sun World Hon Thom Aquatopia 水上乐园内",
+      "hours": "09:30 – 17:00",
+      "summary": "水上乐园内的快捷美食点，供应现做汉堡、香脆炸鸡、薯条与冰镇饮品，方便亲子与青年组队补给。",
+      "story": "Sun Buns 是全天畅玩 Aquatopia 水上乐园的亲子家庭和青年朋友常去的快餐站，热乎牛肉堡、酥脆炸鸡及薯条随点随取，不耽误游乐时光。",
+      "signatureDishes": [
+        "牛肉汉堡与脆皮鸡堡",
+        "金黄炸鸡与薯条",
+        "便捷简餐饮品套餐"
+      ],
+      "imageCredit": "Sun Paradise Land · 香岛"
+    },
+    "sunshine-restaurant-coffee": {
+      "name": "Sunshine 餐厅与咖啡 – 香岛",
+      "shortName": "Sunshine Coffee",
+      "zoneLabel": "香岛缆车站",
+      "address": "富国岛安泰 Sun World Hon Thom 缆车站区",
+      "hours": "08:30 – 17:30",
+      "summary": "毗邻香岛跨海缆车站的通风餐厅咖啡馆，供应咖啡、鲜榨果汁、水果茶与简餐点心。",
+      "story": "坐落于香岛缆车站旁，Sunshine Restaurant & Coffee 是乘坐世界最长跨海三索缆车前后休整小憩的绝佳场所，供应各类咖啡、果汁、花果茶与轻食。",
+      "signatureDishes": [
+        "咖啡与热带鲜果汁",
+        "乘缆车前后精致简餐",
+        "冰茶与烘焙甜点"
+      ],
+      "imageCredit": "Sun Paradise Land · 香岛"
+    },
+    "panorama-san-ga-cafe": {
+      "name": "Panorama Cafe & San Ga Cafe – 香岛",
+      "shortName": "Panorama & San Ga 咖啡",
+      "zoneLabel": "南岛·香岛",
+      "address": "富国岛安泰香岛缆车站及观海山丘",
+      "hours": "08:30 – 18:00",
+      "summary": "两座开放式观海咖啡馆，直面蔚蓝大海与地中海风格缆车站，是香岛下午茶与赏落日的打卡名点。",
+      "story": "在香岛自然海景之间寻找静谧一隅时，Panorama Cafe 与 San Ga Cafe 以全景开阔视野迎接游人，点上一杯咖啡或鲜果汁配甜点，静待乘缆车返程前的绝美余晖。",
+      "signatureDishes": [
+        "落日海景咖啡与糕点",
+        "冰爽水果茶与鲜果汁",
+        "海景与缆车站观景平台"
+      ],
+      "imageCredit": "Sun Paradise Land · 香岛"
+    },
+    "kungfu-noodle-sunset-town": {
+      "name": "Kungfu Noodle 功夫面馆 – 富国岛",
+      "shortName": "Kungfu Noodle",
+      "zoneLabel": "日落小镇 VUI-Fest 夜市",
+      "address": "富国岛安泰坊日落小镇 VUI-Fest Bazaar 夜市",
+      "hours": "08:00 – 23:00",
+      "summary": "日落小镇海滨现场手工拉制的中华拉面，汤头醇厚鲜香，主打云吞面、叉烧撕鸡面与特制什锦面。",
+      "story": "位于 VUI-Fest 夜市中心海滨段的 Kungfu Noodle 以大厨现场演示手工拉面吸引游人驻足。筋道手拉面配合醇厚东亚汤头，可搭鲜肉云吞、蜜汁叉烧手撕鸡或特色杂锦浇头。",
+      "signatureDishes": [
+        "功夫手拉招牌面",
+        "鲜肉云吞与叉烧手撕鸡面",
+        "浓汤什锦特色面"
+      ],
+      "imageCredit": "Phu Quoc Trip · 日落小镇"
+    },
+    "lagoon-bbq-sunset-town": {
+      "name": "Lagoon 餐厅 – 烧烤与越式料理",
+      "shortName": "Lagoon BBQ",
+      "zoneLabel": "日落小镇威尼斯街",
+      "address": "富国岛安泰坊日落小镇威尼斯街 FB2-05 号",
+      "hours": "08:00 – 23:00",
+      "summary": "正对亲吻之桥的优雅海景餐厅，主打法式冰镇海鲜拼盘、烤涮火锅套餐及50余款欧亚精致菜肴。",
+      "story": "坐拥亲吻之桥与南岛海面的正面全景，Lagoon 餐厅适合情侣与家庭在黄昏柔光下欢聚。由五星厨师团队打造的50余道菜单囊括法式冰镇海鲜拼盘、高档烤涮套餐及越日韩多国美食。",
+      "signatureDishes": [
+        "法式冰镇海鲜拼盘",
+        "尊享烤肉与火锅套餐",
+        "50余款欧亚及越式佳肴"
+      ],
+      "imageCredit": "Phu Quoc Trip · 日落小镇"
+    },
+    "the-gangs-sunset-town": {
+      "name": "The Gangs Sunset – 日落小镇",
+      "shortName": "The Gangs Sunset",
+      "zoneLabel": "日落小镇阿马尔菲街",
+      "address": "富国岛安泰坊日落小镇阿马尔菲街65号",
+      "hours": "11:00 – 00:00",
+      "summary": "活力十足的露天餐吧带海景阳台，供应联合 East West 酿制的精酿啤酒、日本宫城生蚝、赤贝与炭烤拼盘。",
+      "story": "为日落小镇阿马尔菲街注入热情餐酒氛围的 The Gangs Sunset 兼具开阔庭院与浪漫海景露台，主打与 East West 合作酿造的专属精酿啤酒、宫城生蚝刺身及香辣烤物大拼盘。",
+      "signatureDishes": [
+        "The Gangs & East West 精酿啤酒",
+        "日本宫城生蚝与法式酱香螺",
+        "海鲜与肉类炭烤拼盘"
+      ],
+      "imageCredit": "Phu Quoc Trip · 日落小镇"
+    },
+    "green-tree-buffet-sunset-town": {
+      "name": "Green Tree 海鲜自助餐厅 – 日落小镇",
+      "shortName": "Green Tree 自助",
+      "zoneLabel": "南岛·日落小镇",
+      "address": "富国岛安泰坊日落小镇 FB3-03 号",
+      "hours": "08:00 – 22:00",
+      "summary": "逾百款鲜活海鲜自助盛宴，涵盖皮皮虾、琵琶虾、花蟹、刺身及热烤肉类，并附带日落小镇观景席。",
+      "story": "设于 FB3-03 区兼具舒适室内与观景户外席位，Green Tree 海鲜自助是家庭出游的人气选择，百余种菜式包括鲜鱿、皮皮虾、琵琶虾、青蟹、三文鱼吞拿鱼刺身与冰激凌甜品。",
+      "signatureDishes": [
+        "100+富国岛鲜活海鲜自助",
+        "琵琶虾、皮皮虾、花蟹与刺身",
+        "烤肉区与丰盛甜点台"
+      ],
+      "imageCredit": "Phu Quoc Trip · 日落小镇"
+    },
+    "draft-beer-sunset-town": {
+      "name": "Draft Beer 富国岛 – 海鲜与鲜啤",
+      "shortName": "Draft Beer 日落店",
+      "zoneLabel": "日落小镇阳关缆车站",
+      "address": "富国岛安泰坊日落小镇阳关缆车区 FB 03-02 号",
+      "hours": "09:30 – 23:00",
+      "summary": "正对亲吻之桥与海洋之吻舞台的户外餐吧——畅饮冰爽鲜啤同时品尝青鱼沙拉、富国鱼饼、蒜香皮皮虾并直面烟花。",
+      "story": "紧邻阳关缆车站的 Draft Beer 占据观赏亲吻之桥与《海洋之吻》演出的黄金视角，菜单深植海岛本味：生拌青鱼沙拉、富国炸鱼饼、蒜香炒皮皮虾与豉油清蒸石斑配冰鲜生啤。",
+      "signatureDishes": [
+        "青鱼沙拉与富国岛鱼饼",
+        "蒜香皮皮虾与清蒸石斑鱼",
+        "进口鲜啤配海上烟花视角"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sun World 日落小镇"
+    },
+    "yushima-japanese-sunset-town": {
+      "name": "Yushima 日式料理餐厅",
+      "shortName": "Yushima 日料",
+      "zoneLabel": "日落小镇地中海区",
+      "address": "富国岛安泰坊地中海 Sun Premier Village Primavera FB3-04B",
+      "hours": "14:00 – 22:00",
+      "summary": "极简雅致的开放式明档日料店，严选富国岛本地石斑鱼与梭鱼制刺身，搭配手工拉面、冷荞麦面与清酒。",
+      "story": "Yushima 将精致东瀛餐饮格调带入日落小镇，开放式板前让食客直观欣赏厨师切片技艺。本地新鲜石斑、梭鱼、马鲛鱼与墨鱼化作脆嫩刺身，佐以地道拉面及 Etsuno 清酒、梅酒。",
+      "signatureDishes": [
+        "富国岛石斑鱼与梭鱼刺身",
+        "地道日式拉面与冷荞麦面",
+        "Etsuno 清酒与日本梅酒"
+      ],
+      "imageCredit": "Phu Quoc Trip · 日落小镇"
+    },
+    "lucia-phu-quoc-sunset-town": {
+      "name": "Lucia 富国岛 – 餐厅与酒吧",
+      "shortName": "Lucia 富国岛",
+      "zoneLabel": "日落小镇威尼斯街",
+      "address": "富国岛安泰坊日落小镇威尼斯街 FB2-06 号",
+      "hours": "15:00 – 01:30",
+      "summary": "面向亲吻之桥的时尚餐酒吧，供应芝士焗蟹、伊比利亚黑猪、创意鸡尾酒，并有乐队现场驻唱与深夜 DJ。",
+      "story": "融汇古典雅致与地中海滨海风情的 Lucia 直面亲吻之桥和夜间烟花秀，以鲜活生蚝、芝士焗蟹、炉烤海鱼及伊比利亚猪肉配精美调酒、现场乐队和动感 DJ 嗨翻海滨夜晚。",
+      "signatureDishes": [
+        "芝士焗蟹与炉烤海鱼",
+        "伊比利亚黑猪肉与鲜生蚝",
+        "鸡尾酒吧、现场乐队与烟花秀"
+      ],
+      "imageCredit": "Phu Quoc Trip · 日落小镇"
+    },
+    "sorrento-restaurant-bar-sunset-town": {
+      "name": "Sorrento 餐厅与酒吧 – 日落小镇",
+      "shortName": "Sorrento 餐厅",
+      "zoneLabel": "日落小镇索伦托街",
+      "address": "富国岛安泰坊日落小镇索伦托街 FB03-01 号",
+      "hours": "09:00 – 23:00",
+      "summary": "毗邻阳关车站与《海洋之吻》剧场的五星级海鲜餐厅，招牌独家海参锅、梭子蟹锅与鲍鱼白千层菇锅。",
+      "story": "以繁华海滨步行街命名的 Sorrento 紧靠《海洋之吻》大秀舞台，环境古朴温馨并享无遮挡烟花视野，以独家海参锅、花蟹锅及白千层菇鲍鱼汤将本地珍馐演绎得淋漓尽致。",
+      "signatureDishes": [
+        "Sorrento 海参锅与花蟹锅",
+        "白千层菇鲍鱼锅与特调龙虾",
+        "葡萄酒与《海洋之吻》景观特饮"
+      ],
+      "imageCredit": "Phu Quoc Trip · 日落小镇"
+    },
+    "sun-bavaria-gastropub": {
+      "name": "Sun Bavaria 巴伐利亚精酿餐吧 – 日落小镇",
+      "shortName": "Sun Bavaria 餐吧",
+      "zoneLabel": "日落小镇海滨广场",
+      "address": "富国岛南部安泰坊日落小镇海滩",
+      "hours": "10:00 – 00:00",
+      "summary": "日落小镇标志性红顶临海餐吧，主打德式鲜酿精酿啤酒、欧亚料理及富国岛海鲜，尽赏海上交响乐晚宴秀。",
+      "story": "以其醒目的红色穹顶面向亲吻之桥与大海，Sun Bavaria GastroPub 设有通透双层与玻璃采光中庭。游客在欢快氛围中畅饮巴伐利亚风格鲜啤，品味欧洲与本地海产融合菜单，同场欣赏《海洋交响乐》。",
+      "signatureDishes": [
+        "巴伐利亚工艺鲜酿啤酒",
+        "欧陆美馔与富国岛海鲜",
+        "《海洋交响乐》晚宴大秀"
+      ],
+      "imageCredit": "Sun World · 日落小镇"
+    },
+    "gion-bar-sunset-town": {
+      "name": "Gion Bar – VUI-Fest 夜市小酒馆",
+      "shortName": "Gion Bar 日落店",
+      "zoneLabel": "日落小镇 VUI-Fest 夜市",
+      "address": "富国岛安泰坊日落小镇 VUI-Fest Bazaar 夜市",
+      "hours": "16:00 – 00:00",
+      "summary": "夜市中心率性开放的休闲餐吧，主打冰爽特饮、蒜盐薯条、炭烤羊排及海滨夜曲现场演出。",
+      "story": "置身欢腾热烈的 VUI-Fest 夜市，Gion Bar 是逛街赏日落后放松小酌的惬意驿站，露天席位配合轻快海滨音乐，烤羊排与香蒜薯条最适合朋友分享。",
+      "signatureDishes": [
+        "炭烤羊排",
+        "香蒜椒盐炸薯条",
+        "夜市海滨音乐与冰饮"
+      ],
+      "imageCredit": "Sun World · 日落小镇"
+    },
+    "eric-kayser-sunset-town": {
+      "name": "Eric Kayser 法式烘焙坊 – Sunset Bazaar",
+      "shortName": "Eric Kayser 烘焙坊",
+      "zoneLabel": "日落小镇 Sunset Bazaar",
+      "address": "富国岛安泰坊日落小镇 Sunset Bazaar 街区",
+      "hours": "08:00 – 22:00",
+      "summary": "Maison Kayser 品牌进驻珍珠岛的首家门店，每日烘焙天然酵母法包、法式酥点与海滨精致下午茶。",
+      "story": "作为知名烘焙品牌 Maison Kayser 在富国岛的首店，Eric Kayser 为 Sunset Bazaar 街区带来地道天然发酵法包、黄油牛角包与精致法式甜点，海景座位尤宜悠闲下午茶时光。",
+      "signatureDishes": [
+        "地道法棍与黄油可颂",
+        "Maison Kayser 手工西点",
+        "海景下午茶与咖啡"
+      ],
+      "imageCredit": "Sun World · 日落小镇"
+    },
+    "tau-hu-di-tu-sunset-town": {
+      "name": "Di Tu 四婶热豆花 – VUI-Fest 夜市",
+      "shortName": "Di Tu 热豆花",
+      "zoneLabel": "日落小镇 VUI-Fest 夜市",
+      "address": "富国岛安泰坊日落小镇 VUI-Fest Bazaar 夜市",
+      "hours": "16:30 – 23:30",
+      "summary": "VUI-Fest 夜市中质朴温柔的街头甜品，温热滑嫩的原味豆花配暖胃姜糖水与手工珍珠小料。",
+      "story": "在喧闹缤纷的 VUI-Fest 夜市里，Di Tu 热豆花凭借家常亲切的街头好味留住旅人。一碗散发自然豆香的嫩滑热豆花浇上温和姜糖水，佐以手工香兰珍珠，为海滨之夜画上温柔句点。",
+      "signatureDishes": [
+        "姜糖水热豆花",
+        "手工斑斓珍珠豆花",
+        "夜市清爽甜品"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Sun World"
+    },
+    "sunset-tiger-tea-sunset-town": {
+      "name": "Sunset Tiger Tea – 日落小镇",
+      "shortName": "Sunset Tiger Tea",
+      "zoneLabel": "南岛·日落小镇",
+      "address": "富国岛安泰坊日落小镇步行街",
+      "hours": "14:00 – 23:00",
+      "summary": "主打黑糖珍珠奶茶与独家特调果茶的青春饮品小店，随买随走伴您漫步色彩街巷欣赏夕阳。",
+      "story": "Sunset Tiger Tea 是漫步日落小镇绚丽步行街时的清新打卡站，从醇厚黑糖珍珠鲜奶到特调热带水果茶，老少皆宜、清凉解渴。",
+      "signatureDishes": [
+        "黑糖珍珠鲜奶茶",
+        "独家热带鲜果茶",
+        "海滨漫步外带冷饮"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Sun World"
+    },
+    "cafe-runam-sunset-town": {
+      "name": "Cafe RuNam – 日落小镇八角亭",
+      "shortName": "Cafe RuNam",
+      "zoneLabel": "日落小镇八角亭",
+      "address": "富国岛安泰坊日落小镇八角亭区（《海洋之吻》舞台旁）",
+      "hours": "08:00 – 23:00",
+      "summary": "紧邻《海洋之吻》剧场的静雅露天咖啡馆，正对亲吻之桥，坐拥绝美落日海景与夜间绚丽烟花。",
+      "story": "安设于《海洋之吻》演出场地旁的八角亭内，Cafe RuNam 在喧嚣娱乐中心开辟出一方优雅静谧的角落，宾客可直面亲吻之桥与海面，从暮色四合一路品味越南精品咖啡至璀璨烟花满天。",
+      "signatureDishes": [
+        "RuNam 精品越南咖啡",
+        "茗茶、点心与下午茶特饮",
+        "正对亲吻之桥与烟花视角"
+      ],
+      "imageCredit": "Sun World · 日落小镇"
+    },
+    "nha-be-thuan-kieu-2": {
+      "name": "Thuan Kieu 2 海上鱼排 – 咸宁",
+      "shortName": "Thuan Kieu 2 鱼排",
+      "zoneLabel": "咸宁渔村码头",
+      "address": "富国岛咸宁乡咸宁渔村码头区",
+      "hours": "08:00 – 22:00",
+      "summary": "咸宁码头知名海上木排餐厅，面对东海吹风赏景，主打船上直采活海鲜原汁原味烹调。",
+      "story": "紧邻咸宁渔村码头的 Thuan Kieu 2 鱼排以开阔通风的临水格局与整洁环境著称，每日由渔船直供活海鲜，注重清蒸等本味做法以保留咸宁花蟹、龙虾及海螺的原鲜甜润。",
+      "signatureDishes": [
+        "鱼排现挑清蒸咸宁花蟹",
+        "鲜活龙虾与海鱼",
+        "辣盐烤香螺与海蛤"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Sun Paradise Land"
+    },
+    "nha-be-be-ghe-ham-ninh": {
+      "name": "Be Ghe 海上鱼排 – 咸宁渔村",
+      "shortName": "Be Ghe 鱼排",
+      "zoneLabel": "咸宁勒咸村",
+      "address": "富国岛咸宁乡咸宁渔村勒咸村",
+      "hours": "09:00 – 22:00",
+      "summary": "勒咸村深受好评的平民渔排餐厅，招牌豉油蒸石斑、芝士焗生蚝、葱油烤海胆及白千层菇炒海鲜。",
+      "story": "坐落于咸宁勒咸村的 Be Ghe 鱼排以质朴热情和实惠价格广受喜爱，除肉质饱满的咸宁花蟹与蟹肉炒饭外，清甜豉油石斑、浓香芝士生蚝、蒜蓉琵琶虾和白千层菇炒海鲜皆有口皆碑。",
+      "signatureDishes": [
+        "豉油蒸石斑与咸宁花蟹",
+        "芝士焗生蚝与葱香烤海胆",
+        "白千层菇炒海鲜与蟹肉饭"
+      ],
+      "imageCredit": "Sun Paradise Land · 咸宁渔村"
+    },
+    "son-trang-quan-ham-ninh": {
+      "name": "Son Trang 餐馆 – 咸宁渔村",
+      "shortName": "Son Trang 餐馆",
+      "zoneLabel": "咸宁渔村尽头",
+      "address": "富国岛咸宁乡咸宁渔村路尽头",
+      "hours": "09:00 – 22:00",
+      "summary": "渔村深处的静谧海味餐桌，以葱油烤皮皮虾、芝士海胆、酿墨鱼及鲜活咸宁石斑鱼赢得好评。",
+      "story": "相较热闹的码头中心区，位于咸宁村尾的 Son Trang 餐馆更适合喜欢安静听涛用餐的旅人，凭实在价格与出色鲜度赢得良好口碑。",
+      "signatureDishes": [
+        "葱油烤皮皮虾",
+        "芝士焗海胆",
+        "鲜酿鱿鱼与咸宁鲜石斑"
+      ],
+      "imageCredit": "Sun Paradise Land · 咸宁渔村"
+    },
+    "nha-be-tinh-bien-ham-ninh": {
+      "name": "Tinh Bien 海上鱼排 – 咸宁",
+      "shortName": "Tinh Bien 鱼排",
+      "zoneLabel": "咸宁渔村",
+      "address": "富国岛咸宁乡咸宁渔村",
+      "hours": "08:30 – 22:00",
+      "summary": "水上轻摇的浪漫海滨鱼排，主打肉厚甘甜的咸宁花蟹、海蟹、鲜鱿鱼与现捞贝类。",
+      "story": "Tinh Bien 鱼排是提及咸宁海鲜时总会被记起的老牌去处。伴着傍晚海风在海面上随波微荡，宾客亲自挑拣满膏花蟹、青蟹、鲜鱿鱼，当场烹制原汁原味的本岛鲜甜。",
+      "signatureDishes": [
+        "肉厚清蒸咸宁花蟹",
+        "姜丝蒸鱿鱼与青蟹",
+        "鱼排现煮新鲜海螺"
+      ],
+      "imageCredit": "Sun Paradise Land · 咸宁渔村"
+    },
+    "nha-hang-bien-xanh-ham-ninh": {
+      "name": "Bien Xanh 碧海海鲜餐厅 – 咸宁",
+      "shortName": "Bien Xanh 餐厅",
+      "zoneLabel": "咸宁渔村中心区",
+      "address": "富国岛咸宁乡咸宁渔村中心",
+      "hours": "08:00 – 22:00",
+      "summary": "咸宁中心知名大排档级餐厅，擅长海味花蟹锅、炒军曹鱼块、青鱼沙拉、菌菇蟹饼与蒜蓉皮皮虾。",
+      "story": "坐落于咸宁渔村核心区，Bien Xanh 餐厅凭借丰富菜单、上菜迅速和实在价位广受团队与家庭赞誉：热乎蟹肉火锅、米纸卷青鱼沙拉、菌酱蟹饼及白千层菇海鲜汤皆颇具本土风味。",
+      "signatureDishes": [
+        "花蟹火锅与菌菇酱蟹饼",
+        "爆炒军曹鱼块与青鱼沙拉",
+        "蒜香皮皮虾与白千层菇汤"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Sun Paradise Land"
+    },
+    "be-ha-quyen-ham-ninh": {
+      "name": "Ha Quyen 鱼排 – 咸宁渔村",
+      "shortName": "Ha Quyen 鱼排",
+      "zoneLabel": "咸宁渔村",
+      "address": "富国岛咸宁乡咸宁渔村",
+      "hours": "08:30 – 22:00",
+      "summary": "深受本地渔民信任的活鲜鱼排，网箱直养，称重透明公道，老少皆宜的平价之选。",
+      "story": "经众多本地渔民推荐的 Ha Quyen 鱼排依托水下网箱直养活鲜，服务规范、计价透明，您可直接挑选游水海产指定清蒸、烧烤或酸子酱爆炒。",
+      "signatureDishes": [
+        "渔排现场称重活海鲜",
+        "清蒸花蟹与咸宁龙虾",
+        "平价鲜鱿与各类海螺"
+      ],
+      "imageCredit": "Sun Paradise Land · 咸宁渔村"
+    },
+    "nha-hang-kim-cuong-ham-ninh": {
+      "name": "Kim Cuong 金刚海鲜餐厅 – 咸宁",
+      "shortName": "Kim Cuong 餐厅",
+      "zoneLabel": "咸宁勒咸村",
+      "address": "富国岛咸宁乡咸宁渔村勒咸村",
+      "hours": "10:00 – 22:00",
+      "summary": "勒咸村以出品神速、海味鲜爽、待客周到著称的家庭聚餐好店。",
+      "story": "位于勒咸村的 Kim Cuong 餐厅是想高效吃上鲜甜咸宁海产的家庭与团队理想之选，清蒸花蟹、烤虾鱿及全家福海鲜锅快速出锅、热腾上桌。",
+      "signatureDishes": [
+        "快速出品清蒸咸宁花蟹",
+        "原味烤蒸海鲜拼盘",
+        "勒咸家庭风味海鲜锅"
+      ],
+      "imageCredit": "Sun Paradise Land · 咸宁渔村"
+    },
+    "long-beach-resort-restaurant": {
+      "name": "Long Beach 度假村海鲜餐厅",
+      "shortName": "Long Beach 餐厅",
+      "zoneLabel": "阳东陈兴道 · 顺游白沙滩",
+      "address": "富国岛阳东坊第7街区陈兴道街124号",
+      "hours": "07:00 – 22:30",
+      "summary": "紧靠海滩的大型度假餐厅，供应活虾、花蟹、生蚝、海胆及热情的海滩烧烤派对套餐。",
+      "story": "常与阳东—白沙滩行程串联的 Long Beach 餐厅拥有开阔的临海庭院与多处通风用餐区，呈现鲜活虾蟹蚝胆以及氛围热闹的沙滩户外烧烤宴。",
+      "signatureDishes": [
+        "海滩户外海鲜烧烤",
+        "鲜虾、花蟹、生蚝与海胆",
+        "多人团队烧烤与火锅套餐"
+      ],
+      "imageCredit": "Sun World · 富国岛"
+    },
+    "quan-my-lan-bai-sao": {
+      "name": "My Lan 美兰餐馆 – 白沙滩",
+      "shortName": "My Lan 白沙滩",
+      "zoneLabel": "安泰白沙滩",
+      "address": "富国岛南岛安泰坊第4村（白沙滩）",
+      "hours": "08:00 – 22:00",
+      "summary": "白沙滩细浪边的通透草棚餐馆，供应烤扇贝柱、小鲨鱼火锅、葱油烤海胆及越欧家常佳肴。",
+      "story": "My Lan 是游客在白沙滩戏水游泳后的经典歇脚地。敞亮草棚紧贴白沙碧海，清风拂面之际品尝炭烤带子贝柱、酸辣鱼锅与葱油海胆，格外舒心。",
+      "signatureDishes": [
+        "炭烤扇贝柱与鲜鱼火锅",
+        "葱香烤海胆",
+        "白沙滩海鲜与越欧餐点"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Sun World"
+    },
+    "paradiso-bai-sao": {
+      "name": "Paradiso 天堂海滩餐厅 – 白沙滩",
+      "shortName": "Paradiso 白沙滩",
+      "zoneLabel": "安泰白沙滩",
+      "address": "富国岛南岛安泰坊第4村（白沙滩）",
+      "hours": "08:00 – 21:00",
+      "summary": "直面碧海坐落于白沙滩椰林树影下，以蟹肉炒饭、鲜活海产及网红海边秋千驰名。",
+      "story": "Paradiso 就设在古椰林下的洁白细沙上，既是轻松海鲜馆，也是面向翡翠海水、拥有标志性沙滩秋千的拍照打卡点，戏水后来上一份鲜香蟹肉炒饭配冰鲜椰青格外畅快。",
+      "signatureDishes": [
+        "白沙滩招牌蟹肉炒饭",
+        "鲜海鲜配清甜冰椰青",
+        "海边秋千与椰林拍照地标"
+      ],
+      "imageCredit": "编辑配图 · 推荐源自 Sun World"
+    },
+    "quan-bai-sao": {
+      "name": "白沙滩平价海滨餐馆",
+      "shortName": "白沙滩餐馆",
+      "zoneLabel": "安泰白沙滩",
+      "address": "富国岛南岛安泰坊白沙滩",
+      "hours": "08:00 – 21:30",
+      "summary": "白沙滩边宽敞实惠的平民小馆，精选蟹肉饭、生拌青鱼沙拉、烤扇贝柱及欧亚风味菜。",
+      "story": "紧挨白沙滩海岸线，该餐馆价格平易近人，深受自由行小团体和亲子家庭青睐，菜单覆盖蟹肉饭、青鱼沙拉、炭烤贝柱及越南与欧洲常见主食。",
+      "signatureDishes": [
+        "白沙滩蟹肉饭与青鱼沙拉",
+        "炭烤扇贝柱",
+        "海滨平价时鲜海味"
+      ],
+      "imageCredit": "Sun World · 富国岛白沙滩"
+    },
+    "quan-ai-si-bungalow-bai-sao": {
+      "name": "Ai Si 木屋餐馆 – 白沙滩",
+      "shortName": "Ai Si Bungalow",
+      "zoneLabel": "安泰白沙滩",
+      "address": "富国岛南岛安泰坊白沙滩",
+      "hours": "07:30 – 21:30",
+      "summary": "白沙滩旁宁静舒适的餐饮小院，专注地道质朴的传统越南家常风味，价位温和。",
+      "story": "不同于周边主打多国料理的大型餐厅，Ai Si Bungalow 保持了质朴温暖的越式家常烹调风格，天然海风伴随清幽木屋环境，适合上午戏水后静享一餐暖心饭菜。",
+      "signatureDishes": [
+        "珍珠岛传统越式家常套餐",
+        "地道农家风味烹调海鲜",
+        "临海宁静木屋庭院体验"
+      ],
+      "imageCredit": "Sun World · 富国岛白沙滩"
+    }
+  }
+}

@@ -1,0 +1,1188 @@
+{
+  "meta": {
+    "title": "Gastronomie de Phu Quoc — Voyage culinaire sur l'Ile des Perles",
+    "description": "Explorez la carte gastronomique interactive de Phu Quoc basee sur OpenStreetMap, notre selection Top 20 et les marches nocturnes de l'Ile des Perles."
+  },
+  "nav": {
+    "brand": "Gastronomie de Phu Quoc",
+    "navAriaLabel": "Sections principales",
+    "mobileNavAriaLabel": "Navigation mobile",
+    "openMenuAria": "Ouvrir le menu de navigation",
+    "closeMenuAria": "Fermer le menu",
+    "langButtonAria": "Choisir la langue d'affichage",
+    "langMenuAria": "Liste des langues",
+    "folders": {
+      "ban-do-am-thuc": "Carte gastronomique",
+      "am-thuc-ban-dia": "Cuisine locale",
+      "quan-ngon-quan-dep": "Bonnes adresses",
+      "thu-vien-anh": "Galerie photo"
+    }
+  },
+  "hero": {
+    "islandBadge": "Ile des Perles de Phu Quoc",
+    "archiveTag": "Saveurs locales & Archives de la zone speciale",
+    "titlePrefix": "Cuisine",
+    "titleHighlight": "locale",
+    "description": "La gastronomie de Phu Quoc séduit les voyageurs par ses spécialités imprégnées de la mer et de l'île, du bun quay aux nouilles fraîches pressées sur place et du bun ken au lait de coco parfumé jusqu'au hu tieu aux calamars et à la salade de hareng frais. Chaque plat affirme une identité singulière, étroitement liée à la vie quotidienne des villages de pêcheurs de l'Ile des Perles.",
+    "ctaMap": "Ouvrir la carte gastronomique",
+    "ctaCatalog": "Voir les bonnes adresses",
+    "statDishes": "4 spécialités emblématiques",
+    "statSpotsTemplate": "{count} adresses sélectionnées",
+    "statOsm": "Carte OpenStreetMap",
+    "featuredBadge": "Spécialité #1",
+    "mapBtn": "Localiser",
+    "detailsBtn": "Détails"
+  },
+  "localCuisine": {
+    "kickerTemplate": "Guide de Phu Quoc · {count} saveurs authentiques",
+    "titlePrefix": "Les plats",
+    "titleHighlight": "locaux",
+    "titleSuffix": "incontournables",
+    "subtitle": "Les mets qui rythment la vie des habitants de Phu Quoc, des petits matins de Duong Dong aux maisons flottantes de Rach Vem.",
+    "localHighlight": "Coup de cœur local",
+    "tryPrefix": "À goûter : ",
+    "showOnMap": "Voir sur la carte",
+    "details": "Détails",
+    "inspectAriaPrefix": "Voir photos et informations de",
+    "openFeatureAriaPrefix": "Ouvrir la fiche de",
+    "issueNoPrefix": "N°"
+  },
+  "map": {
+    "titlePrefix": "Carte",
+    "titleHighlight": "gastronomique",
+    "titleSuffix": "de Phu Quoc",
+    "roadsToggle": "Voirie",
+    "labelsToggle": "Toponymes",
+    "allIsland": "Toute l'île",
+    "cuisineLabel": "Catégorie :",
+    "allCuisines": "Toutes les saveurs",
+    "zoomInAria": "Agrandir la carte",
+    "zoomOutAria": "Réduire la carte",
+    "resetViewAria": "Recentrer sur toute l'île",
+    "islandBadge": "Phu Quoc",
+    "svgAriaLabel": "Carte illustrée de la gastronomie de l'île de Phu Quoc réalisée à partir d'OpenStreetMap",
+    "compassNorth": "N",
+    "osmSourceLabel": "OpenStreetMap · Ile de Phu Quoc",
+    "dragHint": "Glisser pour déplacer · Cliquer sur un repère pour explorer",
+    "mustTryPrefix": "À goûter : ",
+    "readDetails": "Lire la fiche",
+    "directoryTitle": "Adresses sur la carte",
+    "directoryHint": "Cliquer pour centrer la vue"
+  },
+  "catalog": {
+    "kickerTemplate": "Zone speciale de Phu Quoc · {count} adresses correspondantes",
+    "titlePrefix": "Bonnes tables &",
+    "titleHighlight": "beaux cadres",
+    "titleSuffix": "à Phu Quoc",
+    "subtitle": "Parcourez nos sélections entre Bars & cafés, Restaurants et Tables locales pour trouver rapidement l'étape idéale.",
+    "searchPlaceholder": "Rechercher un lieu, un plat...",
+    "searchAria": "Rechercher des restaurants et spécialités à Phu Quoc",
+    "clearSearchAria": "Effacer la recherche",
+    "surprisePick": "Suggestion aléatoire",
+    "viewCurated": "Sélection",
+    "viewList": "Liste",
+    "tablistAria": "Sous-catégories d'établissements",
+    "zoneLabel": "Secteur :",
+    "allZones": "Toute l'île de Phu Quoc",
+    "emptyTitle": "Aucun établissement correspondant",
+    "emptyDesc": "Effacez votre recherche ou revenez à Tous les lieux pour afficher l'ensemble du guide.",
+    "showAllBtn": "Tout afficher",
+    "featuredPrefix": "Spécialité : ",
+    "mustTryPrefix": "À goûter : ",
+    "viewOnMap": "Voir sur la carte",
+    "mapShort": "Carte",
+    "details": "Détails",
+    "detailsAriaPrefix": "Voir les détails de",
+    "subfolders": {
+      "all": "Tous les lieux",
+      "bar-cafe": "Bars & cafés",
+      "nha-hang": "Restaurants",
+      "quan-an-dia-phuong": "Tables locales"
+    }
+  },
+  "spotlight": {
+    "ariaLabel": "Carrousel interactif Spotlight des adresses",
+    "kicker": "Spotlight · Parcourir adresse par adresse",
+    "titlePrefix": "Découvrir encore",
+    "titleHighlightTemplate": "{count} adresses",
+    "titleSuffix": "remarquables",
+    "prevAria": "Adresse précédente",
+    "nextAria": "Adresse suivante",
+    "openPhotoAriaPrefix": "Agrandir la photo de",
+    "featuredPrefix": "Spécialité : ",
+    "viewOnMap": "Voir sur la carte",
+    "viewDetails": "Voir la fiche",
+    "stripAria": "Bandeau de sélection rapide"
+  },
+  "gallery": {
+    "kickerTemplate": "Archives visuelles · {count} clichés",
+    "titlePrefix": "Galerie photo",
+    "titleHighlight": "gastronomique",
+    "titleSuffix": "de Phu Quoc",
+    "subtitle": "Regards rapprochés sur les spécialités insulaires, les étals de fruits de mer vivants et les terrasses côtières de l'Ile des Perles.",
+    "allPhotos": "Toutes les photos",
+    "openPhotoAriaPrefix": "Agrandir la photo",
+    "placeBtn": "Voir le lieu",
+    "closeAria": "Fermer la visionneuse",
+    "prevAria": "Photo précédente",
+    "nextAria": "Photo suivante",
+    "viewOnMap": "Localiser sur la carte",
+    "openDetails": "Voir la fiche du lieu",
+    "heroAlt": "Gastronomie emblématique de Phu Quoc — source Visit Phu Quoc",
+    "heroTitle": "Gastronomie emblématique de l'Ile des Perles de Phu Quoc",
+    "heroShortName": "Saveurs de l'Ile des Perles",
+    "heroZoneLabel": "Phu Quoc",
+    "heroCredit": "Visit Phu Quoc",
+    "fallbackCredit": "Archives de Phu Quoc"
+  },
+  "modal": {
+    "photoAltTemplate": "{name} - Photo {index}",
+    "closeAria": "Fermer la fiche",
+    "prevAria": "Photo précédente",
+    "nextAria": "Photo suivante",
+    "viewPhotoAriaPrefix": "Afficher la photo",
+    "fallbackCredit": "Archives visuelles de Phu Quoc",
+    "topPrefix": "Top #{rank}",
+    "addressLabel": "Adresse principale",
+    "hoursLabel": "Horaires d'ouverture",
+    "dishesLabel": "Plats signatures à goûter",
+    "branchesLabel": "Établissements à Phu Quoc",
+    "locateOnMap": "Localiser sur la carte gastronomique"
+  },
+  "categories": {
+    "dac-san": {
+      "label": "Spécialités locales",
+      "shortLabel": "Spécialités",
+      "description": "Bun quay, bun ken, banh canh au crabe et hu tieu aux calamars aux accents authentiques de l'île."
+    },
+    "hai-san": {
+      "label": "Fruits de mer & Villages de pêcheurs",
+      "shortLabel": "Fruits de mer",
+      "description": "Pêche du jour, fermes flottantes en mer et célèbre salade de hareng frais."
+    },
+    "nuong-lau": {
+      "label": "Grillades, Fondues & Soirées",
+      "shortLabel": "Grill & Fondues",
+      "description": "Fondues de chèvre, barbecues marins, tables populaires et feux de camp sur la plage."
+    },
+    "bistro-au": {
+      "label": "Euro-Asie, Bistro & Skybar",
+      "shortLabel": "Bistro & Euro",
+      "description": "Pizza créative au hareng, tables face au coucher du soleil et skybars panoramiques."
+    },
+    "chay-xanh": {
+      "label": "Cuisine Verte & Végétarienne",
+      "shortLabel": "Vert & Végé",
+      "description": "Herbes cultivées sur place sous les grands arbres et gastronomie végétarienne vietnamienne."
+    },
+    "cho-dem": {
+      "label": "Marchés nocturnes & Sunset Town",
+      "shortLabel": "Marchés de nuit",
+      "description": "Allées gourmandes nocturnes, restaurants de bord de mer et feux d'artifice sur l'océan."
+    }
+  },
+  "zones": {
+    "bac-dao": {
+      "label": "Nord de l'île",
+      "subtitle": "Ganh Dau · Rach Vem · Cua Can · Cua Duong"
+    },
+    "duong-dong": {
+      "label": "Centre de Duong Dong",
+      "subtitle": "Cœur gourmand · 15 adresses emblématiques"
+    },
+    "duong-to": {
+      "label": "Duong To – Ham Ninh",
+      "subtitle": "Axe Tran Hung Dao · Village de pêcheurs de Ham Ninh"
+    },
+    "nam-dao": {
+      "label": "Sud de l'île – Sunset Town",
+      "subtitle": "Sunset Town · Bai Sao · Hon Thom"
+    }
+  },
+  "geoLabels": {
+    "Mũi Gành Dầu": "Cap Ganh Dau",
+    "Làng chài Rạch Vẹm": "Village de pêcheurs de Rach Vem",
+    "Vườn Quốc gia Phú Quốc": "Parc national de Phu Quoc",
+    "Bãi Thơm": "Bai Thom",
+    "Bãi Dài": "Plage de Bai Dai",
+    "Cửa Cạn": "Cua Can",
+    "Bãi Ông Lang": "Plage d'Ong Lang",
+    "Dương Đông": "Duong Dong",
+    "Làng chài Hàm Ninh": "Village de pêcheurs de Ham Ninh",
+    "Bãi Trường": "Long Beach (Bai Truong)",
+    "Sân bay Phú Quốc": "Aéroport de Phu Quoc",
+    "Bãi Sao": "Plage de Bai Sao",
+    "Thị trấn Hoàng Hôn": "Sunset Town",
+    "An Thới": "An Thoi",
+    "Hòn Thơm": "Ile de Hon Thom"
+  },
+  "places": {
+    "bun-quay-kien-xay": {
+      "name": "Restaurant de Bun Quay Kien - Xay",
+      "shortName": "Bun Quay Kien - Xay",
+      "zoneLabel": "Quartier de Duong Dong",
+      "address": "28 rue Bach Dang, quartier Duong Dong, Phu Quoc",
+      "branches": [
+        "Adresse 1 : 28 Bach Dang, Duong Dong (Lun–Jeu : 7h–0h00 ; Ven–Dim : 6h45–0h00)",
+        "Adresse 2 : 71A Tran Hung Dao, Duong Dong (7h–21h15)",
+        "Adresse 3 : Ruelle face au 222 Tran Phu, Duong Dong (7h–10h30 & 17h–22h30)",
+        "Adresse 4 : Rue Nguyen Trung Truc, Duong Dong (17h30–22h30)",
+        "Adresse 5 : SA-01-43, Quartier Shanghai, Grand World, Bai Dai, Ganh Dau"
+      ],
+      "hours": "06:45 – 00:00 (selon l'adresse)",
+      "summary": "Nouilles fraîches pressées sur place servies avec boulettes de crevettes et de poisson, bœuf, calamar et sauce au calamondin préparée par le convive.",
+      "story": "Le bun quay figure parmi les plats les plus célèbres de Phu Quoc. Sa particularité tient aux nouilles de riz fraîches pressées devant les clients, accompagnées de pâte de crevettes, de poisson haché, de bœuf et de calamar. Chaque convive compose lui-même sa sauce à base de sucre, sel, calamondin et piment moulu, révélant toute la fraîcheur du bouillon.",
+      "signatureDishes": [
+        "Bun quay boulettes de crevettes et poisson",
+        "Bun quay calamar frais et bœuf",
+        "Sauce maison au calamondin et piment"
+      ],
+      "imageCredit": "Bun Quay Kien - Xay · Portail de la zone speciale de Phu Quoc"
+    },
+    "pizza-regina": {
+      "name": "Pizza Regina Phu Quoc",
+      "shortName": "Pizza Regina",
+      "zoneLabel": "Quartier de Duong Dong",
+      "address": "100/2c rue Tran Hung Dao, Ilot 7, Duong Dong, Phu Quoc",
+      "hours": "11:00 – 22:00",
+      "summary": "Une parenthèse occidentale avec pizzas et burgers variés aux ingrédients détaillés dans une salle spacieuse et soignée.",
+      "story": "Pour varier les plaisirs avec une cuisine occidentale, Pizza Regina compte parmi les pizzerias les plus appréciées de Phu Quoc. La carte propose des pizzas et burgers aux saveurs variées avec tarifs et ingrédients clairement présentés, dans un cadre spacieux et accueillant.",
+      "signatureDishes": [
+        "Pizza cuite à l'italienne",
+        "Burgers au bœuf et fruits de mer",
+        "Pâtes sauce fraîche"
+      ],
+      "imageCredit": "Portail de la zone speciale de Phu Quoc"
+    },
+    "bun-ken-ut-luom": {
+      "name": "Bun Ken Ut Luom Phu Quoc",
+      "shortName": "Bun Ken Ut Luom",
+      "zoneLabel": "Quartier de Duong Dong",
+      "address": "42 rue 30 Thang 4, quartier Duong Dong, Phu Quoc",
+      "hours": "06:00 – 12:00",
+      "summary": "Spécialité insulaire de bun ken au poisson finement haché et revenu croustillant dans un bouillon onctueux au lait de coco et à la citronnelle.",
+      "story": "Peu courant sur le continent, le bun ken est une spécialité très prisée à Phu Quoc. Le bol réunit chair de poisson argenté ou de barracuda, lait de coco, papaye verte râpée, herbes fraîches et vermicelles de riz. Son secret réside dans le poisson haché doré avec citronnelle, ail et piment.",
+      "signatureDishes": [
+        "Bun ken au lait de coco et barracuda",
+        "Bun ken au poisson haché croustillant",
+        "Papaye râpée et herbes de l'île"
+      ],
+      "imageCredit": "Portail de la zone speciale de Phu Quoc"
+    },
+    "quan-ra-khoi": {
+      "name": "Restaurant Ra Khoi Phu Quoc",
+      "shortName": "Restaurant Ra Khoi",
+      "zoneLabel": "Quartier de Duong Dong",
+      "address": "131 rue 30 Thang 4, quartier Duong Dong, Phu Quoc",
+      "hours": "09:00 – 22:00",
+      "summary": "Table réputée de fruits de mer vivants au cœur de Duong Dong : salade de hareng, langouste, squille et oursin.",
+      "story": "Ra Khoi est une adresse phare de Duong Dong pour déguster des produits de la mer pêchés le jour même et conservés en vivier. Les convives choisissent directement poissons rares, langoustes géantes, squilles, oursins ou poissons-pierre cuisinés vapeur, bouillis ou grillés, sans oublier l'incontournable salade de hareng.",
+      "signatureDishes": [
+        "Salade de hareng frais réputée",
+        "Langouste et squille de vivier",
+        "Oursin de mer et poisson-pierre"
+      ],
+      "imageCredit": "Portail de la zone speciale de Phu Quoc"
+    },
+    "lau-de-cay-duong": {
+      "name": "Fondue de Chèvre Cay Duong",
+      "shortName": "Fondue Cay Duong",
+      "zoneLabel": "Quartier de Duong Dong",
+      "address": "54 rue Mac Cuu, quartier Duong Dong, Phu Quoc",
+      "hours": "16:00 – 23:00",
+      "summary": "Adresse conviviale prisée des habitants pour sa viande de chèvre longuement marinée et parfumée aux herbes.",
+      "story": "Très fréquenté par les insulaires comme par les visiteurs connaisseurs, Lau De Cay Duong propose une carte généreuse autour de la viande de chèvre finement marinée avant cuisson. La salle vaste convient parfaitement aux dîners animés en famille ou entre amis.",
+      "signatureDishes": [
+        "Fondue de chèvre aux plantes médicinales",
+        "Chèvre grillée au naturel",
+        "Chèvre sautée aux épices"
+      ],
+      "imageCredit": "Lau De Cay Duong Phu Quoc"
+    },
+    "nha-hang-xin-chao": {
+      "name": "Restaurant Xin Chao Phu Quoc",
+      "shortName": "Xin Chao Seafood",
+      "zoneLabel": "Quartier de Duong Dong",
+      "address": "66 rue Tran Hung Dao, quartier Duong Dong, Phu Quoc",
+      "hours": "06:00 – 23:00",
+      "summary": "Établissement sur deux niveaux face à la mer : fruits de mer frais au rez-de-chaussée et bar panoramique à l'étage.",
+      "story": "Idéalement installé au bord de la plage de Duong Dong, Xin Chao Seafood propose poissons, crevettes, crabes, calamars et huîtres livrés chaque matin et préparés selon des recettes maison. Le rez-de-chaussée accueille les repas en plein air tandis que l'étage offre un bar face au coucher du soleil.",
+      "signatureDishes": [
+        "Fruits de mer frais aux recettes maison",
+        "Crabes bleus et huîtres grillées",
+        "Cocktails au bar du deuxième étage"
+      ],
+      "imageCredit": "Restaurant Xin Chao Phu Quoc"
+    },
+    "hu-tieu-muc-tu-huong": {
+      "name": "Hu Tieu aux Calamars Tu Huong",
+      "shortName": "Hu Tieu Tu Huong",
+      "zoneLabel": "Quartier de Duong Dong",
+      "address": "42 rue 30 Thang 4, Ilot 1, Duong Dong, Phu Quoc",
+      "hours": "06:00 – 22:00",
+      "summary": "Bol fumant généreux en calamars croquants, crevettes fraîches et porc haché dans un bouillon marin clair et doux.",
+      "story": "Impossible de séjourner à Phu Quoc sans goûter au hu tieu aux calamars. Tu Huong séduit par ses bols bien garnis de calamars croquants, crevettes fraîches, viande hachée et verdures servis dans un bouillon limpide d'une douceur naturelle remarquable.",
+      "signatureDishes": [
+        "Hu tieu spécial aux calamars frais",
+        "Hu tieu crevettes, calamar et porc",
+        "Sauce pimentée acidulée pour fruits de mer"
+      ],
+      "imageCredit": "Hu Tieu Muc Tu Huong"
+    },
+    "nha-ghe-phu-quoc": {
+      "name": "Maison du Crabe Phu Quoc (Crab House)",
+      "shortName": "Crab House Phu Quoc",
+      "zoneLabel": "Quartier de Duong Dong",
+      "address": "26 rue Nguyen Trai, quartier Duong Dong, Phu Quoc",
+      "hours": "07:00 – 22:00",
+      "summary": "Salle chaleureuse sur deux étages réputée pour le crabe royal, les écrevisses, le crabe de Ca Mau, les feuilletés au crabe et le banh canh du matin.",
+      "story": "Crab House se distingue dès sa façade avant de dévoiler deux étages chaleureux. Outre les crustacés d'exception comme le King Crab, les écrevisses ou le crabe de Ca Mau, la maison est réputée pour ses feuilletés pateso farcis au crabe et son banh canh du petit-déjeuner.",
+      "signatureDishes": [
+        "King Crab et crabe de Ca Mau sauce maison",
+        "Feuilletés pateso au crabe",
+        "Banh canh au crabe du matin"
+      ],
+      "imageCredit": "Crab House / Nha Ghe Phu Quoc"
+    },
+    "the-home-pizza": {
+      "name": "The Home Pizza Tran Hung Dao",
+      "shortName": "The Home Pizza",
+      "zoneLabel": "Quartier de Duong Dong",
+      "address": "128 rue Tran Hung Dao, quartier Duong Dong, Phu Quoc",
+      "hours": "11:00 – 23:00",
+      "summary": "Rencontre créative entre tradition pizzaïole italienne et produits du terroir vietnamien — célèbre pour sa pizza au hareng.",
+      "story": "La singularité de The Home Pizza réside dans le dialogue entre l'art italien de la pizza et les produits frais de Phu Quoc et des régions du Viet Nam. Sa surprenante pizza au hareng frais est devenue une icône gourmande propre à cette table.",
+      "signatureDishes": [
+        "Pizza au hareng de Phu Quoc",
+        "Pizzas aux produits régionaux vietnamiens",
+        "Pâtes fraîches artisanales"
+      ],
+      "imageCredit": "The Home Pizza Phu Quoc"
+    },
+    "quan-viet-phu-quoc": {
+      "name": "Quan Viet Phu Quoc",
+      "shortName": "Quan Viet Phu Quoc",
+      "zoneLabel": "Quartier de Duong Dong",
+      "address": "261 rue Nguyen Trung Truc, quartier Duong Dong, Phu Quoc",
+      "hours": "09:00 – 22:00",
+      "summary": "Salle aérée servant des repas familiaux insulaires avec salade de hareng, soupe de champignons tram, crabes vapeur et cobia mijoté.",
+      "story": "Doté d'un espace clair et agréable, Quan Viet Phu Quoc convient aux convives en quête des saveurs authentiques de la table insulaire : salade de hareng frais, champignons tram saisonniers de Phu Quoc, crabes bleus vapeur et cobia caramélisé en pot de terre.",
+      "signatureDishes": [
+        "Salade de hareng frais",
+        "Soupe aux champignons tram de Phu Quoc",
+        "Crabes vapeur et cobia caramélisé"
+      ],
+      "imageCredit": "Quan Viet Phu Quoc"
+    },
+    "nha-hang-la-gom": {
+      "name": "Restaurant La Gom – Cuisine Végétarienne",
+      "shortName": "Restaurant La Gom",
+      "zoneLabel": "Commune de Duong To",
+      "address": "Rue Tran Hung Dao, commune de Duong To, Phu Quoc",
+      "hours": "10:00 – 22:00",
+      "summary": "Cadre calme et soigné proposant une cuisine vietnamienne végétarienne raffinée qui séduit même les novices.",
+      "story": "La Gom offre un cadre apaisant et élégant dédié à la cuisine vietnamienne traditionnelle, en particulier à des assiettes végétariennes travaillées avec finesse. L'équilibre des saveurs conquiert autant les habitués que ceux qui découvrent la table végétale.",
+      "signatureDishes": [
+        "Menu végétarien vietnamien raffiné",
+        "Fondue bien-être aux champignons",
+        "Salade fraîche du terroir"
+      ],
+      "imageCredit": "La Gom – Vegetarian Kitchen"
+    },
+    "bbq-koze": {
+      "name": "Restaurant BBQ KOZE Phu Quoc",
+      "shortName": "BBQ KOZE Phu Quoc",
+      "zoneLabel": "Commune de Duong To",
+      "address": "129 rue Tran Hung Dao, commune de Duong To, Phu Quoc",
+      "hours": "11:00 – 22:30",
+      "summary": "Table de grillades bien ventilée réputée pour ses assortiments de bœuf sélectionné, nouilles sautées au Wagyu, nouilles froides et poulpe épicé.",
+      "story": "Pour les amateurs de grillades à Phu Quoc, BBQ KOZE propose des morceaux de bœuf choisis avec soin sur des tables équipées d'une extraction performante. Côté cuisine, les nouilles sautées au bœuf Wagyu, les nouilles froides rafraîchissantes et le poulpe sauté pimenté séduisent groupes et familles.",
+      "signatureDishes": [
+        "Assortiment de bœuf sélectionné à griller",
+        "Nouilles hu tieu sautées au Wagyu",
+        "Nouilles froides & poulpe pimenté"
+      ],
+      "imageCredit": "Portail de la zone speciale de Phu Quoc"
+    },
+    "trung-duong-marina": {
+      "name": "Restaurant Trung Duong Marina",
+      "shortName": "Trung Duong Marina",
+      "zoneLabel": "Quartier de Duong Dong",
+      "address": "136 rue 30 Thang 4, quartier Duong Dong, Phu Quoc",
+      "hours": "09:00 – 23:00",
+      "summary": "Grand restaurant chic de fruits de mer réputé pour son riz sauté au crabe, sa fondue marine, sa salade de hareng et ses calamars au saté.",
+      "story": "Trung Duong Marina bénéficie d'une solide réputation pour la fraîcheur de ses produits et le soin de ses préparations. Parmi ses grands classiques figurent le riz sauté parfumé au crabe, la fondue aux fruits de mer, la salade de hareng et les calamars sautés au saté.",
+      "signatureDishes": [
+        "Riz sauté au crabe",
+        "Fondue fraîche aux fruits de mer",
+        "Salade de hareng & calamars au saté"
+      ],
+      "imageCredit": "Trung Duong Marina Phu Quoc"
+    },
+    "on-the-rocks": {
+      "name": "Restaurant On The Rocks Phu Quoc",
+      "shortName": "On The Rocks (Mango Bay)",
+      "zoneLabel": "Commune de Cua Duong (Ong Lang)",
+      "address": "Mango Bay, Ruelle 8 rue Le Thuc Nha, commune de Cua Duong, Phu Quoc",
+      "hours": "07:00 – 22:30",
+      "summary": "Posé sur les rochers côtiers d'Ong Lang — haut lieu du coucher de soleil avec cuisine fine d'inspiration asiatique et européenne.",
+      "story": "Installé directement sur le rivage rocheux naturel de Mango Bay, On The Rocks compte parmi les tables les plus courtisées à la tombée du jour. Les hôtes y savourent une cuisine asian-européenne délicate relevée de produits locaux face au soleil couchant.",
+      "signatureDishes": [
+        "Cuisine fine Asie – Europe",
+        "Fruits de mer grillés aux saveurs de l'île",
+        "Cocktails au crépuscule sur les rochers"
+      ],
+      "imageCredit": "On The Rock and On The Sand · Mango Bay Resort"
+    },
+    "banh-canh-ghe-quoc-anh": {
+      "name": "Banh Canh au Crabe Quoc Anh Phu Quoc",
+      "shortName": "Banh Canh Quoc Anh",
+      "zoneLabel": "Quartier de Duong Dong",
+      "address": "176 rue Nguyen Trung Truc, quartier Duong Dong, Phu Quoc",
+      "hours": "07:00 – 22:00",
+      "summary": "Nouilles épaisses et souples accompagnées de chair de crabe ferme dans un bouillon corail velouté.",
+      "story": "Au paradis des fruits de mer qu'est Phu Quoc, goûter le banh canh au crabe chez Quoc Anh est un passage obligé. Les nouilles fermes se mêlent à une chair de crabe sucrée dans un bouillon légèrement lié d'une teinte orangée naturelle très appétissante.",
+      "signatureDishes": [
+        "Banh canh au crabe entier",
+        "Banh canh à la chair de crabe décortiquée",
+        "Accompagnement de pâté de maquereau"
+      ],
+      "imageCredit": "Portail de la zone speciale de Phu Quoc"
+    },
+    "con-sao-quan": {
+      "name": "Con Sao Quan – Ferme flottante de Rach Vem",
+      "shortName": "Con Sao Quan (Rach Vem)",
+      "zoneLabel": "Village de pêcheurs de Rach Vem",
+      "address": "Groupe 5, hameau Rach Vem, Phu Quoc",
+      "hours": "08:00 – 21:00",
+      "summary": "Pavillons en bois couverts de palmes sur les eaux claires de Rach Vem où l'on pêche soi-même ses fruits de mer vivants.",
+      "story": "Con Sao Quan séduit par ses constructions sur pilotis en bois et feuilles de palmier posées sur les eaux turquoise du village de Rach Vem. Les produits marins élevés directement en cages sous la terrasse garantissent une fraîcheur absolue, cuisinée sur demande.",
+      "signatureDishes": [
+        "Crabes et cobia prélevés vivants au vivier",
+        "Oursins grillés à l'huile d'oignons verts",
+        "Fondue de mérou du nord de l'île"
+      ],
+      "imageCredit": "Portail de la zone speciale de Phu Quoc"
+    },
+    "quan-quen-ganh-dau": {
+      "name": "Quan Quen – Ganh Dau Phu Quoc",
+      "shortName": "Quan Quen Ganh Dau",
+      "zoneLabel": "Commune de Ganh Dau",
+      "address": "7 Lien Ap, commune de Ganh Dau, Phu Quoc",
+      "hours": "10:00 – 22:30",
+      "summary": "Table populaire propre et chaleureuse à prix doux : salade de hareng, fondue aux fruits de mer et fondue au poulet.",
+      "story": "Quan Quen à Ganh Dau gagne l'affection des voyageurs grâce à sa salle accueillante, soignée et au service rapide. Pour des tarifs très abordables, on y apprécie une salade de hareng fraîche, des fondues fumantes aux fruits de mer et au poulet.",
+      "signatureDishes": [
+        "Salade de hareng de Ganh Dau",
+        "Fondue populaire aux fruits de mer",
+        "Fondue au poulet & grillades marines"
+      ],
+      "imageCredit": "Portail de la zone speciale de Phu Quoc"
+    },
+    "tree-house-phu-quoc": {
+      "name": "Restaurant Tree House Phu Quoc",
+      "shortName": "Tree House Cua Can",
+      "zoneLabel": "Commune de Cua Can",
+      "address": "Hameau 4, commune de Cua Can, Phu Quoc",
+      "hours": "09:00 – 21:30",
+      "summary": "Tables ombragées par des arbres centenaires, fruits de mer achetés aux pêcheurs locaux et herbes cueillies au jardin.",
+      "story": "Tree House invite à déjeuner au cœur de la nature sous le feuillage naturel de grands arbres centenaires. L'ensemble des fruits de mer provient directement des pêcheurs voisins, complété par des légumes et herbes aromatiques cultivés dans le jardin même de la maison.",
+      "signatureDishes": [
+        "Pêche du jour des pêcheurs locaux",
+        "Salade d'herbes et verdures du jardin",
+        "Cuisine marine authentique"
+      ],
+      "imageCredit": "Tree House Phu Quoc"
+    },
+    "chuon-chuon-bistro": {
+      "name": "Chuon Chuon Bistro & Skybar",
+      "shortName": "Chuon Chuon Bistro",
+      "zoneLabel": "Colline Sao Mai, Duong Dong",
+      "address": "Colline Sao Mai, 69 Tran Hung Dao, Duong Dong, Phu Quoc",
+      "hours": "07:30 – 22:30",
+      "summary": "Terrasse panoramique au sommet de la colline Sao Mai dominant ville et mer, dédiée aux assiettes européennes et cocktails.",
+      "story": "Perché sur la colline Sao Mai avec vue panoramique sur la baie de Phu Quoc, Chuon Chuon Bistro & Skybar attire chaque fin d'après-midi pour le coucher du soleil. Sa cuisine européenne raffinée et ses boissons travaillées s'apprécient dans la brise marine en altitude.",
+      "signatureDishes": [
+        "Cuisine européenne & brunch sur la colline",
+        "Cocktails du coucher de soleil",
+        "Pâtisseries & café panoramique"
+      ],
+      "imageCredit": "Chuon Chuon Bistro & Bar"
+    },
+    "nha-hang-hai-dang": {
+      "name": "Restaurant Hai Dang – Ganh Dau",
+      "shortName": "Restaurant Hai Dang",
+      "zoneLabel": "Commune de Ganh Dau",
+      "address": "Secteur de Ganh Dau, Phu Quoc",
+      "hours": "09:00 – 23:00",
+      "summary": "Adossé aux collines verdoyantes face à la grande plage, animé le soir par un bar de plage et des feux de camp.",
+      "story": "Situé entre forêt verdoyante et large plage de Ganh Dau, Hai Dang s'anime chaque soir autour de son bar sur le sable, de dîners festifs et de feux de camp conviviaux au rythme détendu de l'Ile des Perles.",
+      "signatureDishes": [
+        "Barbecue de fruits de mer sur la plage",
+        "Bar nocturne & feux de camp",
+        "Poissons frais de Ganh Dau"
+      ],
+      "imageCredit": "Illustration éditoriale · Adresse de la zone speciale de Phu Quoc"
+    },
+    "cho-dem-duong-dong": {
+      "name": "Marché nocturne de Duong Dong Phu Quoc",
+      "shortName": "Marché nocturne Duong Dong",
+      "zoneLabel": "Centre de Duong Dong",
+      "address": "Rues Bach Dang & Vo Thi Sau, Duong Dong, Phu Quoc",
+      "hours": "17:00 – 23:30",
+      "summary": "Le marché de nuit le plus animé de l'Ile des Perles — lieu idéal pour observer la vie locale et déguster des fruits de mer grillés.",
+      "story": "Le marché nocturne de Phu Quoc attire chaque soir les visiteurs par son effervescence lumineuse et offre un regard vivant sur le quotidien insulaire, entre étals de fruits de mer grillés au charbon et douceurs de rue.",
+      "signatureDishes": [
+        "Fruits de mer grillés à la braise",
+        "Barbe à papa & glaces roulées",
+        "Cacahuètes Chou Chou & poivre local"
+      ],
+      "imageCredit": "Visit Phu Quoc"
+    },
+    "cho-dem-vui-phet": {
+      "name": "Marché nocturne VUI-Fest Bazaar",
+      "shortName": "VUI-Fest Bazaar",
+      "zoneLabel": "Sunset Town, Sud de l'île",
+      "address": "Sunset Town, An Thoi, Sud de Phu Quoc",
+      "hours": "16:00 – 00:00",
+      "summary": "Premier marché nocturne créatif en bord de mer au Viet Nam réunissant plus de 40 stands culinaires, produits régionaux et Vietnam Selected.",
+      "story": "VUI-Fest Bazaar inaugure au Viet Nam le concept de marché nocturne créatif sur le littoral. Avec plus de 40 stands gourmands, des spécialités de tout le pays et l'espace Vietnam Selected, l'adresse associe street-food, promenade maritime et animations artistiques.",
+      "signatureDishes": [
+        "Plus de 40 stands maritimes & régionaux",
+        "Bières artisanales fraîches",
+        "Produits sélectionnés Vietnam Selected"
+      ],
+      "imageCredit": "Visit Phu Quoc"
+    },
+    "sunset-town-phu-quoc": {
+      "name": "Sunset Town – Ville du Crépuscule",
+      "shortName": "Sunset Town",
+      "zoneLabel": "An Thoi, Sud de l'île",
+      "address": "Quartier An Thoi, Sud de l'île de Phu Quoc",
+      "hours": "Ouvert toute la journée · Feux d'artifice chaque soir",
+      "summary": "Quartier balnéaire haut en couleur réunissant restaurants, cafés, bars face à la mer et spectacles pyrotechniques.",
+      "story": "La nuit venue, Sunset Town déploie le long du rivage sud une promenade animée de restaurants, cafés et bars où l'on trinquent face aux spectacles de feux d'artifice tirés au-dessus de l'océan.",
+      "signatureDishes": [
+        "Restaurants & bars maritimes Asie-Europe",
+        "Buffet Sun Bavaria 100+ plats",
+        "Kiss Bazaar et ses 41 étals côtiers"
+      ],
+      "imageCredit": "Visit Phu Quoc"
+    },
+    "taras-vinpearl-phu-quoc": {
+      "name": "Restaurant Taras & The Delight",
+      "shortName": "Restaurant Taras",
+      "zoneLabel": "Bai Dai, Vinpearl Nord",
+      "address": "Taras House Club, Vinpearl Wonderworld, Bai Dai, Ganh Dau, Phu Quoc",
+      "hours": "06:00 – 22:00",
+      "summary": "Vaste espace gastronomique de 1 350 m² proposant buffets Asie-Europe et carte de grillades haut de gamme (bœuf, saumon, agneau).",
+      "story": "Implantés au cœur de Vinpearl Wonderworld sur la plage de Bai Dai, Taras et The Delight offrent une expérience cinq étoiles dans un espace de plus de 1 350 m², entre buffets internationaux généreux et pièces à la carte comme le steak de bœuf, les côtelettes d'agneau rôties et le saumon poêlé.",
+      "signatureDishes": [
+        "Steak de bœuf & côtelettes d'agneau",
+        "Saumon poêlé beurre aux herbes",
+        "Buffet gastronomique Asie – Europe"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Vinpearl Phu Quoc"
+    },
+    "seashell-nemo-vinpearl": {
+      "name": "Restaurants Seashell & Nemo",
+      "shortName": "Seashell & Nemo",
+      "zoneLabel": "Bai Dai, Vinpearl Nord",
+      "address": "Pavillons Ocean & Coral, Vinpearl Resort & Spa, Bai Dai, Ganh Dau, Phu Quoc",
+      "hours": "06:00 – 22:00",
+      "summary": "Tables néoclassiques face à la plage de Bai Dai servant buffets de fruits de mer frais de Phu Quoc et cuisine vietnamienne traditionnelle.",
+      "story": "Installés au rez-de-chaussée des ailes Ocean et Coral de Vinpearl Resort & Spa, Seashell et Nemo s'ouvrent sur les eaux émeraude de Bai Dai. Les comptoirs présentent fruits de mer préparés minute, grands classiques vietnamiens et animations culturelles.",
+      "signatureDishes": [
+        "Buffet de fruits de mer frais de Bai Dai",
+        "Huîtres grillées & langouste vapeur",
+        "Cuisine traditionnelle vietnamienne"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Vinpearl Phu Quoc"
+    },
+    "almaz-phu-quoc": {
+      "name": "Complexe gastronomique Almaz Phu Quoc",
+      "shortName": "Almaz Phu Quoc",
+      "zoneLabel": "Bai Dai, Ganh Dau",
+      "address": "Centre gastronomique Almaz Corona, Bai Dai, Ganh Dau, Phu Quoc",
+      "hours": "11:00 – 22:00",
+      "summary": "Promenade gastronomique internationale face à Vinpearl réunissant Ozone Seafood, Bach Giai chinois, Bow Thai, Chingu coréen et Topaz Ruby.",
+      "story": "Au sein de Phu Quoc United Center dans le nord de l'île, Almaz réunit sur une même artère des cuisines du monde entier : fruits de mer chez Ozone, canard laqué chez Bach Giai, cuisine thaïlandaise à Bow Thai, barbecue coréen Chingu ou cuisine italo-européenne chez Topaz Ruby.",
+      "signatureDishes": [
+        "Fruits de mer Ozone & cuisine thaïe Bow Thai",
+        "Canard laqué Bach Giai & grillades Chingu",
+        "Cuisine italo-européenne Topaz Ruby"
+      ],
+      "imageCredit": "Vinpearl / Almaz Phu Quoc"
+    },
+    "com-nieu-ba-mien-grand-world": {
+      "name": "Com Nieu Ba Mien – Grand World",
+      "shortName": "Com Nieu Ba Mien",
+      "zoneLabel": "Grand World, Ganh Dau",
+      "address": "Rue Hoi He, Grand World, Bai Dai, Ganh Dau, Phu Quoc",
+      "hours": "10:00 – 21:30",
+      "summary": "Repas familiaux vietnamiens au cœur de Grand World : riz en marmite doré, poisson braisé au caramel, soupe aigre et aubergines marinées.",
+      "story": "Au milieu de l'animation de Grand World, Com Nieu Ba Mien offre aux familles une halte simple et savoureuse autour de la cuisine familiale vietnamienne : riz en pot de terre croustillant, cobia braisé, soupe aigre fraîche et porc bouilli aux aubergines confites.",
+      "signatureDishes": [
+        "Riz croustillant en marmite de terre",
+        "Poisson braisé & soupe aigre",
+        "Porc bouilli & aubergines des trois régions"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Vinpearl Phu Quoc"
+    },
+    "cho-dem-grand-world": {
+      "name": "Marché nocturne & Rue gourmande Grand World",
+      "shortName": "Marché nocturne Grand World",
+      "zoneLabel": "Grand World, Nord de l'île",
+      "address": "Canal de Venise & Place Grand World, Bai Dai, Ganh Dau, Phu Quoc",
+      "hours": "15:00 – 00:00",
+      "summary": "Rue animée le long du canal réunissant les viviers de Mai Huong, Vua Hai San et une multitude de stands de grillades nocturnes.",
+      "story": "Cœur nocturne du nord de l'île, le marché de nuit de Grand World rassemble restaurants de fruits de mer vivants comme Mai Huong et Vua Hai San ainsi que des dizaines d'étals de grillades au charbon, bun quay et crabe de Ham Ninh.",
+      "signatureDishes": [
+        "Fruits de mer vivants chez Mai Huong",
+        "Crabe de Ham Ninh & calamars grillés",
+        "Cuisine de rue le long du canal"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Vinpearl Phu Quoc"
+    },
+    "sunset-story-ganh-dau": {
+      "name": "Restaurant & Café Sunset Story",
+      "shortName": "Sunset Story Ganh Dau",
+      "zoneLabel": "Cap Ganh Dau",
+      "address": "Groupe 1, hameau Ganh Dau, commune de Ganh Dau, Phu Quoc",
+      "hours": "09:00 – 22:00",
+      "summary": "Table de fruits de mer et café sur la plage de Ganh Dau réputée pour ses couchers de soleil, avec navette gratuite depuis Vinpearl et Grand World.",
+      "story": "Installé sur la côte ouest ventée de Ganh Dau, Sunset Story figure parmi les meilleures adresses pour admirer le crépuscule tout en dégustant langouste sautée à l'ail, crabes vapeur ou huîtres gratinées choisis en vivier, avec navette pratique depuis les resorts.",
+      "signatureDishes": [
+        "Langouste à l'ail & crabe vapeur",
+        "Huîtres gratinées & calamar séché au soleil",
+        "Café face au coucher de soleil"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Vinpearl Phu Quoc"
+    },
+    "40six-beach-haus": {
+      "name": "40six Beach Haus Ganh Dau",
+      "shortName": "40six Beach Haus",
+      "zoneLabel": "Cap Ganh Dau",
+      "address": "Groupe 1, Route DT45, hameau Ganh Dau, Phu Quoc",
+      "hours": "10:00 – 22:00 (Fermé le lundi)",
+      "summary": "Bar-restaurant de plage décontracté au bord des vagues à Ganh Dau, célèbre pour ses cocktails artisanaux et sa cuisine fusion thaïe-italienne.",
+      "story": "À quelques minutes de Vinpearl, 40six Beach Haus séduit par son esprit libre directement sur le sable de Ganh Dau. Poufs face à la mer et musique douce accompagnent cocktails maison, tapas marins et créations fusion thaï-italiennes.",
+      "signatureDishes": [
+        "Cocktails tropicaux & bière artisanale",
+        "Tapas de la mer & Saint-Jacques poêlées",
+        "Cuisine fusion thaïe-italienne sur la plage"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Vinpearl Phu Quoc"
+    },
+    "nha-hang-bien-phuc-ngan": {
+      "name": "Restaurant balnéaire Phuc Ngan",
+      "shortName": "Fruits de mer Phuc Ngan",
+      "zoneLabel": "Village de pêcheurs de Ganh Dau",
+      "address": "Rivage du village de pêcheurs de Ganh Dau, Phu Quoc",
+      "hours": "08:30 – 23:00",
+      "summary": "Table de plage authentique et abordable à Ganh Dau : salade de hareng, coquillages grillés au sel pimenté et pêche fraîche.",
+      "story": "Pour quitter l'atmosphère des complexes hôteliers et goûter à la table simple des pêcheurs du nord, Phuc Ngan sert face aux vagues rouleaux de hareng frais, muscles de nacre coi bien mai grillés au piment et bulots sautés à prix doux.",
+      "signatureDishes": [
+        "Salade de hareng de Ganh Dau",
+        "Coi bien mai grillé au sel pimenté",
+        "Coquillages & pêche fraîche du village"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Vinpearl Phu Quoc"
+    },
+    "mango-buffet-hon-thom": {
+      "name": "Mango Buffet Restaurant – Hon Thom",
+      "shortName": "Mango Buffet Hon Thom",
+      "zoneLabel": "Ile de Hon Thom, Sud",
+      "address": "Sun World Hon Thom, Ile de Hon Thom, An Thoi, Sud de Phu Quoc",
+      "hours": "11:00 – 15:00",
+      "summary": "Grand restaurant buffet face à la mer sur l'île de Hon Thom proposant fruits de mer frais, spécialités vietnamiennes, asiatiques et européennes.",
+      "story": "Mango Buffet Restaurant constitue la principale adresse gourmande de l'île de Hon Thom grâce à sa grande salle ouverte sur les eaux turquoises du sud. Son buffet réunit fruits de mer de Phu Quoc, salades, grillades et plats vietnamiens et internationaux pour toute la famille.",
+      "signatureDishes": [
+        "Buffet fruits de mer & grillades de Hon Thom",
+        "Cuisine vietnamienne, asiatique et européenne",
+        "Bar à salades & desserts tropicaux"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "coconut-garden-hon-thom": {
+      "name": "Restaurant Coconut Garden – Hon Thom",
+      "shortName": "Coconut Garden",
+      "zoneLabel": "Ile de Hon Thom, Sud",
+      "address": "Zone gastronomique tropicale, Sun World Hon Thom, An Thoi, Phu Quoc",
+      "hours": "10:30 – 15:30",
+      "summary": "Cadre verdoyant inspiré des cocoteraies servant un buffet vietnamien des trois régions adapté aux familles.",
+      "story": "Coconut Garden répond aux attentes des convives attachés aux saveurs traditionnelles vietnamiennes lors de leur escapade à Hon Thom, avec un buffet des trois régions préparé à partir d'ingrédients frais apprécié des adultes comme des enfants.",
+      "signatureDishes": [
+        "Buffet des saveurs des trois régions du Viet Nam",
+        "Plats familiaux traditionnels frais",
+        "Salades & assiettes marines tropicales"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "cho-que-hon-thom": {
+      "name": "Restaurant Cho Que – Hon Thom",
+      "shortName": "Cho Que Hon Thom",
+      "zoneLabel": "Ile de Hon Thom, Sud",
+      "address": "Sun World Hon Thom, Ile de Hon Thom, An Thoi, Phu Quoc",
+      "hours": "10:00 – 16:30",
+      "summary": "Décor inspiré des marchés ruraux vietnamiens servant mets rustiques et spécialités locales de Phu Quoc.",
+      "story": "Cho Que restitue l'atmosphère authentique d'un marché champêtre vietnamien au cœur de Hon Thom, avec des plats populaires, spécialités insulaires et gâteaux traditionnels pour varier les plaisirs.",
+      "signatureDishes": [
+        "Cuisine champêtre & spécialités vietnamiennes",
+        "Salade de hareng & soupes de nouilles de l'île",
+        "Pâtisseries populaires traditionnelles"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "slice-of-paradise-hon-thom": {
+      "name": "Slice of Paradise – Hon Thom",
+      "shortName": "Slice of Paradise",
+      "zoneLabel": "Aquatopia, Hon Thom",
+      "address": "Près du parc aquatique Aquatopia, Sun World Hon Thom, An Thoi, Phu Quoc",
+      "hours": "10:00 – 17:00",
+      "summary": "Table tropicale dynamique à deux pas d'Aquatopia Water Park dédiée aux pizzas croustillantes, pâtes et cuisine italienne.",
+      "story": "Pensé pour varier avec une cuisine occidentale sur Hon Thom, Slice of Paradise prépare pizzas à pâte fine, pâtes fraîches et boissons rafraîchissantes juste à côté d'Aquatopia Water Park.",
+      "signatureDishes": [
+        "Pizza cuite à l'italienne",
+        "Pâtes fraîches & assiettes italiennes",
+        "Boissons fraîches tropicales"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "sun-buns-hon-thom": {
+      "name": "Sun Buns – Aquatopia Hon Thom",
+      "shortName": "Sun Buns Hon Thom",
+      "zoneLabel": "Aquatopia, Hon Thom",
+      "address": "Parc aquatique Aquatopia, Sun World Hon Thom, An Thoi, Phu Quoc",
+      "hours": "09:30 – 17:00",
+      "summary": "Comptoir rapide pratique au cœur d'Aquatopia proposant burgers chauds, poulet frit croustillant, frites et boissons glacées.",
+      "story": "Sun Buns offre une pause rapide aux familles avec enfants et groupes d'amis passant la journée au parc aquatique Aquatopia, avec burgers chauds, poulet croustillant et frites servis sans attente.",
+      "signatureDishes": [
+        "Burgers au bœuf et poulet croustillant",
+        "Poulet frit & frites",
+        "Formules rapides & boissons fraîches"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "sunshine-restaurant-coffee": {
+      "name": "Sunshine Restaurant & Coffee – Hon Thom",
+      "shortName": "Sunshine Coffee",
+      "zoneLabel": "Gare du téléphérique de Hon Thom",
+      "address": "Secteur de la gare du téléphérique, Sun World Hon Thom, An Thoi, Phu Quoc",
+      "hours": "08:30 – 17:30",
+      "summary": "Café-restaurant ouvert près de la gare du téléphérique servant cafés, jus frais, thés fruités et encas.",
+      "story": "Situé tout près de l'arrivée du téléphérique trois câbles de Hon Thom, Sunshine Restaurant & Coffee permet de faire halte devant un café glacé, un jus de fruits pressés ou une collation légère.",
+      "signatureDishes": [
+        "Cafés & jus de fruits tropicaux",
+        "Encas avant ou après le téléphérique",
+        "Thés glacés & pâtisseries"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "panorama-san-ga-cafe": {
+      "name": "Panorama Cafe & San Ga Cafe – Hon Thom",
+      "shortName": "Panorama & San Ga Cafe",
+      "zoneLabel": "Ile de Hon Thom, Sud",
+      "address": "Gare du téléphérique & Colline vue mer, Hon Thom, An Thoi, Phu Quoc",
+      "hours": "08:30 – 18:00",
+      "summary": "Deux cafés ouverts tournés vers l'océan et l'architecture méditerranéenne de la gare — parfaits en fin d'après-midi.",
+      "story": "Panorama Cafe et San Ga Cafe offrent une pause paisible au-dessus des eaux bleues de Hon Thom, où l'on sirote café, thé ou jus frais face au spectacle du soleil couchant avant le trajet retour.",
+      "signatureDishes": [
+        "Café & pâtisseries face au coucher du soleil",
+        "Thés aux fruits & jus frais",
+        "Terrasse panoramique mer et gare"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "kungfu-noodle-sunset-town": {
+      "name": "Kungfu Noodle Phu Quoc",
+      "shortName": "Kungfu Noodle",
+      "zoneLabel": "Marché nocturne VUI-Fest, Sunset Town",
+      "address": "Marché nocturne VUI-Fest Bazaar, Sunset Town, An Thoi, Phu Quoc",
+      "hours": "08:00 – 23:00",
+      "summary": "Nouilles chinoises tirées à la main en direct sur le front de mer de Sunset Town, servies en bouillons savoureux avec raviolis et porc laqué.",
+      "story": "Installé au cœur du marché nocturne VUI-Fest Bazaar, Kungfu Noodle attire les regards par le geste habile du cuisinier qui étire les nouilles fraîches sous les yeux du public, servies avec wontons, poulet effiloché au char siu ou garnitures variées.",
+      "signatureDishes": [
+        "Nouilles Kungfu étirées à la main",
+        "Nouilles aux raviolis & poulet char siu",
+        "Grand bol garni bouillon parfumé"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "lagoon-bbq-sunset-town": {
+      "name": "Restaurant Lagoon – BBQ & Cuisine Vietnamienne",
+      "shortName": "Lagoon BBQ",
+      "zoneLabel": "Rue Venice, Sunset Town",
+      "address": "Lot FB2-05, rue Venice, Sunset Town, An Thoi, Phu Quoc",
+      "hours": "08:00 – 23:00",
+      "summary": "Table chic face au Pont des Baisers proposant plateaux de fruits de mer refroidis à la française, grillades et plus de 50 mets Asie-Europe.",
+      "story": "Face au Pont des Baisers et aux eaux calmes du sud, Lagoon – BBQ & Vietnamese Cuisine mêle architecture raffinée et carte 5 étoiles de plus de 50 plats, du plateau de fruits de mer frais aux formules grill et fondue.",
+      "signatureDishes": [
+        "Plateau de fruits de mer frais à la française",
+        "Assortiments fondue & grill haut de gamme",
+        "Plus de 50 plats vietnamiens & asiatiques"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "the-gangs-sunset-town": {
+      "name": "The Gangs Sunset – Sunset Town",
+      "shortName": "The Gangs Sunset",
+      "zoneLabel": "Rue Amalfi, Sunset Town",
+      "address": "65 rue Amalfi, Sunset Town, An Thoi, Phu Quoc",
+      "hours": "11:00 – 00:00",
+      "summary": "Ambiance animée en plein air avec balcon sur mer, bières artisanales créées avec East West, huîtres Miyagi et assortiments grillés.",
+      "story": "Insufflant une énergie conviviale à la rue Amalfi, The Gangs Sunset allie vaste terrasse extérieure et balcons face à l'océan, autour de bières artisanales brassées avec East West, d'huîtres japonaises Miyagi et de généreux plateaux grillés.",
+      "signatureDishes": [
+        "Bières artisanales The Gangs & East West",
+        "Huîtres japonaises Miyagi & escargots de mer",
+        "Assortiments grillés mer et terre"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "green-tree-buffet-sunset-town": {
+      "name": "Green Tree Buffet SeaFood – Sunset Town",
+      "shortName": "Green Tree Buffet",
+      "zoneLabel": "Sunset Town, Sud de l'île",
+      "address": "Lot FB3-03, Sunset Town, An Thoi, Phu Quoc",
+      "hours": "08:00 – 22:00",
+      "summary": "Buffet de plus de 100 mets marins vivants — squilles, cigales de mer, crabes, sashimis et grillades — avec vue sur Sunset Town.",
+      "story": "Installé au lot FB3-03 avec salle intérieure et terrasse au soleil couchant, Green Tree Buffet SeaFood déploie plus de 100 préparations entre calamars, squilles, cigales de mer, crabes, sashimis de saumon et thon, grillades et desserts.",
+      "signatureDishes": [
+        "Buffet 100+ fruits de mer frais de Phu Quoc",
+        "Cigales de mer, squilles, crabes & sashimis",
+        "Espace grillades & buffet de desserts"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "draft-beer-sunset-town": {
+      "name": "Draft Beer Phu Quoc – Fruits de mer & Bière",
+      "shortName": "Draft Beer Sunset",
+      "zoneLabel": "Gare Anh Duong, Sunset Town",
+      "address": "Lot FB 03-02, secteur téléphérique Anh Duong, Sunset Town, An Thoi, Phu Quoc",
+      "hours": "09:30 – 23:00",
+      "summary": "Terrasse face au Pont des Baisers et à la scène Kiss of the Sea : salade de hareng, pâté de poisson, squilles à l'ail et bière pression sous les feux d'artifice.",
+      "story": "Bénéficiant d'une vue privilégiée sur le Pont des Baisers et Kiss of the Sea, Draft Beer associe bières pression bien fraîches et spécialités insulaires : salade de hareng, cha ca de Phu Quoc, squilles sautées à l'ail et mérou vapeur sauce soja.",
+      "signatureDishes": [
+        "Salade de hareng & pâté de poisson local",
+        "Squilles sautées à l'ail & mérou vapeur",
+        "Bières pression face aux feux d'artifice"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sun World Sunset Town"
+    },
+    "yushima-japanese-sunset-town": {
+      "name": "Yushima Japanese Restaurant",
+      "shortName": "Yushima Japanese",
+      "zoneLabel": "Quartier Méditerranéen, Sunset Town",
+      "address": "Lot FB3-04B, Sun Premier Village Primavera, An Thoi, Phu Quoc",
+      "hours": "14:00 – 22:00",
+      "summary": "Restaurant japonais épuré à cuisine ouverte célébrant les poissons locaux de Phu Quoc en sashimis, ramens frais, sobas froids et saké.",
+      "story": "Yushima transpose la gastronomie nippone à Sunset Town autour d'un comptoir ouvert élégant où mérou, barracuda, maquereau et calamar pêchés sur place deviennent de fins sashimis accompagnés de ramen authentique et de saké Etsuno.",
+      "signatureDishes": [
+        "Sashimi de mérou & barracuda de Phu Quoc",
+        "Ramen chaud & soba froid traditionnel",
+        "Saké Etsuno & liqueur de prune japonaise"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "lucia-phu-quoc-sunset-town": {
+      "name": "Lucia Phu Quoc – Restaurant & Bar",
+      "shortName": "Lucia Phu Quoc",
+      "zoneLabel": "Rue Venice, Sunset Town",
+      "address": "Lot FB2-06, rue Venice, Sunset Town, An Thoi, Phu Quoc",
+      "hours": "15:00 – 01:30",
+      "summary": "Restaurant-bar raffiné face au Pont des Baisers servant crabe gratiné, porc ibérique, cocktails créatifs, concerts live et sets DJ.",
+      "story": "Mêlant charme classique et éclat méditerranéen, Lucia Phu Quoc fait face au Pont des Baisers et aux feux d'artifice nocturnes. Sa carte associe huîtres fraîches, crabe gratiné au fromage, poisson au four et porc Iberico à une ambiance musicale rythmée jusqu'à tard dans la nuit.",
+      "signatureDishes": [
+        "Crabe gratiné au fromage & poisson rôti",
+        "Porc Iberico & huîtres fraîches",
+        "Cocktails, concerts live & feux d'artifice"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "sorrento-restaurant-bar-sunset-town": {
+      "name": "Sorrento Restaurant & Bar – Sunset Town",
+      "shortName": "Sorrento Restaurant",
+      "zoneLabel": "Rue Sorrento, Sunset Town",
+      "address": "Lot FB03-01, rue Sorrento, Sunset Town, An Thoi, Phu Quoc",
+      "hours": "09:00 – 23:00",
+      "summary": "Table cinq étoiles près de la scène Kiss of the Sea, célèbre pour ses fondues exclusives au concombre de mer, au crabe et aux champignons tram.",
+      "story": "Situé à proximité de la gare Anh Duong et du spectacle Kiss of the Sea, Sorrento marie cuisine Asie-Europe et produits rares de l'île à travers sa fondue signature au concombre de mer, sa fondue au crabe et son bouillon d'ormeaux aux champignons tram.",
+      "signatureDishes": [
+        "Fondues Sorrento concombre de mer & crabe",
+        "Fondue ormeaux aux champignons tram",
+        "Vins & cocktails face à Kiss of the Sea"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "sun-bavaria-gastropub": {
+      "name": "Sun Bavaria GastroPub – Sunset Town",
+      "shortName": "Sun Bavaria GastroPub",
+      "zoneLabel": "Place de la Mer, Sunset Town",
+      "address": "Plage de Sunset Town, An Thoi, Sud de Phu Quoc",
+      "hours": "10:00 – 00:00",
+      "summary": "Brasserie emblématique sous coupole rouge face à la mer, dédiée aux bières artisanales bavaroises, fruits de mer de Phu Quoc et dîners-spectacles.",
+      "story": "Reconnaissable à sa vaste coupole rouge tournée vers le Pont des Baisers, Sun Bavaria GastroPub s'étend sur deux niveaux baignés de lumière sous verrière, mêlant bières artisanales brassées selon la tradition bavaroise, cuisine européenne et fruits de mer locaux face au spectacle Symphony of the Sea.",
+      "signatureDishes": [
+        "Bière pression artisanale bavaroise",
+        "Cuisine européenne & fruits de mer locaux",
+        "Dîner-spectacle Symphony of the Sea"
+      ],
+      "imageCredit": "Sun World · Sunset Town"
+    },
+    "gion-bar-sunset-town": {
+      "name": "Gion Bar – Marché nocturne VUI-Fest Bazaar",
+      "shortName": "Gion Bar Sunset",
+      "zoneLabel": "VUI-Fest Bazaar, Sunset Town",
+      "address": "Marché nocturne VUI-Fest Bazaar, Sunset Town, An Thoi, Phu Quoc",
+      "hours": "16:00 – 00:00",
+      "summary": "Bar en plein air détendu au cœur de VUI-Fest Bazaar proposant boissons fraîches, frites à l'ail, côtelettes d'agneau grillées et musique nocturne.",
+      "story": "Au milieu de l'atmosphère festive de VUI-Fest Bazaar, Gion Bar offre une étape conviviale pour profiter de concerts en bord de mer devant une boisson fraîche, des grillades d'agneau et des frites croustillantes à l'ail.",
+      "signatureDishes": [
+        "Viande d'agneau grillée",
+        "Frites salées à l'ail",
+        "Boissons fraîches & musique live"
+      ],
+      "imageCredit": "Sun World · Sunset Town"
+    },
+    "eric-kayser-sunset-town": {
+      "name": "Boulangerie Eric Kayser – Sunset Bazaar",
+      "shortName": "Eric Kayser Sunset",
+      "zoneLabel": "Sunset Bazaar, Sunset Town",
+      "address": "Quartier Sunset Bazaar, Sunset Town, An Thoi, Phu Quoc",
+      "hours": "08:00 – 22:00",
+      "summary": "Première adresse Maison Kayser sur l'Ile des Perles, proposant pains au levain naturel, viennoiseries françaises et pauses gourmandes face à la mer.",
+      "story": "Première implantation de la maison française Maison Kayser à Phu Quoc, la boulangerie Eric Kayser propose pains au levain, croissants au beurre et pâtisseries fines à déguster face aux flots de Sunset Bazaar.",
+      "signatureDishes": [
+        "Pains au levain & croissants français",
+        "Pâtisseries artisanales Maison Kayser",
+        "Thé de l'après-midi & café face à la mer"
+      ],
+      "imageCredit": "Sun World · Sunset Town"
+    },
+    "tau-hu-di-tu-sunset-town": {
+      "name": "Tau Hu Di Tu – Marché nocturne VUI-Fest",
+      "shortName": "Tau Hu Di Tu",
+      "zoneLabel": "VUI-Fest Bazaar, Sunset Town",
+      "address": "Marché nocturne VUI-Fest Bazaar, Sunset Town, An Thoi, Phu Quoc",
+      "hours": "16:30 – 23:30",
+      "summary": "Dessert traditionnel doux du marché de nuit : crème de soja tiède parfumée au sirop de gingembre et garnitures maison.",
+      "story": "Au cœur de l'animation de VUI-Fest Bazaar, Tau Hu Di Tu séduit par la simplicité réconfortante d'un entremets chaud au soja naturel nappé de sirop de gingembre doux et agrémenté de perles maison au pandan.",
+      "signatureDishes": [
+        "Tofu soyeux tiède au sirop de gingembre",
+        "Perles au pandan faites maison",
+        "Douceur légère de marché nocturne"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Sun World"
+    },
+    "sunset-tiger-tea-sunset-town": {
+      "name": "Sunset Tiger Tea – Sunset Town",
+      "shortName": "Sunset Tiger Tea",
+      "zoneLabel": "Sunset Town, Sud de l'île",
+      "address": "Rue piétonne Sunset Town, An Thoi, Phu Quoc",
+      "hours": "14:00 – 23:00",
+      "summary": "Comptoir de thés aux perles et boissons fruitées maison idéal pour accompagner la promenade dans les ruelles colorées de Sunset Town.",
+      "story": "Sunset Tiger Tea constitue une halte fraîche et jeune sur les avenues piétonnes de Sunset Town, avec thés au lait aux perles de sucre brun et infusions aux fruits tropicaux à emporter face au crépuscule.",
+      "signatureDishes": [
+        "Thé au lait perles de sucre brun",
+        "Thés fruités tropicaux recettes maison",
+        "Boissons fraîches à emporter"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Sun World"
+    },
+    "cafe-runam-sunset-town": {
+      "name": "Cafe RuNam – Pavillon Octogonal Sunset Town",
+      "shortName": "Cafe RuNam",
+      "zoneLabel": "Pavillon Octogonal, Sunset Town",
+      "address": "Pavillon Octogonal, près de la scène Kiss of the Sea, Sunset Town, An Thoi, Phu Quoc",
+      "hours": "08:00 – 23:00",
+      "summary": "Café calme et ouvert jouxtant la scène Kiss of the Sea avec vue frontale sur le Pont des Baisers, le coucher du soleil et les feux d'artifice.",
+      "story": "Logé dans le pavillon octogonal au bord de l'eau, Cafe RuNam ménage une parenthèse raffinée pour savourer grands crus de café vietnamien, thés et pâtisseries face au Pont des Baisers jusqu'à l'embrassement nocturne des feux d'artifice.",
+      "signatureDishes": [
+        "Cafés vietnamiens sélectionnés RuNam",
+        "Thés, pâtisseries & rafraîchissements",
+        "Vue directe sur le Pont des Baisers"
+      ],
+      "imageCredit": "Sun World · Sunset Town"
+    },
+    "nha-be-thuan-kieu-2": {
+      "name": "Ferme flottante Thuan Kieu 2 – Ham Ninh",
+      "shortName": "Ferme flottante Thuan Kieu 2",
+      "zoneLabel": "Embarcadère de Ham Ninh",
+      "address": "Secteur de l'embarcadère, village de pêcheurs de Ham Ninh, Phu Quoc",
+      "hours": "08:00 – 22:00",
+      "summary": "Restaurant flottant renommé sur la jetée de Ham Ninh offrant large vue sur la mer Orientale et fruits de mer vivants cuisinés au naturel.",
+      "story": "Installée près de la jetée de Ham Ninh, la ferme flottante Thuan Kieu 2 offre une terrasse ventilée sur les flots et sélectionne chaque jour des produits vivants auprès des pêcheurs afin de préserver la douceur originelle du crabe de Ham Ninh et des poissons de récif.",
+      "signatureDishes": [
+        "Crabe de Ham Ninh choisi vivant et cuit vapeur",
+        "Langouste & poissons marins frais",
+        "Coquillages grillés au sel pimenté"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Sun Paradise Land"
+    },
+    "nha-be-be-ghe-ham-ninh": {
+      "name": "Ferme flottante Be Ghe – Ham Ninh",
+      "shortName": "Ferme flottante Be Ghe",
+      "zoneLabel": "Hameau Rach Ham, Ham Ninh",
+      "address": "Hameau Rach Ham, village de pêcheurs de Ham Ninh, Phu Quoc",
+      "hours": "09:00 – 22:00",
+      "summary": "Adresse populaire très appréciée à Rach Ham pour son mérou vapeur sauce soja, ses huîtres gratinées, ses oursins et sa cuisine aux champignons tram.",
+      "story": "Située dans le hameau de Rach Ham, Be Ghe allie convivialité et tarifs accessibles autour d'une carte variée : crabes fermes de Ham Ninh, riz sauté au crabe, mérou vapeur sauce soja, huîtres au fromage et fruits de mer sautés aux champignons tram.",
+      "signatureDishes": [
+        "Mérou vapeur sauce soja & crabe de Ham Ninh",
+        "Huîtres gratinées & oursins aux ciboules",
+        "Fruits de mer aux champignons tram & riz au crabe"
+      ],
+      "imageCredit": "Sun Paradise Land · Village de pêcheurs de Ham Ninh"
+    },
+    "son-trang-quan-ham-ninh": {
+      "name": "Son Trang Quan – Village de Ham Ninh",
+      "shortName": "Son Trang Quan",
+      "zoneLabel": "Extrémité du village de Ham Ninh",
+      "address": "Extrémité du village de pêcheurs de Ham Ninh, Phu Quoc",
+      "hours": "09:00 – 22:00",
+      "summary": "Table côtière paisible au bout du village, réputée pour ses squilles grillées aux ciboules, oursins gratinés, calamars farcis et mérou frais.",
+      "story": "Plus calme que le cœur de la jetée, Son Trang Quan convient à ceux qui souhaitent savourer les fruits de mer au rythme apaisé des vagues avec des plats phares tels que les squilles grillées à l'huile d'oignons verts et le calamar farci.",
+      "signatureDishes": [
+        "Squilles grillées aux ciboules",
+        "Oursins de mer gratinés au fromage",
+        "Calamars farcis & mérou frais de Ham Ninh"
+      ],
+      "imageCredit": "Sun Paradise Land · Village de pêcheurs de Ham Ninh"
+    },
+    "nha-be-tinh-bien-ham-ninh": {
+      "name": "Ferme flottante Tinh Bien – Ham Ninh",
+      "shortName": "Ferme flottante Tinh Bien",
+      "zoneLabel": "Village de pêcheurs de Ham Ninh",
+      "address": "Village de pêcheurs de Ham Ninh, commune de Ham Ninh, Phu Quoc",
+      "hours": "08:30 – 22:00",
+      "summary": "Ponton flottant plein de charme sur l'eau mettant à l'honneur le crabe ferme de Ham Ninh, calamars et coquillages préparés minute.",
+      "story": "Tinh Bien est une halte bien connue des amateurs de fruits de mer à Ham Ninh. Bercés par la brise marine de fin d'après-midi, les clients choisissent eux-mêmes crabes pleins, calamars frais et coquillages préparés sans artifice.",
+      "signatureDishes": [
+        "Crabe de Ham Ninh vapeur chair ferme",
+        "Crabe de mer & calamar vapeur au gingembre",
+        "Coquillages préparés sur le ponton"
+      ],
+      "imageCredit": "Sun Paradise Land · Village de pêcheurs de Ham Ninh"
+    },
+    "nha-hang-bien-xanh-ham-ninh": {
+      "name": "Restaurant Bien Xanh – Ham Ninh",
+      "shortName": "Restaurant Bien Xanh",
+      "zoneLabel": "Centre du village de Ham Ninh",
+      "address": "Centre du village de pêcheurs de Ham Ninh, Phu Quoc",
+      "hours": "08:00 – 22:00",
+      "summary": "Table renommée au cœur de Ham Ninh pour sa fondue au crabe parfumée, cobia sauté, salade de hareng et squilles à l'ail.",
+      "story": "Implanté au centre du village de Ham Ninh, Bien Xanh séduit familles et groupes par sa rapidité, ses tarifs justes et sa riche carte : fondue au crabe, salade de hareng en galette de riz, galettes de crabe sauce aux champignons et soupe marine aux champignons tram.",
+      "signatureDishes": [
+        "Fondue au crabe & galettes sauce champignons",
+        "Cobia sauté & salade de hareng",
+        "Squilles à l'ail & soupe aux champignons tram"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Sun Paradise Land"
+    },
+    "be-ha-quyen-ham-ninh": {
+      "name": "Ferme flottante Ha Quyen – Ham Ninh",
+      "shortName": "Ferme flottante Ha Quyen",
+      "zoneLabel": "Village de pêcheurs de Ham Ninh",
+      "address": "Village de pêcheurs de Ham Ninh, commune de Ham Ninh, Phu Quoc",
+      "hours": "08:30 – 22:00",
+      "summary": "Ponton de confiance recommandé par les habitants pour sa pesée transparente et ses fruits de mer vivants élevés sous l'eau.",
+      "story": "Recommandée par de nombreux pêcheurs locaux, la ferme Ha Quyen se distingue par ses viviers sous le plancher, une pesée claire devant le client et des cuissons maîtrisées vapeur, grillées ou au tamarin.",
+      "signatureDishes": [
+        "Fruits de mer vivants pesés sur place",
+        "Crabe vapeur & langouste de Ham Ninh",
+        "Calamars & coquillages à prix doux"
+      ],
+      "imageCredit": "Sun Paradise Land · Village de pêcheurs de Ham Ninh"
+    },
+    "nha-hang-kim-cuong-ham-ninh": {
+      "name": "Restaurant Kim Cuong – Ham Ninh",
+      "shortName": "Restaurant Kim Cuong",
+      "zoneLabel": "Hameau Rach Ham, Ham Ninh",
+      "address": "Hameau Rach Ham, village de Ham Ninh, Phu Quoc",
+      "hours": "10:00 – 22:00",
+      "summary": "Restaurant de Rach Ham réputé pour la rapidité du service, la fraîcheur des fruits de mer et l'accueil attentif.",
+      "story": "Situé à Rach Ham, le restaurant Kim Cuong convient parfaitement aux groupes et familles qui souhaitent déguster sans attente crabes vapeur, crevettes et calamars grillés ou fondue marine fumante.",
+      "signatureDishes": [
+        "Crabes de Ham Ninh servis rapidement",
+        "Fruits de mer grillés et vapeur au naturel",
+        "Fondue marine familiale de Rach Ham"
+      ],
+      "imageCredit": "Sun Paradise Land · Village de pêcheurs de Ham Ninh"
+    },
+    "long-beach-resort-restaurant": {
+      "name": "Long Beach Resort & Restaurant",
+      "shortName": "Long Beach Restaurant",
+      "zoneLabel": "Tran Hung Dao, Duong Dong · Itinéraire Bai Sao",
+      "address": "124 rue Tran Hung Dao, Ilot 7, Duong Dong, Phu Quoc",
+      "hours": "07:00 – 22:30",
+      "summary": "Vaste restaurant côtier proposant crevettes, crabes, huîtres, oursins vivants et dîners barbecue festifs sur le sable.",
+      "story": "Souvent intégré aux étapes reliant Duong Dong à Bai Sao, Long Beach Resort & Restaurant offre de vastes terrasses en bord de mer, une belle diversité de crustacés frais ainsi que des soirées barbecue animées directement sur la plage.",
+      "signatureDishes": [
+        "Barbecue marin sur la plage",
+        "Crevettes, crabes, huîtres & oursins vivants",
+        "Grillades & fondues pour grands groupes"
+      ],
+      "imageCredit": "Sun World · Phu Quoc"
+    },
+    "quan-my-lan-bai-sao": {
+      "name": "Restaurant My Lan – Bai Sao",
+      "shortName": "My Lan Bai Sao",
+      "zoneLabel": "Bai Sao, An Thoi",
+      "address": "Hameau 4 (Bai Sao), An Thoi, Sud de Phu Quoc",
+      "hours": "08:00 – 22:00",
+      "summary": "Paillotes aérées au bord des vagues de Bai Sao servant coi bien mai grillé, fondue au requin de récif, oursins et cuisine Viet-Europe.",
+      "story": "My Lan est l'étape familière des baigneurs à Bai Sao. Ses paillotes ouvertes sur le sable blanc permettent de profiter de la brise marine devant du coi bien mai grillé, une fondue au petit requin marin ou des oursins aux ciboules.",
+      "signatureDishes": [
+        "Coi bien mai grillé & fondue de poisson",
+        "Oursins grillés à l'huile d'oignons verts",
+        "Fruits de mer de Bai Sao & cuisine Viet-Europe"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Sun World"
+    },
+    "paradiso-bai-sao": {
+      "name": "Paradiso Restaurant – Bai Sao",
+      "shortName": "Paradiso Bai Sao",
+      "zoneLabel": "Bai Sao, An Thoi",
+      "address": "Hameau 4 (Bai Sao), An Thoi, Sud de Phu Quoc",
+      "hours": "08:00 – 21:00",
+      "summary": "Restaurant posé sur le sable blanc sous les cocotiers, célèbre pour son riz sauté au crabe, sa cuisine marine et ses balançoires face à la mer.",
+      "story": "Installé directement sur le sable fin de Bai Sao à l'ombre de grands cocotiers, Paradiso associe cuisine marine détendue et balançoires photographiées au-dessus de l'eau turquoise, autour d'assiettes parfumées de riz sauté au crabe et de noix de coco fraîches.",
+      "signatureDishes": [
+        "Riz sauté au crabe de Bai Sao",
+        "Fruits de mer frais & eau de coco glacée",
+        "Balançoire sur la plage & cocoteraie"
+      ],
+      "imageCredit": "Illustration éditoriale · Suggestion Sun World"
+    },
+    "quan-bai-sao": {
+      "name": "Table de plage Bai Sao",
+      "shortName": "Table Bai Sao",
+      "zoneLabel": "Bai Sao, An Thoi",
+      "address": "Plage de Bai Sao, An Thoi, Sud de Phu Quoc",
+      "hours": "08:00 – 21:30",
+      "summary": "Adresse populaire spacieuse au bord de Bai Sao proposant riz au crabe, salade de hareng, coi bien mai grillé et plats asiatiques et européens.",
+      "story": "Située directement sur le littoral de Bai Sao, cette table accessible aux budgets modestes réunit spécialités de l'île comme le riz au crabe et la salade de hareng ainsi que des plats vietnamiens et européens appréciés des voyageurs indépendants.",
+      "signatureDishes": [
+        "Riz au crabe & salade de hareng Bai Sao",
+        "Coi bien mai grillé",
+        "Fruits de mer frais simples au bord de l'eau"
+      ],
+      "imageCredit": "Sun World · Bai Sao Phu Quoc"
+    },
+    "quan-ai-si-bungalow-bai-sao": {
+      "name": "Ai Si Bungalow – Bai Sao",
+      "shortName": "Ai Si Bungalow",
+      "zoneLabel": "Bai Sao, An Thoi",
+      "address": "Plage de Bai Sao, An Thoi, Sud de Phu Quoc",
+      "hours": "07:30 – 21:30",
+      "summary": "Table tranquille près de Bai Sao dédiée à une cuisine familiale vietnamienne simple, authentique et à prix doux.",
+      "story": "À l'écart de l'effervescence des cartes internationales de Bai Sao, Ai Si Bungalow préserve l'esprit sincère de la cuisine familiale vietnamienne dans un cadre naturel paisible rafraîchi par le vent du large.",
+      "signatureDishes": [
+        "Menu familial vietnamien de l'Ile des Perles",
+        "Fruits de mer préparés à la manière traditionnelle",
+        "Cadre bungalow paisible en bord de mer"
+      ],
+      "imageCredit": "Sun World · Bai Sao Phu Quoc"
+    }
+  }
+}

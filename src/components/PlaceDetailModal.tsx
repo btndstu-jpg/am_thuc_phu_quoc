@@ -8,22 +8,21 @@ import {
   X,
 } from 'lucide-react';
 import { CATEGORIES, CulinaryPlace } from '../data/phuQuocData';
-import { AppLang } from '../utils/placesFilter';
+import { useI18n } from '../i18n/I18nContext';
 import { SmartImage } from './SmartImage';
 
 interface PlaceDetailModalProps {
-  lang: AppLang;
   place: CulinaryPlace | null;
   onClose: () => void;
   onFocusOnMap: (place: CulinaryPlace) => void;
 }
 
 export function PlaceDetailModal({
-  lang,
   place,
   onClose,
   onFocusOnMap,
 }: PlaceDetailModalProps) {
+  const { dict, formatTemplate } = useI18n();
   const [photoIdx, setPhotoIdx] = useState(0);
 
   useEffect(() => {
@@ -42,6 +41,7 @@ export function PlaceDetailModal({
   if (!place) return null;
 
   const cat = CATEGORIES[place.category];
+  const catTr = dict.categories[place.category];
   const totalPhotos = place.images.length;
 
   return (
@@ -67,7 +67,10 @@ export function PlaceDetailModal({
           <div className="relative aspect-[16/10] sm:aspect-[16/9] bg-[#F4FAF8]">
             <SmartImage
               src={place.images[photoIdx]}
-              alt={`${place.name} - Ảnh ${photoIdx + 1}`}
+              alt={formatTemplate(dict.modal.photoAltTemplate, {
+                name: place.name,
+                index: photoIdx + 1,
+              })}
               accent={cat.color}
               loading="eager"
               className="w-full h-full"
@@ -76,7 +79,7 @@ export function PlaceDetailModal({
             <button
               type="button"
               onClick={onClose}
-              aria-label={lang === 'vi' ? 'Đóng chi tiết' : 'Close details'}
+              aria-label={dict.modal.closeAria}
               className="absolute top-3.5 right-3.5 w-10 h-10 rounded-full bg-white/95 text-[#162E35] hover:bg-[#FFCC00] flex items-center justify-center shadow-md transition-colors cursor-pointer"
             >
               <X className="w-5 h-5" />
@@ -87,7 +90,7 @@ export function PlaceDetailModal({
                 <button
                   type="button"
                   onClick={() => setPhotoIdx((i) => (i - 1 + totalPhotos) % totalPhotos)}
-                  aria-label={lang === 'vi' ? 'Ảnh trước' : 'Previous photo'}
+                  aria-label={dict.modal.prevAria}
                   className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-[#162E35] flex items-center justify-center shadow-md transition-colors cursor-pointer"
                 >
                   <ChevronLeft className="w-5 h-5" />
@@ -95,7 +98,7 @@ export function PlaceDetailModal({
                 <button
                   type="button"
                   onClick={() => setPhotoIdx((i) => (i + 1) % totalPhotos)}
-                  aria-label={lang === 'vi' ? 'Ảnh tiếp theo' : 'Next photo'}
+                  aria-label={dict.modal.nextAria}
                   className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-[#162E35] flex items-center justify-center shadow-md transition-colors cursor-pointer"
                 >
                   <ChevronRight className="w-5 h-5" />
@@ -103,12 +106,12 @@ export function PlaceDetailModal({
               </>
             )}
 
-            <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
-              <span className="bg-white/95 text-[#162E35] font-medium px-3 py-1 rounded-lg shadow-xs">
-                {place.imageCredit ?? 'Ảnh tư liệu Phú Quốc'}
+            <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs gap-2">
+              <span className="bg-white/95 text-[#162E35] font-medium px-3 py-1 rounded-lg shadow-xs truncate">
+                {place.imageCredit ?? dict.modal.fallbackCredit}
               </span>
               {totalPhotos > 1 && (
-                <span className="bg-white/95 text-[#162E35] font-extrabold tabular-nums px-2.5 py-1 rounded-lg shadow-xs">
+                <span className="bg-white/95 text-[#162E35] font-extrabold tabular-nums px-2.5 py-1 rounded-lg shadow-xs shrink-0">
                   {photoIdx + 1} / {totalPhotos}
                 </span>
               )}
@@ -122,7 +125,7 @@ export function PlaceDetailModal({
                   key={imgUrl}
                   type="button"
                   onClick={() => setPhotoIdx(idx)}
-                  aria-label={`${lang === 'vi' ? 'Xem ảnh' : 'View photo'} ${idx + 1}`}
+                  aria-label={`${dict.modal.viewPhotoAriaPrefix} ${idx + 1}`}
                   className={`w-16 h-12 rounded-xl overflow-hidden shrink-0 border-2 transition-all cursor-pointer ${
                     photoIdx === idx
                       ? 'border-[#E1674C] opacity-100'
@@ -146,7 +149,7 @@ export function PlaceDetailModal({
               {place.rank && (
                 <>
                   <span className="font-extrabold text-[#162E35] tabular-nums">
-                    Top #{place.rank}
+                    {formatTemplate(dict.modal.topPrefix, { rank: place.rank })}
                   </span>
                   <span aria-hidden="true">·</span>
                 </>
@@ -155,7 +158,7 @@ export function PlaceDetailModal({
                 className="font-extrabold"
                 style={{ color: cat.color === '#FFCC00' ? '#AD8900' : cat.color }}
               >
-                {cat.label}
+                {catTr.label}
               </span>
               <span aria-hidden="true">·</span>
               <span>{place.zoneLabel}</span>
@@ -175,7 +178,7 @@ export function PlaceDetailModal({
             <dl className="grid grid-cols-1 sm:grid-cols-2 gap-4 py-5 border-y border-[#162E35]/10 mb-6 text-sm">
               <div>
                 <dt className="text-xs font-bold text-[#516B73] mb-1">
-                  {lang === 'vi' ? 'Địa chỉ chính' : 'Address'}
+                  {dict.modal.addressLabel}
                 </dt>
                 <dd className="font-bold text-[#162E35] flex items-start gap-1.5">
                   <MapPin className="w-4 h-4 text-[#E1674C] shrink-0 mt-0.5" />
@@ -185,7 +188,7 @@ export function PlaceDetailModal({
               {place.hours && (
                 <div>
                   <dt className="text-xs font-bold text-[#516B73] mb-1">
-                    {lang === 'vi' ? 'Giờ mở cửa' : 'Opening hours'}
+                    {dict.modal.hoursLabel}
                   </dt>
                   <dd className="font-bold text-[#162E35] flex items-center gap-1.5 tabular-nums">
                     <Clock className="w-4 h-4 text-[#E1674C] shrink-0" />
@@ -195,7 +198,7 @@ export function PlaceDetailModal({
               )}
               <div className="sm:col-span-2">
                 <dt className="text-xs font-bold text-[#516B73] mb-1">
-                  {lang === 'vi' ? 'Món đặc sắc nên thử' : 'Signature dishes'}
+                  {dict.modal.dishesLabel}
                 </dt>
                 <dd className="font-bold text-[#162E35]">
                   {place.signatureDishes.join(' · ')}
@@ -204,7 +207,7 @@ export function PlaceDetailModal({
               {place.branches && place.branches.length > 0 && (
                 <div className="sm:col-span-2">
                   <dt className="text-xs font-bold text-[#516B73] mb-1.5">
-                    {lang === 'vi' ? 'Hệ thống chi nhánh tại Phú Quốc' : 'Branches in Phú Quốc'}
+                    {dict.modal.branchesLabel}
                   </dt>
                   <dd className="space-y-1 text-xs sm:text-sm text-[#516B73]">
                     {place.branches.map((branch) => (
@@ -225,9 +228,7 @@ export function PlaceDetailModal({
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#E1674C] hover:bg-[#cc553b] text-white text-sm font-bold transition-colors cursor-pointer"
               >
                 <MapPin className="w-4 h-4" />
-                <span>
-                  {lang === 'vi' ? 'Định vị trên bản đồ ẩm thực' : 'Locate on food map'}
-                </span>
+                <span>{dict.modal.locateOnMap}</span>
               </button>
             </div>
           </div>

@@ -6,6 +6,9 @@ import {
   HERO_MEDIA,
   IslandZone,
 } from '../data/phuQuocData';
+import type { AppLang, LocaleDictionary } from '../i18n/types';
+
+export type { AppLang };
 
 export type FolderId =
   | 'am-thuc-ban-dia'
@@ -18,8 +21,6 @@ export type PlaceSubfolderId =
   | 'bar-cafe'
   | 'nha-hang'
   | 'quan-an-dia-phuong';
-
-export type AppLang = 'vi' | 'en';
 
 export interface FolderMeta {
   id: FolderId;
@@ -238,25 +239,29 @@ export function getGreatAndScenicPlaces(
  */
 export function buildGalleryPhotos(
   places: CulinaryPlace[] = CULINARY_PLACES,
-  category: CulinaryCategory | 'all' = 'all'
+  category: CulinaryCategory | 'all' = 'all',
+  dict?: LocaleDictionary
 ): GalleryPhotoItem[] {
   const seen = new Set<string>();
   const items: GalleryPhotoItem[] = [];
 
   if (category === 'all' || category === 'hai-san') {
     seen.add(HERO_MEDIA.image);
+    const catLabel = dict
+      ? dict.categories['hai-san'].shortLabel
+      : CATEGORIES['hai-san'].shortLabel;
     items.push({
       id: 'hero-cover',
       src: HERO_MEDIA.image,
-      alt: HERO_MEDIA.alt,
+      alt: dict ? dict.gallery.heroAlt : HERO_MEDIA.alt,
       placeId: 'quan-ra-khoi',
-      placeName: 'Ẩm thực đặc sắc Đảo Ngọc Phú Quốc',
-      shortName: 'Ẩm thực Đảo Ngọc',
+      placeName: dict ? dict.gallery.heroTitle : 'Ẩm thực đặc sắc Đảo Ngọc Phú Quốc',
+      shortName: dict ? dict.gallery.heroShortName : 'Ẩm thực Đảo Ngọc',
       category: 'hai-san',
-      categoryLabel: CATEGORIES['hai-san'].shortLabel,
+      categoryLabel: catLabel,
       zone: 'duong-dong',
-      zoneLabel: 'Phú Quốc',
-      credit: 'Visit Phú Quốc',
+      zoneLabel: dict ? dict.gallery.heroZoneLabel : 'Phú Quốc',
+      credit: dict ? dict.gallery.heroCredit : 'Visit Phú Quốc',
       accent: CATEGORIES['hai-san'].color,
     });
   }
@@ -264,6 +269,8 @@ export function buildGalleryPhotos(
   for (const place of places) {
     if (category !== 'all' && place.category !== category) continue;
     const cat = CATEGORIES[place.category];
+    const catLabel = dict ? dict.categories[place.category].shortLabel : cat.shortLabel;
+    const fallbackCredit = dict ? dict.gallery.fallbackCredit : 'Tư liệu Phú Quốc';
 
     place.images.forEach((src, index) => {
       if (seen.has(src)) return;
@@ -276,10 +283,10 @@ export function buildGalleryPhotos(
         placeName: place.name,
         shortName: place.shortName,
         category: place.category,
-        categoryLabel: cat.shortLabel,
+        categoryLabel: catLabel,
         zone: place.zone,
         zoneLabel: place.zoneLabel,
-        credit: place.imageCredit ?? 'Tư liệu Phú Quốc',
+        credit: place.imageCredit ?? fallbackCredit,
         accent: cat.color,
       });
     });
