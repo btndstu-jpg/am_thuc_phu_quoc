@@ -14,6 +14,7 @@ import zhCnLocale from '../locales/zh-CN.json';
 import ruLocale from '../locales/ru.json';
 import frLocale from '../locales/fr.json';
 import esLocale from '../locales/es.json';
+import koLocale from '../locales/ko.json';
 import {
   LANG_STORAGE_KEY,
   buildUpdatedLangHref,
@@ -31,6 +32,7 @@ const LOCALES: Record<AppLang, LocaleDictionary> = {
   ru: ruLocale as LocaleDictionary,
   fr: frLocale as LocaleDictionary,
   es: esLocale as LocaleDictionary,
+  ko: koLocale as LocaleDictionary,
 };
 
 interface I18nContextValue {

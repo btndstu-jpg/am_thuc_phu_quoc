@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Be Vietnam Pro", "Noto Sans", "Noto Sans SC", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Be Vietnam Pro", "Noto Sans", "Noto Sans KR", "Noto Sans SC", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --color-pq-turq: #42AE85;
   --color-pq-lime: #98C44C;
   --color-pq-yellow: #FFCC00;
@@ -21,7 +21,7 @@
   input,
   select,
   textarea {
-    font-family: "Be Vietnam Pro", "Noto Sans", "Noto Sans SC", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    font-family: "Be Vietnam Pro", "Noto Sans", "Noto Sans KR", "Noto Sans SC", ui-sans-serif, system-ui, -apple-system, sans-serif;
   }
 
   html {

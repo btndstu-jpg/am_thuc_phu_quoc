@@ -10,6 +10,7 @@ export const LANG_OPTIONS: LangOption[] = [
   { code: 'ru', shortCode: 'RU', nativeName: 'Русский', htmlLang: 'ru' },
   { code: 'fr', shortCode: 'FR', nativeName: 'Français', htmlLang: 'fr' },
   { code: 'es', shortCode: 'ES', nativeName: 'Español', htmlLang: 'es' },
+  { code: 'ko', shortCode: 'KR', nativeName: '한국어', htmlLang: 'ko' },
 ];
 
 export function normalizeLangCode(raw: string | null | undefined): AppLang | null {
@@ -23,6 +24,9 @@ export function normalizeLangCode(raw: string | null | undefined): AppLang | nul
   if (lower === 'ru') return 'ru';
   if (lower === 'fr') return 'fr';
   if (lower === 'es') return 'es';
+  if (lower === 'ko' || lower === 'kr' || lower === 'ko-kr' || lower === 'ko_kr') {
+    return 'ko';
+  }
   return null;
 }
 

@@ -3,7 +3,7 @@
 **Dự án:** Ẩm thực Phú Quốc — Hành trình vị giác Đảo Ngọc  
 **Đơn vị chuẩn tham chiếu:** Hệ thống báo đối ngoại Báo Nhân Dân (`nhandan.vn`, `en.nhandan.vn`, `cn.nhandan.vn`, `ru.nhandan.vn`, `fr.nhandan.vn`, `es.nhandan.vn`, `kr.nhandan.vn`)  
 **Ngôn ngữ nguồn gốc:** Tiếng Việt (`vi`)  
-**Ngôn ngữ đích:** Tiếng Anh (`en`), Tiếng Trung giản thể (`zh-CN`), Tiếng Nga (`ru`), Tiếng Pháp (`fr`), Tiếng Tây Ban Nha (`es`).
+**Ngôn ngữ đích:** Tiếng Anh (`en`), Tiếng Trung giản thể (`zh-CN`), Tiếng Nga (`ru`), Tiếng Pháp (`fr`), Tiếng Tây Ban Nha (`es`), Tiếng Hàn (`ko`).
 
 ---
 
@@ -11,9 +11,9 @@
 
 1. **Dịch trực tiếp từ tiếng Việt (`vi`) sang từng ngôn ngữ đích:** Tuyệt đối không dùng tiếng Anh làm ngôn ngữ trung gian (no pivot translation) để tránh sai lệch sắc thái văn hóa, ẩm thực và địa danh Việt Nam.
 2. **Văn phong báo chí đối ngoại:** Trang trọng, súc tích, giàu sức gợi tả, tôn trọng tính xác thực tư liệu và dễ tiếp cận đối với độc giả quốc tế; tránh lối dịch từng từ theo cấu trúc ngữ pháp tiếng Việt.
-3. **Không bổ sung dữ kiện ngoài phạm vi bản gốc:** Mọi tên quán, địa chỉ, giờ mở cửa, món đặc trưng, số lượng điểm đến (`64` điểm) và tọa độ bản đồ giữ nguyên đồng nhất giữa 6 ngôn ngữ.
+3. **Không bổ sung dữ kiện ngoài phạm vi bản gốc:** Mọi tên quán, địa chỉ, giờ mở cửa, món đặc trưng, số lượng điểm đến (`64` điểm) và tọa độ bản đồ giữ nguyên đồng nhất giữa 7 ngôn ngữ.
 4. **Quy tắc bỏ dấu tên riêng tiếng Việt (bắt buộc):**
-   - Trong toàn bộ các ngôn ngữ ngoài tiếng Việt (`en`, `zh-CN`, `ru`, `fr`, `es`), mọi tên riêng, địa danh hành chính, tên đường, tên quán và thuật ngữ món ăn tiếng Việt sử dụng chữ Latinh **đều bỏ toàn bộ dấu thanh và dấu phụ tiếng Việt** (ví dụ: `Phu Quoc`, `Duong Dong`, `Duong To`, `Ham Ninh`, `An Thoi`, `Hon Thom`, `Ganh Dau`, `Rach Vem`, `Rach Ham`, `Cua Can`, `Cua Duong`, `Bai Sao`, `Bai Dai`, `Bai Truong`, `Ong Lang`, `Bach Dang`, `Tran Hung Dao`, `Nguyen Trung Truc`, `Kien - Xay`, `Ut Luom`, `Tu Huong`, `Quoc Anh`, `bun quay`, `bun ken`, `hu tieu`, `banh canh`, `goi ca trich`).
+   - Trong toàn bộ các ngôn ngữ ngoài tiếng Việt (`en`, `zh-CN`, `ru`, `fr`, `es`, `ko`), mọi tên riêng, địa danh hành chính, tên đường, tên quán và thuật ngữ món ăn tiếng Việt sử dụng chữ Latinh **đều bỏ toàn bộ dấu thanh và dấu phụ tiếng Việt** (ví dụ: `Phu Quoc`, `Duong Dong`, `Duong To`, `Ham Ninh`, `An Thoi`, `Hon Thom`, `Ganh Dau`, `Rach Vem`, `Rach Ham`, `Cua Can`, `Cua Duong`, `Bai Sao`, `Bai Dai`, `Bai Truong`, `Ong Lang`, `Bach Dang`, `Tran Hung Dao`, `Nguyen Trung Truc`, `Kien - Xay`, `Ut Luom`, `Tu Huong`, `Quoc Anh`, `bun quay`, `bun ken`, `hu tieu`, `banh canh`, `goi ca trich`).
    - Dấu chính tả bản ngữ của tiếng Pháp (`é`, `è`, `ê`, `à`, `ù`, `ç`, `î`, `ô`, `œ`) và tiếng Tây Ban Nha (`á`, `é`, `í`, `ó`, `ú`, `ñ`) được giữ nguyên trên các từ vựng thuộc ngôn ngữ đó (`café`, `île`, `gastronomía`, `reseña`), nhưng **tuyệt đối không giữ dấu tiếng Việt** trên danh từ riêng Việt Nam.
 
 ---
@@ -57,10 +57,19 @@
 - **Văn phong:** Trang trọng, rõ ràng và tự nhiên đối với độc giả nói tiếng Tây Ban Nha toàn cầu (`Isla de Phu Quoc`, `Isla de la Perla`, `Zona Especial de Phu Quoc`, `gastronomía local`, `pesca del día`).
 - **Chữ hoa & Dấu câu:** Theo chuẩn RAE và `es.nhandan.vn`, tên tháng/danh từ chung viết thường (`calle`, `playa`, `aldea pesquera`), tên riêng Việt Nam bỏ dấu tiếng Việt hoàn toàn (`Duong Dong`, `Ham Ninh`, `Hon Thom`, `An Thoi`, `Rach Vem`). Dùng dấu `á, é, í, ó, ú, ñ` chỉ cho từ vựng tiếng Tây Ban Nha.
 
+### 2.7. Tiếng Hàn (`ko` — Tham chiếu `kr.nhandan.vn`)
+- **Văn phong:** Theo sát lối viết báo chí đối ngoại của Báo Nhân Dân tiếng Hàn (`kr.nhandan.vn`): đoạn văn miêu tả sử dụng thể trần thuật chuẩn báo chí (`~다`, `~한다`, `~선보인다`), còn tiêu đề thẻ, danh mục và nút điều hướng dùng cụm danh từ súc tích, hiện đại (`미식 지도`, `현지 미식`, `맛집·명소`, `포토 갤러리`).
+- **Thuật ngữ hành chính & địa danh đã đối chiếu trực tiếp từ `kr.nhandan.vn` (`article-post7936.html`, `article-post7920.html`):**
+  - `Đặc khu Phú Quốc` -> `푸꾸옥 특별구`, `Đảo Ngọc` -> `진주섬` (`진주섬 푸꾸옥`), `Vườn Quốc gia Phú Quốc` -> `푸꾸옥 국립공원`, `Sun World Hòn Thơm` -> `선월드 혼텀`.
+- **Phiên âm Hangul địa danh & món ăn Việt (tham chiếu `kr.nhandan.vn` mục Du lịch & Ẩm thực `article-post6338.html`, `article-post6302.html`):**
+  - Địa danh: `Dương Đông` -> `즈엉동`, `Dương Tơ` -> `즈엉떠`, `Hàm Ninh` -> `함닌`, `An Thới` -> `안터이`, `Hòn Thơm` -> `혼텀`, `Gành Dầu` -> `간저우`, `Rạch Vẹm` -> `락벰`, `Rạch Hàm` -> `락함`, `Cửa Cạn` -> `끄어깐`, `Cửa Dương` -> `끄어즈엉`, `Bãi Sao` -> `바이사오 해변`, `Bãi Dài` -> `바이자이 해변`, `Bãi Trường` -> `바이쯔엉 해변`, `Bãi Thơm` -> `바이텀`, `Ông Lang` -> `옹랑 해변`, `Đồi Sao Mai` -> `사오마이 언덕`.
+  - Món ăn đặc sản: Dùng phiên âm Hangul kèm chú thích không dấu tiếng Việt trong ngoặc khi cần (`분꽈이(Bun Quay)`, `분켄(Bun Ken)`, `오징어 후띠우(Hu Tieu Muc)`, `꽃게 반깐(Banh Canh Ghe)`, `따우후(Tau Hu)`), giống cách `kr.nhandan.vn` trình bày `분보후에(Bun bo Hue)` / `껌헨`.
+- **Quy cách số liệu, đơn vị & la bàn:** Dùng dấu phẩy phân cách nghìn (`1,350㎡`, `100여 종`, `40여 개`), ký hiệu la bàn tiếng Hàn `북`, và tuyệt đối bỏ dấu tiếng Việt ở mọi phần chữ Latinh trong địa chỉ/tên quán (`Bach Dang`, `Tran Hung Dao`, `Kien - Xay`, `Duong Dong 동`).
+
 ---
 
 ## 3. Tiêu chuẩn giao diện & Kỹ thuật xuất bản đa ngôn ngữ
 
-- **Không hiển thị cờ quốc gia (No flags):** Nút chuyển ngôn ngữ dùng biểu tượng quả địa cầu (`Globe`) kèm mã ngắn (`VI`, `EN`, `ZH`, `RU`, `FR`, `ES`) và danh sách tên bản địa nguyên gốc (`Tiếng Việt`, `English`, `简体中文`, `Русский`, `Français`, `Español`).
-- **Phông chữ đa ngữ:** Tải đầy đủ `Be Vietnam Pro` (tiếng Việt/Latinh), `Noto Sans` (hỗ trợ hoàn chỉnh chữ Kirin tiếng Nga và dấu phụ mở rộng Pháp/Tây Ban Nha), và `Noto Sans SC` (hán tự giản thể tiếng Trung).
+- **Không hiển thị cờ quốc gia (No flags):** Nút chuyển ngôn ngữ dùng biểu tượng quả địa cầu (`Globe`) kèm mã ngắn (`VI`, `EN`, `ZH`, `RU`, `FR`, `ES`, `KR`) và danh sách tên bản địa nguyên gốc (`Tiếng Việt`, `English`, `简体中文`, `Русский`, `Français`, `Español`, `한국어`).
+- **Phông chữ đa ngữ:** Tải đầy đủ `Be Vietnam Pro` (tiếng Việt/Latinh), `Noto Sans` (hỗ trợ hoàn chỉnh chữ Kirin tiếng Nga và dấu phụ mở rộng Pháp/Tây Ban Nha), `Noto Sans KR` (Hangul tiếng Hàn), và `Noto Sans SC` (hán tự giản thể tiếng Trung).
 - **Đồng bộ trạng thái & URL:** Thay đổi ngôn ngữ cập nhật trực tiếp `<html lang>`, `document.title`, thẻ `<meta>` SEO/OG, tham số `?lang=` và `localStorage`, đồng thời giữ nguyên 100% vị trí cuộn, góc nhìn/độ thu phóng bản đồ, ghim đang chọn, bộ lọc và hộp thoại chi tiết đang mở.

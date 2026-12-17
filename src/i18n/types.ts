@@ -1,11 +1,11 @@
 import type { CulinaryCategory, IslandZone } from '../data/phuQuocData';
 import type { FolderId, PlaceSubfolderId } from '../utils/placesFilter';
 
-export type AppLang = 'vi' | 'en' | 'zh-CN' | 'ru' | 'fr' | 'es';
+export type AppLang = 'vi' | 'en' | 'zh-CN' | 'ru' | 'fr' | 'es' | 'ko';
 
 export interface LangOption {
   code: AppLang;
-  shortCode: 'VI' | 'EN' | 'ZH' | 'RU' | 'FR' | 'ES';
+  shortCode: 'VI' | 'EN' | 'ZH' | 'RU' | 'FR' | 'ES' | 'KR';
   nativeName: string;
   htmlLang: string;
 }

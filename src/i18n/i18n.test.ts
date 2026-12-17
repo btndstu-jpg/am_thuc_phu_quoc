@@ -15,7 +15,7 @@ import {
 } from './localeHelpers';
 import type { AppLang, LocaleDictionary } from './types';
 
-const LOCALE_CODES: AppLang[] = ['vi', 'en', 'zh-CN', 'ru', 'fr', 'es'];
+const LOCALE_CODES: AppLang[] = ['vi', 'en', 'zh-CN', 'ru', 'fr', 'es', 'ko'];
 
 function loadLocale(code: AppLang): LocaleDictionary {
   const filePath = path.resolve(process.cwd(), 'src/locales', `${code}.json`);
@@ -52,11 +52,17 @@ test('resolveInitialLang prioritizes URL ?lang=, then saved localStorage, then v
   assert.equal(normalizeLangCode('zh'), 'zh-CN');
   assert.equal(normalizeLangCode('ZH_cn'), 'zh-CN');
   assert.equal(normalizeLangCode('RU'), 'ru');
+  assert.equal(normalizeLangCode('kr'), 'ko');
+  assert.equal(normalizeLangCode('KO-KR'), 'ko');
   assert.equal(normalizeLangCode('xx'), null);
 
   assert.equal(
     resolveInitialLang({ search: '?lang=fr', saved: 'en' }),
     'fr'
+  );
+  assert.equal(
+    resolveInitialLang({ search: '?foo=1&lang=kr', saved: 'vi' }),
+    'ko'
   );
   assert.equal(
     resolveInitialLang({ search: '?foo=1&lang=zh', saved: 'vi' }),
@@ -70,15 +76,15 @@ test('resolveInitialLang prioritizes URL ?lang=, then saved localStorage, then v
   assert.equal(resolveInitialLang({ search: '', saved: null }), 'vi');
 });
 
-test('LANG_OPTIONS provides 6 native-label options without country flag emojis', () => {
-  assert.equal(LANG_OPTIONS.length, 6);
+test('LANG_OPTIONS provides 7 native-label options without country flag emojis', () => {
+  assert.equal(LANG_OPTIONS.length, 7);
   assert.deepEqual(
     LANG_OPTIONS.map((o) => o.code),
-    ['vi', 'en', 'zh-CN', 'ru', 'fr', 'es']
+    ['vi', 'en', 'zh-CN', 'ru', 'fr', 'es', 'ko']
   );
   assert.deepEqual(
     LANG_OPTIONS.map((o) => o.shortCode),
-    ['VI', 'EN', 'ZH', 'RU', 'FR', 'ES']
+    ['VI', 'EN', 'ZH', 'RU', 'FR', 'ES', 'KR']
   );
   const flagEmojiRe = /[\u{1F1E6}-\u{1F1FF}]/u;
   for (const opt of LANG_OPTIONS) {
@@ -98,7 +104,7 @@ test('buildUpdatedLangHref updates ?lang= while preserving folder hash and path'
   );
 });
 
-test('All 6 JSON locales share exact key parity, cover 64 places, and contain non-empty strings', () => {
+test('All 7 JSON locales share exact key parity, cover 64 places, and contain non-empty strings', () => {
   const viDict = loadLocale('vi');
   const viPaths = new Set(getLeafPaths(viDict));
 
@@ -173,5 +179,11 @@ test('localizePlace and buildGalleryPhotos preserve structural IDs/coordinates w
   assert.equal(
     formatLocaleTemplate(zhDict.catalog.kickerTemplate, { count: 64 }),
     '富国特区 · 共64处符合条件的地点'
+  );
+
+  const koDict = loadLocale('ko');
+  assert.equal(
+    formatLocaleTemplate(koDict.catalog.kickerTemplate, { count: 64 }),
+    '푸꾸옥 특별구 · 조건에 맞는 장소 64곳'
   );
 });

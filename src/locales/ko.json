@@ -1,0 +1,1188 @@
+{
+  "meta": {
+    "title": "푸꾸옥 미식 — 진주섬 미각 여행",
+    "description": "OpenStreetMap 기반 양방향 푸꾸옥 미식 지도와 엄선된 대표 맛집 20선, 진주섬의 활기찬 야시장 미식 문화를 만나보세요."
+  },
+  "nav": {
+    "brand": "푸꾸옥 미식",
+    "navAriaLabel": "주요 섹션",
+    "mobileNavAriaLabel": "모바일 내비게이션",
+    "openMenuAria": "내비게이션 메뉴 열기",
+    "closeMenuAria": "메뉴 닫기",
+    "langButtonAria": "표시 언어 선택",
+    "langMenuAria": "언어 목록",
+    "folders": {
+      "ban-do-am-thuc": "미식 지도",
+      "am-thuc-ban-dia": "현지 미식",
+      "quan-ngon-quan-dep": "맛집·명소",
+      "thu-vien-anh": "포토 갤러리"
+    }
+  },
+  "hero": {
+    "islandBadge": "진주섬 푸꾸옥",
+    "archiveTag": "로컬의 풍미 & 특별구 아카이브",
+    "titlePrefix": "현지",
+    "titleHighlight": "미식",
+    "description": "푸꾸옥의 미식은 즉석에서 뽑아낸 쫄깃한 생면의 분꽈이(Bun Quay), 고소한 코코넛 밀크 향이 어우러진 바라쿠다 분켄(Bun Ken), 신선한 오징어 후띠우(Hu Tieu)와 청어 샐러드까지 바다와 섬의 깊은 풍미로 여행객을 사로잡는다. 각 음식은 고유한 맛을 넘어 진주섬 어촌 마을 사람들의 일상과 맞닿은 독창적인 식문화를 이룬다.",
+    "ctaMap": "미식 지도 열기",
+    "ctaCatalog": "맛집·명소 보기",
+    "statDishes": "대표 특선 요리 4선",
+    "statSpotsTemplate": "엄선된 명소 {count}곳",
+    "statOsm": "OpenStreetMap 지도",
+    "featuredBadge": "대표 특선 #1",
+    "mapBtn": "위치 보기",
+    "detailsBtn": "상세 정보"
+  },
+  "localCuisine": {
+    "kickerTemplate": "푸꾸옥 트래블 가이드 · 현지 미식 체험 {count}선",
+    "titlePrefix": "꼭 맛봐야 할",
+    "titleHighlight": "현지",
+    "titleSuffix": "대표 요리",
+    "subtitle": "즈엉동의 활기찬 아침 식탁부터 락벰 어촌 마을의 수상 식당까지, 푸꾸옥 주민들의 일상과 함께하는 향토 음식을 소개한다.",
+    "localHighlight": "로컬 추천 명소",
+    "tryPrefix": "추천 메뉴: ",
+    "showOnMap": "지도에서 보기",
+    "details": "상세 정보",
+    "inspectAriaPrefix": "사진 및 상세 정보 보기",
+    "openFeatureAriaPrefix": "상세 소개 열기",
+    "issueNoPrefix": "No."
+  },
+  "map": {
+    "titlePrefix": "푸꾸옥",
+    "titleHighlight": "미식",
+    "titleSuffix": "지도",
+    "roadsToggle": "도로망",
+    "labelsToggle": "지명",
+    "allIsland": "섬 전역",
+    "cuisineLabel": "메뉴 분류:",
+    "allCuisines": "전체 메뉴",
+    "zoomInAria": "지도 확대",
+    "zoomOutAria": "지도 축소",
+    "resetViewAria": "전체 섬 보기 초기화",
+    "islandBadge": "푸꾸옥",
+    "svgAriaLabel": "OpenStreetMap 데이터를 바탕으로 재구성한 푸꾸옥 섬 미식 안내 지도",
+    "compassNorth": "북",
+    "osmSourceLabel": "OpenStreetMap · 푸꾸옥 섬",
+    "dragHint": "드래그하여 이동 · 핀을 눌러 매장 보기",
+    "mustTryPrefix": "추천 메뉴: ",
+    "readDetails": "자세히 보기",
+    "directoryTitle": "지도 위 맛집 목록",
+    "directoryHint": "눌러서 위치로 이동"
+  },
+  "catalog": {
+    "kickerTemplate": "푸꾸옥 특별구 · 조건에 맞는 장소 {count}곳",
+    "titlePrefix": "엄선된",
+    "titleHighlight": "맛집·명소",
+    "titleSuffix": "푸꾸옥",
+    "subtitle": "바·카페, 레스토랑, 현지 로컬 식당으로 분류해 원하는 미식 장소를 빠르게 찾을 수 있다.",
+    "searchPlaceholder": "식당, 메뉴 검색...",
+    "searchAria": "푸꾸옥 맛집 검색",
+    "clearSearchAria": "검색어 지우기",
+    "surprisePick": "랜덤 추천",
+    "viewCurated": "큐레이션",
+    "viewList": "목록 보기",
+    "tablistAria": "맛집·명소 세부 분류",
+    "zoneLabel": "권역:",
+    "allZones": "푸꾸옥 섬 전역",
+    "emptyTitle": "조건에 맞는 장소를 찾지 못했습니다",
+    "emptyDesc": "검색어를 지우거나 '전체 장소'로 전환해 모든 목록을 확인해 보세요.",
+    "showAllBtn": "전체 장소 보기",
+    "featuredPrefix": "대표 메뉴: ",
+    "mustTryPrefix": "추천 메뉴: ",
+    "viewOnMap": "지도에서 보기",
+    "mapShort": "지도",
+    "details": "상세 정보",
+    "detailsAriaPrefix": "상세 정보 보기",
+    "subfolders": {
+      "all": "전체 장소",
+      "bar-cafe": "바 & 카페",
+      "nha-hang": "레스토랑",
+      "quan-an-dia-phuong": "현지 식당"
+    }
+  },
+  "spotlight": {
+    "ariaLabel": "스포트라이트 맛집 카드 슬라이더",
+    "kicker": "스포트라이트 · 한 곳씩 둘러보기",
+    "titlePrefix": "계속 살펴보기",
+    "titleHighlightTemplate": "{count}개 명소",
+    "titleSuffix": "추천 리스트",
+    "prevAria": "이전 매장",
+    "nextAria": "다음 매장",
+    "openPhotoAriaPrefix": "매장 사진 열기",
+    "featuredPrefix": "대표 메뉴: ",
+    "viewOnMap": "지도에서 보기",
+    "viewDetails": "상세 보기",
+    "stripAria": "빠른 탐색 목록"
+  },
+  "gallery": {
+    "kickerTemplate": "비주얼 아카이브 · 사진 {count}컷",
+    "titlePrefix": "푸꾸옥",
+    "titleHighlight": "미식",
+    "titleSuffix": "포토 갤러리",
+    "subtitle": "향토 특선 요리, 갓 잡은 활어와 해산물, 그리고 진주섬 해안가의 다채로운 미식 공간을 생생하게 담았다.",
+    "allPhotos": "전체 사진",
+    "openPhotoAriaPrefix": "사진 크게 보기",
+    "placeBtn": "매장 보기",
+    "closeAria": "사진 닫기",
+    "prevAria": "이전 사진",
+    "nextAria": "다음 사진",
+    "viewOnMap": "지도에서 위치 찾기",
+    "openDetails": "매장 상세 정보 보기",
+    "heroAlt": "푸꾸옥의 특색 있는 미식 — 출처 Visit Phu Quoc",
+    "heroTitle": "진주섬 푸꾸옥의 특색 미식",
+    "heroShortName": "진주섬 미식",
+    "heroZoneLabel": "푸꾸옥",
+    "heroCredit": "Visit Phu Quoc",
+    "fallbackCredit": "푸꾸옥 자료 사진"
+  },
+  "modal": {
+    "photoAltTemplate": "{name} - 사진 {index}",
+    "closeAria": "상세 창 닫기",
+    "prevAria": "이전 사진",
+    "nextAria": "다음 사진",
+    "viewPhotoAriaPrefix": "사진 보기",
+    "fallbackCredit": "푸꾸옥 자료 사진",
+    "topPrefix": "Top #{rank}",
+    "addressLabel": "대표 주소",
+    "hoursLabel": "영업시간",
+    "dishesLabel": "꼭 맛봐야 할 대표 메뉴",
+    "branchesLabel": "푸꾸옥 내 지점 안내",
+    "locateOnMap": "미식 지도에서 위치 확인"
+  },
+  "categories": {
+    "dac-san": {
+      "label": "현지 특선 요리",
+      "shortLabel": "특선 요리",
+      "description": "분꽈이, 분켄, 꽃게 반깐, 오징어 후띠우 등 진주섬의 정체성이 담긴 향토 음식."
+    },
+    "hai-san": {
+      "label": "해산물 & 어촌 마을",
+      "shortLabel": "해산물",
+      "description": "당일 조업한 신선한 해산물, 해상 수상 식당과 명물 청어 샐러드."
+    },
+    "nuong-lau": {
+      "label": "구이·전골 & 심야 식당",
+      "shortLabel": "구이·전골",
+      "description": "염소 전골, 해변 바비큐, 정겨운 현지 선술집과 해변 캠프파이어 다이닝."
+    },
+    "bistro-au": {
+      "label": "유럽·아시아, 비스트로 & 스카이바",
+      "shortLabel": "비스트로·양식",
+      "description": "창의적인 청어 피자, 석양을 감상하는 오션뷰 다이닝과 파노라마 스카이바."
+    },
+    "chay-xanh": {
+      "label": "친환경 & 채식 미식",
+      "shortLabel": "채식·그린",
+      "description": "숲 그늘 아래에서 직접 기른 식재료와 정갈한 베트남식 채식 요리."
+    },
+    "cho-dem": {
+      "label": "야시장 & 선셋 타운",
+      "shortLabel": "야시장",
+      "description": "화려한 해변 거리와 야간 미식 천국, 바다 위 불꽃놀이까지 어우러진 명소."
+    }
+  },
+  "zones": {
+    "bac-dao": {
+      "label": "섬 북부",
+      "subtitle": "간저우 · 락벰 · 끄어깐 · 끄어즈엉"
+    },
+    "duong-dong": {
+      "label": "즈엉동 중심가",
+      "subtitle": "미식의 중심 · 대표 명소 15곳"
+    },
+    "duong-to": {
+      "label": "즈엉떠 – 함닌",
+      "subtitle": "쩐흥다오 대로 · 함닌 어촌 마을"
+    },
+    "nam-dao": {
+      "label": "섬 남부 – 선셋 타운",
+      "subtitle": "선셋 타운 · 바이사오 · 혼텀"
+    }
+  },
+  "geoLabels": {
+    "Mũi Gành Dầu": "간저우 곶",
+    "Làng chài Rạch Vẹm": "락벰 어촌 마을",
+    "Vườn Quốc gia Phú Quốc": "푸꾸옥 국립공원",
+    "Bãi Thơm": "바이텀",
+    "Bãi Dài": "바이자이 해변",
+    "Cửa Cạn": "끄어깐",
+    "Bãi Ông Lang": "옹랑 해변",
+    "Dương Đông": "즈엉동",
+    "Làng chài Hàm Ninh": "함닌 어촌 마을",
+    "Bãi Trường": "바이쯔엉 해변",
+    "Sân bay Phú Quốc": "푸꾸옥 공항",
+    "Bãi Sao": "바이사오 해변",
+    "Thị trấn Hoàng Hôn": "선셋 타운",
+    "An Thới": "안터이",
+    "Hòn Thơm": "혼텀 섬"
+  },
+  "places": {
+    "bun-quay-kien-xay": {
+      "name": "분꽈이 끼엔-사이 (Kien - Xay)",
+      "shortName": "분꽈이 끼엔-사이",
+      "zoneLabel": "즈엉동 동",
+      "address": "28 Bach Dang, Duong Dong 동, 푸꾸옥",
+      "branches": [
+        "1호점: 28 Bach Dang, Duong Dong 동 (월~목 07:00–00:00 / 금~일 06:45–00:00)",
+        "2호점: 71A Tran Hung Dao, Duong Dong 동 (07:00–21:15)",
+        "3호점: 222 Tran Phu 맞은편 골목, Duong Dong 동 (07:00–10:30 & 17:00–22:30)",
+        "4호점: Nguyen Trung Truc 거리, Duong Dong 동 (17:30–22:30)",
+        "5호점: SA-01-43, 상하이 거리, 그랜드 월드, Bai Dai, Ganh Dau"
+      ],
+      "hours": "06:45 – 00:00 (지점별 상이)",
+      "summary": "매장에서 즉석으로 뽑은 생면과 새우·생선 어묵, 소고기, 오징어에 손님 취향대로 직접 배합한 칼라만시·고추 소스를 곁들이는 명물 국수.",
+      "story": "분꽈이(Bun Quay)는 푸꾸옥 주민들이 가장 아끼는 대표 향토 음식으로 손꼽힌다. 매장에서 주문과 동시에 직접 반죽해 뽑아낸 생면 위에 새우 완자, 생선 어묵, 소고기, 신선한 오징어를 듬뿍 얹어 내는 것이 특징이다. 이 요리의 진수를 완성하는 핵심은 설탕, 조미료, 소금, 칼라만시 즙, 간 고추를 넣어 손님이 직접 휘저어 만드는 특제 디핑 소스에 있다. 소박한 구성이지만 맑고 달큰한 해산물 육수와 새콤매콤한 수제 소스의 조화가 깊어 한 번 맛보면 잊기 힘든 여운을 남긴다.",
+      "signatureDishes": [
+        "새우 완자·어묵 분꽈이",
+        "생오징어·소고기 분꽈이",
+        "수제 칼라만시 고추 소스"
+      ],
+      "imageCredit": "Fb Bun Quay KIEN - XAY · 푸꾸옥 특별구 전자정보포털"
+    },
+    "pizza-regina": {
+      "name": "피자 레지나 푸꾸옥 (Pizza Regina)",
+      "shortName": "피자 레지나",
+      "zoneLabel": "즈엉동 동",
+      "address": "100/2c Tran Hung Dao 거리, 7구역, Duong Dong 동, 푸꾸옥",
+      "hours": "11:00 – 22:00",
+      "summary": "넓고 쾌적한 실내 공간에서 다양한 풍미의 이탈리안 피자와 수제 버거를 즐길 수 있는 양식 전문점.",
+      "story": "현지 해산물 식단에서 벗어나 잠시 서양식 메뉴로 입맛을 전환하고 싶다면 피자 레지나가 만족스러운 선택이 된다. 다채로운 토핑의 화덕 피자와 육즙 가득한 버거를 선보이며 메뉴판마다 가격과 식재료를 투명하게 안내해 신뢰를 높인다. 널찍하고 정갈한 매장 분위기 덕분에 가족 및 동행객과 여유롭게 식사하기에 좋다.",
+      "signatureDishes": [
+        "이탈리아식 화덕 피자",
+        "소고기·해산물 버거",
+        "생면 파스타"
+      ],
+      "imageCredit": "푸꾸옥 특별구 전자정보포털"
+    },
+    "bun-ken-ut-luom": {
+      "name": "분켄 웃르엄 푸꾸옥 (Ut Luom)",
+      "shortName": "분켄 웃르엄",
+      "zoneLabel": "즈엉동 동",
+      "address": "42 Duong 30 Thang 4, Duong Dong 동, 푸꾸옥",
+      "hours": "06:00 – 12:00",
+      "summary": "곱게 다져 바삭하게 볶은 전갱이나 바라쿠다 살을 레몬그라스·고추 향의 진한 코코넛 밀크 육수에 말아 먹는 푸꾸옥 별미.",
+      "story": "베트남 본토에서는 좀처럼 접하기 어렵지만 푸꾸옥에서는 오랜 사랑을 받아온 토속 별미가 분켄(Bun Ken)이다. 정통 분켄 한 그릇에는 전갱이 또는 바라쿠다 살, 진한 코코넛 밀크, 채 썬 파파야, 신선한 허브와 쌀국수 면이 조화롭게 담긴다. 특히 레몬그라스와 마늘, 고추를 넣고 노릇하게 볶아낸 생선 고명이 국물에 고소하고 칼칼한 깊이를 더해 미식가들의 입맛을 단숨에 깨운다.",
+      "signatureDishes": [
+        "코코넛 밀크 바라쿠다 분켄",
+        "바삭하게 볶은 전갱이 분켄",
+        "채 썬 파파야와 섬 허브 곁들임"
+      ],
+      "imageCredit": "푸꾸옥 특별구 전자정보포털"
+    },
+    "quan-ra-khoi": {
+      "name": "꽌 라 커이 푸꾸옥 (Ra Khoi)",
+      "shortName": "꽌 라 커이",
+      "zoneLabel": "즈엉동 동",
+      "address": "131 Duong 30 Thang 4, Duong Dong 동, 푸꾸옥",
+      "hours": "09:00 – 22:00",
+      "summary": "즈엉동 중심가에서 당일 잡은 수조 속 활해산물을 골라 찜·구이로 맛보는 인기 해산물 전문점.",
+      "story": "라 커이는 신선한 활어와 해산물 요리로 높은 신뢰를 얻은 푸꾸옥의 대표적인 로컬 레스토랑이다. 매일 바다에서 갓 건져 올린 해산물을 투명 수조에 보관해 손님이 직접 고른 뒤 찜, 삶기, 구이 등 원하는 조리법을 선택할 수 있다. 대형 랍스터, 갯가재, 성게, 스톤피시(독가시치) 같은 희귀 해산물은 물론 현지 명물 청어 샐러드도 수준 높은 맛을 자랑한다.",
+      "signatureDishes": [
+        "푸꾸옥 명물 청어 샐러드",
+        "활어 수조 랍스터·갯가재",
+        "성게 구이 & 스톤피시"
+      ],
+      "imageCredit": "푸꾸옥 특별구 전자정보포털"
+    },
+    "lau-de-cay-duong": {
+      "name": "러우 제 꺼이 즈엉 (Cay Duong)",
+      "shortName": "러우 제 꺼이 즈엉",
+      "zoneLabel": "즈엉동 동",
+      "address": "54 Mac Cuu, Duong Dong 동, 푸꾸옥",
+      "hours": "16:00 – 23:00",
+      "summary": "정성스레 양념해 잡내 없이 깊은 풍미를 살린 염소 전골과 구이 요리로 현지 주민들이 즐겨 찾는 넓은 식당.",
+      "story": "러우 제 꺼이 즈엉은 푸꾸옥 현지인과 미식 여행객 모두에게 꾸준히 사랑받는 염소 요리 전문점이다. 특유의 향신료와 양념에 오랜 시간 재워 부드럽게 조리한 염소고기 메뉴를 다채롭게 선보여 고기 본연의 감칠맛을 살린다. 넓고 개방적인 좌석 구성 덕분에 저녁 시간 가족 외식이나 지인 모임 장소로 안성맞춤이다.",
+      "signatureDishes": [
+        "한방 염소 전골",
+        "직화 염소 구이",
+        "진한 양념 염소 볶음"
+      ],
+      "imageCredit": "Fb Lau De Cay Duong Phu Quoc"
+    },
+    "nha-hang-xin-chao": {
+      "name": "신짜오 시푸드 레스토랑 (Xin Chao)",
+      "shortName": "신짜오 시푸드",
+      "zoneLabel": "즈엉동 동",
+      "address": "66 Tran Hung Dao 거리, Duong Dong 동, 푸꾸옥",
+      "hours": "06:00 – 23:00",
+      "summary": "낭만적인 해변 바로 앞 2층 공간으로, 1층에서는 당일 직송 해산물을, 2층 바에서는 바다 전망과 음료를 즐긴다.",
+      "story": "바닷가 바로 옆에 자리한 신짜오 시푸드 레스토랑은 아름다운 해안 풍경과 수준 높은 식사를 동시에 누릴 수 있어 국내외 방문객이 즐겨 찾는다. 생선, 새우, 바다게, 오징어, 꽃게, 굴 등 매일 아침 공수한 신선한 해산물을 독자적인 레시피로 요리해 낸다. 1층의 탁 트인 다이닝 홀에서 향토 미식을 맛본 뒤, 2층 오션뷰 바에서 시원한 음료와 함께 바다의 정취를 만끽할 수 있다.",
+      "signatureDishes": [
+        "특제 소스로 조리한 활해산물",
+        "꽃게 요리 & 굴 구이",
+        "2층 오션뷰 바 칵테일"
+      ],
+      "imageCredit": "Fb Nha Hang Xin Chao Phu Quoc"
+    },
+    "hu-tieu-muc-tu-huong": {
+      "name": "후띠우 믁 뜨흐엉 (Tu Huong)",
+      "shortName": "후띠우 믁 뜨흐엉",
+      "zoneLabel": "즈엉동 동",
+      "address": "42 Duong 30 Thang 4, 1구역, Duong Dong 동, 푸꾸옥",
+      "hours": "06:00 – 22:00",
+      "summary": "탱글한 생오징어와 새우, 다진 고기가 맑고 깊은 바다 육수와 어우러진 뜨끈한 오징어 후띠우 전문점.",
+      "story": "푸꾸옥 여행 중 오징어 후띠우(Hu Tieu Muc)를 놓친다면 큰 아쉬움이 남는다. 뜨흐엉은 아삭하고 달큰한 생오징어와 통새우, 다진 돼지고기, 신선한 채소를 넉넉히 담아낸 따끈한 한 그릇으로 명성이 높다. 잡내 없이 맑으면서도 자연스러운 감칠맛이 배어 나오는 깊고 시원한 육수가 이 집의 가장 큰 비결이다.",
+      "signatureDishes": [
+        "스페셜 생오징어 후띠우",
+        "새우·오징어·다진고기 후띠우",
+        "새콤매콤 해산물 특제 소스"
+      ],
+      "imageCredit": "Fb Hu Tieu Muc Tu Huong"
+    },
+    "nha-ghe-phu-quoc": {
+      "name": "냐게 푸꾸옥 (Crab House)",
+      "shortName": "냐게 푸꾸옥",
+      "zoneLabel": "즈엉동 동",
+      "address": "26 Nguyen Trai 거리, Duong Dong 동, 푸꾸옥",
+      "hours": "07:00 – 22:00",
+      "summary": "아늑한 2층 규모 매장에서 킹크랩, 크로피시, 까마우 게와 함께 명물 게살 파테소 파이, 아침 식사용 꽃게 반깐을 선보인다.",
+      "story": "크랩 하우스라는 이름으로 널리 알려진 냐게 푸꾸옥은 감각적인 외관과 아늑하게 꾸며진 2층 실내 공간이 인상적이다. 킹크랩, 크로피시, 랍스터, 까마우 머드크랩 등 고급 갑각류 요리뿐 아니라 바삭한 페이스트리에 게살 속을 가득 채운 파테소 파이와 담백한 아침 메뉴 꽃게 반깐(Banh Canh Ghe)으로도 큰 호응을 얻고 있다.",
+      "signatureDishes": [
+        "특제 소스 킹크랩 & 까마우 게",
+        "명물 게살 파테소 파이",
+        "아침 특선 꽃게 반깐"
+      ],
+      "imageCredit": "Fb Crab House / Nha Ghe Phu Quoc"
+    },
+    "the-home-pizza": {
+      "name": "더 홈 피자 쩐흥다오 (The Home Pizza)",
+      "shortName": "더 홈 피자",
+      "zoneLabel": "즈엉동 동",
+      "address": "128 Tran Hung Dao 거리, Duong Dong 동, 푸꾸옥",
+      "hours": "11:00 – 23:00",
+      "summary": "전통 이탈리아 피자 제법과 베트남 각지 및 푸꾸옥의 토속 식재료를 결합해 독창적인 청어 피자를 탄생시킨 곳.",
+      "story": "더 홈 피자만의 독보적인 매력은 정통 이탈리아식 도우와 화덕 조리법에 푸꾸옥과 베트남 전역의 고유 식재료를 접목한 창의성에 있다. 특히 푸꾸옥 대표 어종인 청어를 활용한 시그니처 '청어 피자'는 처음 접하는 이들에게는 색다른 호기심을 자아내지만, 한 조각 맛보면 조화로운 풍미에 감탄하게 되는 이곳만의 미식 아이콘이다.",
+      "signatureDishes": [
+        "푸꾸옥 청어 피자",
+        "베트남 지역 특산물 토핑 피자",
+        "수제 생면 파스타"
+      ],
+      "imageCredit": "Fb The Home Pizza Phu Quoc"
+    },
+    "quan-viet-phu-quoc": {
+      "name": "꽌 비엣 푸꾸옥 (Quan Viet)",
+      "shortName": "꽌 비엣 푸꾸옥",
+      "zoneLabel": "즈엉동 동",
+      "address": "261 Nguyen Trung Truc, Duong Dong 동, 푸꾸옥",
+      "hours": "09:00 – 22:00",
+      "summary": "쾌적한 분위기 속에서 청어 샐러드, 짬 버섯국, 꽃게 찜, 날새기 조림 등 정갈한 섬 가정식 상차림을 맛볼 수 있는 식당.",
+      "story": "시원하고 쾌적한 실내를 갖춘 꽌 비엣 푸꾸옥은 자극적이지 않고 담백한 바다와 섬의 정통 가정식을 찾는 여행객에게 알맞다. 청어 샐러드, 푸꾸옥의 명물 짬 버섯(Nam Tram) 국, 살이 꽉 찬 꽃게 찜, 해산물 수프, 깊은 양념의 날새기(까봅) 조림 등 토속 요리의 정수를 균형 있게 차려낸다.",
+      "signatureDishes": [
+        "신선한 청어 샐러드",
+        "푸꾸옥 짬 버섯 해산물국",
+        "꽃게 찜 & 날새기 뚝배기 조림"
+      ],
+      "imageCredit": "Fb Quan Viet Phu Quoc"
+    },
+    "nha-hang-la-gom": {
+      "name": "라고음 – 베지테리안 키친 (La Gom)",
+      "shortName": "라고음 레스토랑",
+      "zoneLabel": "즈엉떠 면",
+      "address": "Tran Hung Dao 거리, Duong To 면, 푸꾸옥",
+      "hours": "10:00 – 22:00",
+      "summary": "품격 있고 고요한 공간에서 정교한 베트남 전통 채식 요리를 선보여 비채식인까지 사로잡는 레스토랑.",
+      "story": "라고음 레스토랑은 차분하고 세련된 공간 속에서 정갈한 베트남 전통 음식과 세심하게 완성한 채식 메뉴를 제공한다. 재료 본연의 맛과 섬세한 간이 조화를 이루어 평소 채식을 즐기는 이들은 물론 처음 채식 식단을 접하는 손님도 만족스러운 식사를 경험하며, 정중한 서비스 역시 돋보인다.",
+      "signatureDishes": [
+        "정갈한 베트남 전통 채식 코스",
+        "웰빙 버섯 전골",
+        "현지 제철 채소 샐러드"
+      ],
+      "imageCredit": "Fb La Gom - Vegetarian Kitchen"
+    },
+    "bbq-koze": {
+      "name": "BBQ 코제 푸꾸옥 (BBQ KOZE)",
+      "shortName": "BBQ 코제",
+      "zoneLabel": "즈엉떠 면",
+      "address": "129 Tran Hung Dao 거리, Duong To 면, 푸꾸옥",
+      "hours": "11:00 – 22:30",
+      "summary": "쾌적한 배기 설비 아래 엄선한 소고기 구이 세트와 와규 볶음 후띠우, 시원한 냉면, 매콤한 낙지볶음을 즐길 수 있는 고깃집.",
+      "story": "푸꾸옥에서 수준 높은 숯불구이를 찾는 미식가들에게 BBQ 코제는 훌륭한 선택지다. 선별한 신선한 소고기 구이 세트는 물론 쾌적한 환기 시스템을 갖춰 연기 부담 없이 식사할 수 있다. 테이블 구이 외에도 와규 볶음 후띠우, 깔끔한 냉면, 매콤한 낙지볶음 등 주방 요리가 다양해 가족 및 친구 모임에 두루 어울린다.",
+      "signatureDishes": [
+        "엄선 소고기 바비큐 세트",
+        "와규 소고기 볶음 후띠우",
+        "냉면 & 매콤한 낙지볶음"
+      ],
+      "imageCredit": "푸꾸옥 특별구 전자정보포털"
+    },
+    "trung-duong-marina": {
+      "name": "쭝즈엉 마리나 레스토랑 (Trung Duong Marina)",
+      "shortName": "쭝즈엉 마리나",
+      "zoneLabel": "즈엉동 동",
+      "address": "136 Duong 30 Thang 4, Duong Dong 동, 푸꾸옥",
+      "hours": "09:00 – 23:00",
+      "summary": "넓고 고급스러운 홀에서 고슬고슬한 게살 볶음밥, 해산물 전골, 청어 샐러드, 사테 오징어 볶음으로 명성을 쌓은 대형 해산물 식당.",
+      "story": "쭝즈엉 마리나는 최상급 활해산물 수급과 균일한 조리 실력으로 수많은 여행객의 호평을 받는 대형 식당이다. 고소하게 볶아낸 게살 볶음밥, 진한 육수의 해산물 전골, 청어 샐러드, 사테 소스로 볶은 오징어가 대표적인 인기 메뉴다. 널찍하고 세련된 연회형 공간과 친절한 응대 덕분에 단체 모임이나 특별한 저녁 식사에도 손색이 없다.",
+      "signatureDishes": [
+        "푸꾸옥 게살 볶음밥",
+        "신선한 활해산물 전골",
+        "청어 샐러드 & 사테 오징어 볶음"
+      ],
+      "imageCredit": "Fb Nha Hang TRUNG DUONG Marina Phu Quoc"
+    },
+    "on-the-rocks": {
+      "name": "온 더 록스 푸꾸옥 (On The Rocks)",
+      "shortName": "온 더 록스 (망고 베이)",
+      "zoneLabel": "끄어즈엉 면 (옹랑)",
+      "address": "Mango Bay, 8번 골목, Le Thuc Nha 거리, Cua Duong 면, 푸꾸옥",
+      "hours": "07:00 – 22:30",
+      "summary": "옹랑 해안 바위 절벽 위에 자리해 섬 최고의 석양 감상 명소로 꼽히며 세련된 아시안·유러피안 요리를 제공한다.",
+      "story": "망고 베이 리조트의 천연 해안 바위 위에 지어진 온 더 록스는 해 질 녘 가장 먼저 자리가 채워지는 푸꾸옥 대표 선셋 다이닝 명소다. 베트남인 입맛과 국제 감각을 아우르며 푸꾸옥 로컬 식재료를 정성스레 담아낸 동서양 퓨전 요리를 맛보며 바다 너머 붉게 물드는 황혼을 한눈에 담을 수 있다.",
+      "signatureDishes": [
+        "섬 식재료를 살린 동서양 다이닝",
+        "푸꾸옥 스타일 해산물 그릴",
+        "해안 암반 위 선셋 칵테일"
+      ],
+      "imageCredit": "Fb On The Rock and On The Sand · Mango Bay Resort"
+    },
+    "banh-canh-ghe-quoc-anh": {
+      "name": "반깐 게 꾸옥아인 푸꾸옥 (Quoc Anh)",
+      "shortName": "반깐 게 꾸옥아인",
+      "zoneLabel": "즈엉동 동",
+      "address": "176 Nguyen Trung Truc 거리, Duong Dong 동, 푸꾸옥",
+      "hours": "07:00 – 22:00",
+      "summary": "쫄깃한 면발과 달큰하고 탱탱한 꽃게 살이 자연스러운 붉은빛의 걸쭉하고 시원한 육수와 어우러진 명물 게살 국수.",
+      "story": "해산물의 천국 푸꾸옥에서 꾸옥아인의 꽃게 반깐(Banh Canh Ghe)을 맛보지 않고 떠날 수는 없다. 퍼지지 않고 탄력 있는 긴 면발과 신선해 살이 꽉 찬 꽃게의 달콤한 감칠맛, 그리고 붉은 게 내장 빛깔이 감도는 은은하고 진한 국물이 조화를 이루어 식사 내내 깊은 만족감을 선사한다.",
+      "signatureDishes": [
+        "통꽃게 반깐",
+        "순살 꽃게 반깐",
+        "수제 삼치 어묵 곁들임"
+      ],
+      "imageCredit": "푸꾸옥 특별구 전자정보포털"
+    },
+    "con-sao-quan": {
+      "name": "꼰사오 꽌 – 락벰 해상 식당 (Con Sao Quan)",
+      "shortName": "꼰사오 꽌 (락벰)",
+      "zoneLabel": "락벰 어촌 마을",
+      "address": "5조, Rach Vem 마을, 푸꾸옥",
+      "hours": "08:00 – 21:00",
+      "summary": "락벰의 에메랄드빛 바다 위에 야자잎 지붕을 얹어 지은 목조 수상 식당으로, 양식장 활해산물을 직접 건져 즉석 조리해 준다.",
+      "story": "꼰사오 꽌은 락벰 어촌 마을의 맑고 푸른 바다 한가운데 뻗어 나온 원목과 초가 지붕 구조의 수상 레스토랑으로 독특한 풍광을 자랑한다. 식당 아래 바닷물 가두리에 싱싱한 어패류를 직접 길러 손님이 원하는 해산물을 그 자리에서 골라 즉석으로 찌거나 구워 먹는 진정한 현지 어촌 미식을 경험할 수 있다.",
+      "signatureDishes": [
+        "수조 가두리 꽃게·날새기 요리",
+        "파기름 구운 성게",
+        "북부 해역 자연산 다금바리 전골"
+      ],
+      "imageCredit": "푸꾸옥 특별구 전자정보포털"
+    },
+    "quan-quen-ganh-dau": {
+      "name": "꽌 꿘 – 간저우 푸꾸옥 (Quan Quen)",
+      "shortName": "꽌 꿘 간저우",
+      "zoneLabel": "간저우 면",
+      "address": "7 Lien Ap, Ganh Dau 면, 푸꾸옥",
+      "hours": "10:00 – 22:30",
+      "summary": "합리적인 가격과 깔끔하고 정겨운 분위기 속에서 청어 샐러드, 해산물 전골, 닭고기 전골을 맛볼 수 있는 북부 로컬 맛집.",
+      "story": "꽌 꿘은 정갈하고 친근한 분위기, 빠르고 상냥한 응대로 섬 북부를 찾은 여행객들 사이에서 입소문을 탄 실속형 식당이다. 부담 없는 가격대에 신선한 청어 샐러드, 김이 모락모락 피어오르는 해산물 전골, 토종 닭고기 전골 등 다채로운 현지 요리를 푸짐하게 즐길 수 있다.",
+      "signatureDishes": [
+        "간저우 청어 샐러드",
+        "실속 해산물 전골",
+        "토종 닭 전골 & 해산물 구이"
+      ],
+      "imageCredit": "푸꾸옥 특별구 전자정보포털"
+    },
+    "tree-house-phu-quoc": {
+      "name": "트리 하우스 푸꾸옥 (Tree House)",
+      "shortName": "트리 하우스 끄어깐",
+      "zoneLabel": "끄어깐 면",
+      "address": "4마을, Cua Can 면, 푸꾸옥",
+      "hours": "09:00 – 21:30",
+      "summary": "고목의 자연 그늘 아래 자리한 친환경 야외 식당으로, 어민 직송 해산물과 텃밭에서 직접 기른 허브·채소를 결합해 요리한다.",
+      "story": "트리 하우스는 인위적인 지붕 대신 울창한 고목의 숲 그늘이 자연스레 드리워진 공간에서 대자연과 함께 식사하는 특별한 경험을 제공한다. 모든 해산물은 지역 어부에게 매일 직접 공급받으며, 곁들이는 신선한 채소와 허브 역시 식당 정원에서 직접 재배해 재료의 신선도와 요리 완성도에 대한 평가가 매우 높다.",
+      "signatureDishes": [
+        "어민 당일 직송 활해산물",
+        "직접 재배한 유기농 샐러드 & 허브",
+        "로컬 스타일 해산물 요리"
+      ],
+      "imageCredit": "Fb Tree House Phu Quoc"
+    },
+    "chuon-chuon-bistro": {
+      "name": "쭈온쭈온 비스트로 & 스카이바 (Chuon Chuon)",
+      "shortName": "쭈온쭈온 비스트로",
+      "zoneLabel": "사오마이 언덕, 즈엉동",
+      "address": "Sao Mai 언덕, 69 Tran Hung Dao, Duong Dong 동, 푸꾸옥",
+      "hours": "07:30 – 22:30",
+      "summary": "사오마이 언덕 정상에서 즈엉동 시내와 바다를 360도로 조망하며 정통 유러피안 메뉴와 칵테일을 즐기는 로맨틱 명소.",
+      "story": "푸꾸옥 해안 도시 전체가 한눈에 내려다보이는 사오마이 언덕의 명당에 자리한 쭈온쭈온 비스트로 & 스카이바는 해 질 녘이면 특히 많은 여행객이 모이는 대표 뷰 맛집이다. 섬세하게 완성한 유럽식 요리 및 브런치 메뉴에 전문 바텐더의 시그니처 음료를 곁들여 시원한 고지대 바닷바람 속에서 낭만적인 시간을 보낼 수 있다.",
+      "signatureDishes": [
+        "언덕 위 유러피안 다이닝 & 브런치",
+        "선셋 시그니처 칵테일",
+        "파노라마 오션뷰 디저트 & 커피"
+      ],
+      "imageCredit": "Fb Chuon Chuon Bistro & Bar"
+    },
+    "nha-hang-hai-dang": {
+      "name": "하이당 레스토랑 – 간저우 (Hai Dang)",
+      "shortName": "하이당 레스토랑",
+      "zoneLabel": "간저우 면",
+      "address": "Ganh Dau 일대, 푸꾸옥",
+      "hours": "09:00 – 23:00",
+      "summary": "푸른 산을 등지고 넓은 간저우 백사장을 마주한 해변 식당으로, 매일 밤 비치 바와 캠프파이어 파티가 활기차게 열린다.",
+      "story": "하이당 레스토랑은 뒤편으로 우거진 산림을 품고 앞쪽으로는 탁 트인 간저우 해변이 펼쳐지는 빼어난 지형에 자리한다. 해가 지면 해변 공간은 시원한 음료를 즐기는 비치 바와 단체 만찬, 생일 파티, 낭만적인 모닥불 캠프파이어로 활기를 띠어 진주섬의 자유로운 밤 분위기를 온몸으로 느끼기에 좋다.",
+      "signatureDishes": [
+        "해변 해산물 BBQ 그릴",
+        "캠프파이어 & 야간 비치 바",
+        "간저우 특선 바다 생선 요리"
+      ],
+      "imageCredit": "편집 참고 사진 · 푸꾸옥 특별구 추천 명소"
+    },
+    "cho-dem-duong-dong": {
+      "name": "즈엉동 야시장 푸꾸옥 (Duong Dong Night Market)",
+      "shortName": "즈엉동 야시장",
+      "zoneLabel": "즈엉동 중심가",
+      "address": "Bach Dang 및 Vo Thi Sau 거리, Duong Dong 동, 푸꾸옥",
+      "hours": "17:00 – 23:30",
+      "summary": "진주섬에서 가장 번화한 야시장으로, 현지 주민들의 활기찬 밤 일상을 체감하고 숯불 해산물 구이와 길거리 간식을 맛보는 필수 코스.",
+      "story": "푸꾸옥 야시장은 밤마다 인파로 북적이는 생동감 넘치는 분위기와 함께 진주섬 사람들의 삶을 가장 가까이에서 엿볼 수 있는 대표 명소다. 가판대에서 즉석으로 구워내는 신선한 활해산물 요리를 비롯해 지역 특유의 양념을 더한 다양한 먹거리와 정겨운 길거리 디저트를 한자리에서 즐길 수 있다.",
+      "signatureDishes": [
+        "노점 직화 숯불 해산물 구이",
+        "실타래 엿 & 철판 롤 아이스크림",
+        "슈슈 땅콩 & 푸꾸옥 후추 특산물"
+      ],
+      "imageCredit": "Visit Phu Quoc"
+    },
+    "cho-dem-vui-phet": {
+      "name": "부이펫 야시장 (VUI-Fest Bazaar)",
+      "shortName": "부이펫 야시장",
+      "zoneLabel": "선셋 타운, 섬 남부",
+      "address": "선셋 타운(Sunset Town), An Thoi, 푸꾸옥 남부",
+      "hours": "16:00 – 00:00",
+      "summary": "베트남 최초의 해변 창의형 야시장으로 40여 개 미식 가판대와 전국 지역 특산물, Vietnam Selected 매장이 어우러진 축제 공간.",
+      "story": "부이펫(VUI-Fest Bazaar)은 바닷가를 따라 조성된 베트남 최초의 창의적 문화 야시장이다. 40여 개의 개성 있는 미식 부스와 베트남 전역의 지역 특산물, 대형 셀렉트숍 Vietnam Selected가 함께 자리해 해변 산책, 길거리 예술 공연 감상, 다채로운 먹거리 체험을 하나의 코스로 아우른다.",
+      "signatureDishes": [
+        "40여 개 해산물·전국 3대 권역 먹거리 부스",
+        "시원한 수제 크래프트 맥주",
+        "Vietnam Selected 엄선 특산물"
+      ],
+      "imageCredit": "Visit Phu Quoc"
+    },
+    "sunset-town-phu-quoc": {
+      "name": "선셋 타운 푸꾸옥 (Sunset Town)",
+      "shortName": "선셋 타운",
+      "zoneLabel": "안터이, 섬 남부",
+      "address": "An Thoi 동, 푸꾸옥 남부",
+      "hours": "상시 개방 · 매일 밤 불꽃놀이",
+      "summary": "오션뷰 레스토랑과 카페, 펍, 그리고 밤하늘을 수놓는 해상 불꽃놀이 공연이 어우러진 다채로운 남부 해안 미식·엔터테인먼트 타운.",
+      "story": "밤이 되면 푸꾸옥 선셋 타운은 빛과 맛이 살아 숨 쉬는 화려한 해안 거리의 장을 연다. 섬 남부 해안선을 따라 들어선 수많은 오션뷰 레스토랑, 카페, 라운지 바에서는 건배와 미식을 즐기는 동시에 바다 위에서 펼쳐지는 웅장한 멀티미디어 불꽃놀이 쇼를 눈앞에서 감상할 수 있다.",
+      "signatureDishes": [
+        "해안가 아시안·유러피안 다이닝 & 바",
+        "선 바바리아 100여 종 뷔페",
+        "키스 바자르 해변 41개 미식 상점"
+      ],
+      "imageCredit": "Visit Phu Quoc"
+    },
+    "taras-vinpearl-phu-quoc": {
+      "name": "타라스 & 더 딜라이트 레스토랑 (Taras & The Delight)",
+      "shortName": "타라스 레스토랑",
+      "zoneLabel": "바이자이 해변, 북부 빈펄",
+      "address": "Taras House Club, Vinpearl Wonderworld, Bai Dai, Ganh Dau, 푸꾸옥",
+      "hours": "06:00 – 22:00",
+      "summary": "1,350㎡ 이상 규모의 럭셔리 다이닝 공간에서 아시안·유러피안 뷔페와 비프스테이크, 양갈비, 연어 등 고급 단품 요리를 선보인다.",
+      "story": "바이자이 해변의 빈펄 원더월드 푸꾸옥 내에 위치한 타라스와 더 딜라이트 레스토랑은 1,350㎡가 넘는 웅장하고 품격 있는 공간에서 5성급 미식 경험을 제공한다. 풍성한 인터내셔널 뷔페는 물론 노련한 셰프진이 정성스레 구워내는 프리미엄 비프스테이크, 허브 양갈비, 팬 시어드 연어 등 알라카르트(단품) 메뉴도 큰 호평을 받는다.",
+      "signatureDishes": [
+        "프리미엄 비프스테이크 & 양갈비 구이",
+        "허브 버터 소스 연어 스테이크",
+        "하이엔드 아시안·유러피안 뷔페"
+      ],
+      "imageCredit": "편집 참고 사진 · Vinpearl Phu Quoc 추천"
+    },
+    "seashell-nemo-vinpearl": {
+      "name": "시셸 & 네모 레스토랑 (Seashell & Nemo)",
+      "shortName": "시셸 & 네모",
+      "zoneLabel": "바이자이 해변, 북부 빈펄",
+      "address": "Ocean & Coral 빌딩, Vinpearl Resort & Spa, Bai Dai, Ganh Dau, 푸꾸옥",
+      "hours": "06:00 – 22:00",
+      "summary": "바이자이 해변을 마주한 신고전주의 건축 공간에서 갓 잡은 푸꾸옥 해산물 뷔페와 베트남 전통 요리를 선보인다.",
+      "story": "빈펄 리조트 & 스파 푸꾸옥의 오션 및 코랄 빌딩 1층에 나란히 자리한 시셸과 네모 레스토랑은 에메랄드빛 바이자이 바다를 정면으로 바라보는 우아한 신고전주의 양식이 돋보인다. 현지 활해산물 라이브 쿠킹 코너와 깊이 있는 베트남 전통 음식, 그리고 다채로운 전통 문화 공연이 어우러져 오감을 만족시킨다.",
+      "signatureDishes": [
+        "바이자이 신선 활해산물 뷔페",
+        "치즈 굴 구이 & 랍스터 찜",
+        "베트남 정통 향토 요리"
+      ],
+      "imageCredit": "편집 참고 사진 · Vinpearl Phu Quoc 추천"
+    },
+    "almaz-phu-quoc": {
+      "name": "알마즈 푸꾸옥 미식 복합단지 (Almaz)",
+      "shortName": "알마즈 푸꾸옥",
+      "zoneLabel": "바이자이 해변, 간저우",
+      "address": "Almaz Corona 미식 센터, Bai Dai, Ganh Dau 면, 푸꾸옥",
+      "hours": "11:00 – 22:00",
+      "summary": "오존 해산물, 중식 바익자이, 태국식 바우타이, 한식 고깃집 친구, 이탈리안 토파즈 루비가 한 거리에 모인 글로벌 다이닝 허브.",
+      "story": "푸꾸옥 유나이티드 센터 내 북부 리조트 단지 맞은편에 위치한 알마즈 푸꾸옥은 세계 각국의 수준 높은 요리를 한 거리에서 만날 수 있는 국제 미식 타운이다. 오존 시푸드의 고급 해산물부터 바익자이의 베이징덕, 매콤한 바우타이 태국 요리, 친구(Chingu) 한국식 바비큐, 토파즈 루비의 수제 피자와 와인까지 취향대로 선택할 수 있다.",
+      "signatureDishes": [
+        "오존 해산물 & 바우타이 태국 요리",
+        "바익자이 베이징덕 & 친구 한식 구이",
+        "토파즈 루비 이탈리안·유러피안 다이닝"
+      ],
+      "imageCredit": "Vinpearl / Almaz Phu Quoc"
+    },
+    "com-nieu-ba-mien-grand-world": {
+      "name": "껌니우 바미엔 – 그랜드 월드 (Com Nieu Ba Mien)",
+      "shortName": "껌니우 바미엔",
+      "zoneLabel": "그랜드 월드, 간저우",
+      "address": "Hoi He 거리, Grand World, Bai Dai, Ganh Dau 면, 푸꾸옥",
+      "hours": "10:00 – 21:30",
+      "summary": "그랜드 월드 안에서 구수한 뚝배기 누룽지밥과 생선 간장조림, 새콤한 깐쭈어 국, 수육과 절인 가지로 집밥을 맛보는 곳.",
+      "story": "북적이는 그랜드 월드 중심가 한쪽에 자리한 껌니우 바미엔은 합리적인 가격에 소박하고 정겨운 베트남식 집밥을 찾는 가족 단위 방문객의 단골 명소다. 바삭하게 눌은 돌솥 밥에 진하게 졸여낸 날새기 조림, 개운한 깐쭈어(새콤한 해산물국), 아삭한 절인 가지를 곁들이면 하루 종일 이어진 테마파크 일정의 피로가 단숨에 풀린다.",
+      "signatureDishes": [
+        "바삭한 뚝배기 누룽지 솥밥",
+        "생선 간장조림 & 깐쭈어 국",
+        "베트남 삼지역 수육·가지절임 한상"
+      ],
+      "imageCredit": "편집 참고 사진 · Vinpearl Phu Quoc 추천"
+    },
+    "cho-dem-grand-world": {
+      "name": "그랜드 월드 야시장 & 미식 거리",
+      "shortName": "그랜드 월드 야시장",
+      "zoneLabel": "그랜드 월드, 섬 북부",
+      "address": "Grand World 베니스 운하 & 광장 일대, Bai Dai, Ganh Dau, 푸꾸옥",
+      "hours": "15:00 – 00:00",
+      "summary": "베니스 운하를 따라 마이흐엉(Mai Huong), 부아 하이산(Vua Hai San) 수조 해산물 식당과 숯불구이 노점이 늘선 잠들지 않는 먹거리 거리.",
+      "story": "섬 북부에서 밤새 불빛이 꺼지지 않는 미식·놀이 중심지로 불리는 그랜드 월드 야시장 및 미식 거리는 수조에서 활어를 직접 고르는 마이흐엉(TH1-09 구역)과 부아 하이산 등 대형 식당부터 수십 곳의 숯불 해산물 꼬치, 분꽈이, 함닌 꽃게, 길거리 간식 노점까지 다채로운 풍경을 연출한다.",
+      "signatureDishes": [
+        "마이흐엉 수조 직송 활해산물",
+        "함닌 꽃게 & 숯불 통오징어 구이",
+        "베니스 운하변 길거리 미식"
+      ],
+      "imageCredit": "편집 참고 사진 · Vinpearl Phu Quoc 추천"
+    },
+    "sunset-story-ganh-dau": {
+      "name": "선셋 스토리 레스토랑 & 카페 (Sunset Story)",
+      "shortName": "선셋 스토리 간저우",
+      "zoneLabel": "간저우 곶",
+      "address": "1조, Ganh Dau 마을, Ganh Dau 면, 푸꾸옥",
+      "hours": "09:00 – 22:00",
+      "summary": "간저우 해변 바로 앞에서 랍스터·꽃게·치즈 굴 구이를 즐기며 황홀한 일몰을 감상하는 해산물 식당 겸 카페(빈펄 무료 셔틀 운행).",
+      "story": "시원한 서쪽 바닷바람이 부는 간저우 해안에 자리한 선셋 스토리는 빈펄 인근에서 일몰 감상과 해산물 식사를 함께 즐기기에 가장 평점이 높은 명소 중 하나다. 향긋한 커피를 마시거나 수조에서 랍스터, 꽃게, 치즈 굴 구이를 직접 고른 뒤 수평선 너머로 떨어지는 석양을 바라볼 수 있으며 리조트 단지와의 셔틀버스 연계도 편리하다.",
+      "signatureDishes": [
+        "갈릭 랍스터 & 수조 활꽃게 찜",
+        "치즈 굴 구이 & 반건조 오징어",
+        "서해안 선셋 뷰 커피"
+      ],
+      "imageCredit": "편집 참고 사진 · Vinpearl Phu Quoc 추천"
+    },
+    "40six-beach-haus": {
+      "name": "포티식스 비치 하우스 간저우 (40six Beach Haus)",
+      "shortName": "40six 비치 하우스",
+      "zoneLabel": "간저우 곶",
+      "address": "1조, DT45 도로, Ganh Dau 마을, Ganh Dau 면, 푸꾸옥",
+      "hours": "10:00 – 22:00 (월요일 휴무)",
+      "summary": "간저우 모래사장 바로 앞에 자리한 감각적인 비치 하우스로, 수제 칵테일과 태국·이탈리아 퓨전 해산물 타파스가 돋보인다.",
+      "story": "빈펄 단지에서 차로 몇 분 거리에 위치한 40six 비치 하우스는 간저우 해변의 자유롭고 세련된 감성으로 젊은 여행객들의 발길을 끈다. 바다를 향한 빈백 좌석과 잔잔한 음악이 흐르는 야외 공간에서 노을을 바라보며 수제 칵테일, 해산물 타파스, 태국·이탈리아 퓨전 요리를 여유롭게 즐길 수 있다.",
+      "signatureDishes": [
+        "열대 과일 칵테일 & 크래프트 맥주",
+        "해산물 타파스 & 관자 팬 시어링",
+        "해변 앞 태국·이탈리아 퓨전 요리"
+      ],
+      "imageCredit": "편집 참고 사진 · Vinpearl Phu Quoc 추천"
+    },
+    "nha-hang-bien-phuc-ngan": {
+      "name": "푹응언 해변 식당 (Phuc Ngan)",
+      "shortName": "푹응언 해산물",
+      "zoneLabel": "간저우 어촌 마을",
+      "address": "Ganh Dau 어촌 해변, Ganh Dau 면, 푸꾸옥",
+      "hours": "08:30 – 23:00",
+      "summary": "리조트 분위기를 벗어나 합리적인 가격에 청어 샐러드, 뿔소라, 소금·고추 구이 키조개 관자를 맛보는 어촌 해변 로컬 식당.",
+      "story": "대형 리조트를 벗어나 북부 어민들의 소박하고 진정성 있는 한 끼를 원한다면 간저우 어촌 마을의 푹응언 해변 식당이 제격이다. 파도가 닿을 듯 가까운 해변가에서 라이스페이퍼에 싸 먹는 신선한 청어 샐러드, 소금·고추 양념을 발라 구운 키조개 관자, 레몬그라스와 삶은 뿔소라 등 바다 본연의 단맛을 부담 없는 가격에 제공한다.",
+      "signatureDishes": [
+        "간저우 청어 샐러드",
+        "소금·고추 구이 키조개 관자",
+        "뿔소라 찜 & 어촌 활해산물"
+      ],
+      "imageCredit": "편집 참고 사진 · Vinpearl Phu Quoc 추천"
+    },
+    "mango-buffet-hon-thom": {
+      "name": "망고 뷔페 레스토랑 – 혼텀 (Mango Buffet)",
+      "shortName": "망고 뷔페 혼텀",
+      "zoneLabel": "혼텀 섬, 섬 남부",
+      "address": "Sun World Hon Thom, Hon Thom 섬, An Thoi, 푸꾸옥 남부",
+      "hours": "11:00 – 15:00",
+      "summary": "혼텀 섬의 푸른 바다를 조망하는 대규모 뷔페 식당으로 베트남·아시아·유럽 요리와 신선한 해산물, 다채로운 디저트 코너를 운영한다.",
+      "story": "망고 뷔페 레스토랑은 남부 해역이 한눈에 들어오는 넓고 쾌적한 공간 덕분에 혼텀 섬을 찾는 단체·가족 여행객의 대표적인 점심 명소로 꼽힌다. 신선한 푸꾸옥 해산물과 샐러드, 바비큐 그릴 코너부터 베트남 및 동서양 인기 메뉴까지 폭넓게 구성되어 물놀이 중간에 든든하게 에너지를 채우기에 좋다.",
+      "signatureDishes": [
+        "혼텀 해산물 & 그릴 뷔페",
+        "베트남·아시아·유럽 다국적 요리",
+        "열대 과일·샐러드 & 디저트 바"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "coconut-garden-hon-thom": {
+      "name": "코코넛 가든 레스토랑 – 혼텀 (Coconut Garden)",
+      "shortName": "코코넛 가든",
+      "zoneLabel": "혼텀 섬, 섬 남부",
+      "address": "열대 미식 구역, Sun World Hon Thom, An Thoi, 푸꾸옥",
+      "hours": "10:30 – 15:30",
+      "summary": "열대 야자수 정원에서 영감을 받은 싱그러운 공간에서 남녀노소 모두 편하게 즐길 수 있는 베트남 삼지역 전통 뷔페를 제공한다.",
+      "story": "코코넛 가든은 혼텀 섬 여행 중 정통 베트남 가정식과 친숙한 한 끼를 선호하는 여행객에게 알맞은 레스토랑이다. 정겨운 열대 코코넛 숲을 모티브로 한 쾌적한 홀에서 신선한 식재료로 만든 베트남 북·중·남부 3대 권역 전통 요리를 뷔페 형식으로 선보여 어린이를 동반한 가족 여행객에게 특히 인기가 높다.",
+      "signatureDishes": [
+        "베트남 북·중·남부 3지역 뷔페",
+        "온 가족이 즐기는 베트남 전통 가정식",
+        "열대 해산물 샐러드 & 반찬"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "cho-que-hon-thom": {
+      "name": "쩌꿰 레스토랑 – 혼텀 (Cho Que)",
+      "shortName": "쩌꿰 혼텀",
+      "zoneLabel": "혼텀 섬, 섬 남부",
+      "address": "Sun World Hon Thom, Hon Thom 섬, An Thoi, 푸꾸옥",
+      "hours": "10:00 – 16:30",
+      "summary": "소박한 베트남 전통 시골 장터 풍경을 재현한 공간에서 정겨운 향토 음식과 푸꾸옥 특선 요리를 선보이는 식당.",
+      "story": "쩌꿰(시골 장터) 레스토랑은 소박하고 정감 있는 베트남 전통 시장의 건축 양식을 혼텀 섬 위에 고스란히 옮겨 놓았다. 뷔페 식사와는 또 다른 매력으로 푸꾸옥의 특색 있는 향토 음식과 고향의 정취가 느껴지는 전통 요리, 민속 간식을 차분하게 맛볼 수 있다.",
+      "signatureDishes": [
+        "베트남 시골 향토 특선 요리",
+        "청어 샐러드 & 섬 특산 국수",
+        "전통 민속 떡과 간식"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "slice-of-paradise-hon-thom": {
+      "name": "슬라이스 오브 파라다이스 – 혼텀 (Slice of Paradise)",
+      "shortName": "슬라이스 오브 파라다이스",
+      "zoneLabel": "아쿠아토피아, 혼텀",
+      "address": "Aquatopia 워터파크 인근, Sun World Hon Thom, An Thoi, 푸꾸옥",
+      "hours": "10:00 – 17:00",
+      "summary": "아쿠아토피아 워터파크 바로 옆에 자리한 감각적인 열대 콘셉트 레스토랑으로 바삭한 화덕 피자와 파스타 등 현대적 이탈리안 메뉴를 제공한다.",
+      "story": "혼텀 섬에서 가볍고 세련된 서양식 점심을 원한다면 슬라이스 오브 파라다이스가 적격이다. 바삭한 씬 크러스트 피자와 생소스 파스타, 모던 이탈리안 요리를 빠르게 선보이며 아쿠아토피아 워터파크 바로 옆에 위치해 물놀이 중 편리하게 들러 재충전하기 좋다.",
+      "signatureDishes": [
+        "이탈리아식 화덕 피자",
+        "모던 파스타 & 스파게티",
+        "열대 과일 쿨링 음료"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "sun-buns-hon-thom": {
+      "name": "선 번스 – 아쿠아토피아 혼텀 (Sun Buns)",
+      "shortName": "선 번스 혼텀",
+      "zoneLabel": "아쿠아토피아, 혼텀",
+      "address": "Aquatopia 워터파크, Sun World Hon Thom, An Thoi, 푸꾸옥",
+      "hours": "09:30 – 17:00",
+      "summary": "혼텀 섬에서 물놀이를 즐기는 가족과 젊은 여행객을 위해 버거, 바삭한 치킨, 감자튀김과 음료를 신속히 제공하는 패스트푸드 코너.",
+      "story": "선 번스는 아쿠아토피아 워터파크에서 종일 어트랙션을 즐기는 어린이 동반 가족과 친구 모임에 가장 실용적인 휴식처다. 따끈한 수제 스타일 버거, 바삭한 프라이드치킨, 감자튀김과 시원한 탄산·과일 음료를 신속하게 제공해 놀이 흐름이 끊기지 않도록 돕는다.",
+      "signatureDishes": [
+        "소고기 버거 & 크리스피 치킨 버거",
+        "프라이드치킨 & 감자튀김",
+        "간편 패스트푸드·음료 콤보"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "sunshine-restaurant-coffee": {
+      "name": "선샤인 레스토랑 & 커피 – 혼텀 (Sunshine)",
+      "shortName": "선샤인 커피",
+      "zoneLabel": "혼텀 케이블카역",
+      "address": "케이블카역 일대, Sun World Hon Thom, An Thoi, 푸꾸옥",
+      "hours": "08:30 – 17:30",
+      "summary": "혼텀 케이블카역 인근의 쾌적한 오픈 카페 겸 다이닝으로, 커피와 생과일주스, 차, 간편식을 편리하게 제공한다.",
+      "story": "세계 최장 3선 해상 케이블카를 타고 혼텀 섬에 도착하거나 돌아가는 길목에 위치한 선샤인 레스토랑 & 커피는 여행객들이 부담 없이 쉬어 가는 거점이다. 탁 트인 개방형 공간에서 베트남 커피, 신선한 과일 차와 주스, 에너지를 보충해 주는 간편식을 폭넓게 즐길 수 있다.",
+      "signatureDishes": [
+        "커피 & 열대 생과일주스",
+        "케이블카 탑승 전후 간편식",
+        "아이스 티 & 페이스트리"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "panorama-san-ga-cafe": {
+      "name": "파노라마 카페 & 선가 카페 – 혼텀",
+      "shortName": "파노라마 & 선가 카페",
+      "zoneLabel": "혼텀 섬, 섬 남부",
+      "address": "케이블카역 및 오션뷰 언덕 일대, Hon Thom 섬, An Thoi, 푸꾸옥",
+      "hours": "08:30 – 18:00",
+      "summary": "남부 푸꾸옥 바다와 지중해풍 케이블카역이 한눈에 펼쳐지는 오픈 카페 두 곳으로, 혼텀 최고의 석양 감상 및 인증샷 명소다.",
+      "story": "혼텀 섬의 푸른 자연 속에서 한 템포 쉬어가고 싶다면 파노라마 카페와 선가 카페가 이상적이다. 남부 해역과 인상적인 케이블카역 전경이 시원하게 열리는 야외 좌석에서 향긋한 커피, 과일 차, 달콤한 케이크를 곁들이며 섬을 떠나기 전 눈부신 황혼을 사진으로 남길 수 있다.",
+      "signatureDishes": [
+        "선셋 뷰 커피 & 디저트 케이크",
+        "시원한 과일 차 & 생과일주스",
+        "바다·케이블카역 포토존 공간"
+      ],
+      "imageCredit": "Sun Paradise Land · Hon Thom"
+    },
+    "kungfu-noodle-sunset-town": {
+      "name": "쿵푸 누들 푸꾸옥 (Kungfu Noodle)",
+      "shortName": "쿵푸 누들",
+      "zoneLabel": "부이펫 야시장, 선셋 타운",
+      "address": "VUI-Fest Bazaar 야시장, 선셋 타운, An Thoi 동, 푸꾸옥",
+      "hours": "08:00 – 23:00",
+      "summary": "선셋 타운 해변에서 셰프가 직접 수타면을 뽑아 완탕, 차슈·닭고기, 모둠 토핑과 깊은 육수로 내는 중화식 수타면 전문점.",
+      "story": "선셋 타운 해변가의 부이펫 야시장 중심부에 위치한 쿵푸 누들은 셰프가 눈앞에서 펼치는 역동적인 수타 제면 퍼포먼스로 시선을 사로잡는다. 쫄깃하고 탄력 있는 수타 생면에 맑고 깊은 동양풍 육수가 어우러져 완탕면, 차슈·닭살 면, 스페셜 모둠 면 등 일몰 산책 중 든든한 한 끼로 큰 인기를 끌고 있다.",
+      "signatureDishes": [
+        "특선 쿵푸 수타 누들",
+        "완탕면 & 차슈 닭고기 면",
+        "진한 육수의 모둠 수타면"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "lagoon-bbq-sunset-town": {
+      "name": "라군 레스토랑 – BBQ & 베트남 요리 (Lagoon)",
+      "shortName": "라군 BBQ",
+      "zoneLabel": "베니스 거리, 선셋 타운",
+      "address": "FB2-05, Venice 거리, 선셋 타운, An Thoi 동, 푸꾸옥",
+      "hours": "08:00 – 23:00",
+      "summary": "키스 브리지를 정면으로 마주한 럭셔리 오션뷰 공간에서 프랑스식 콜드 스팀 해산물과 프리미엄 전골·구이, 50여 종의 동서양 요리를 선보인다.",
+      "story": "키스 브리지(Kiss Bridge)와 남부 푸꾸옥 바다가 정면으로 펼쳐지는 세련된 건축미를 자랑하는 라군은 연인과 가족을 위한 대표적인 선셋 로맨틱 레스토랑이다. 5성급 셰프진이 선보이는 50여 가지 메뉴 중에서도 재료 본연의 단맛을 살린 프랑스식 냉찜 해산물 플래터와 고급 전골·BBQ 세트, 베트남·일식·한식 조화가 돋보인다.",
+      "signatureDishes": [
+        "프랑스식 콜드 스팀 해산물 플래터",
+        "프리미엄 전골 & 숯불 BBQ 세트",
+        "50여 종 베트남·아시아 셰프 메뉴"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "the-gangs-sunset-town": {
+      "name": "더 갱스 선셋 – 선셋 타운 (The Gangs Sunset)",
+      "shortName": "더 갱스 선셋",
+      "zoneLabel": "아말피 거리, 선셋 타운",
+      "address": "65 Amalfi 거리, 선셋 타운(Sunset Town), An Thoi 동, 푸꾸옥",
+      "hours": "11:00 – 00:00",
+      "summary": "바다 전망 발코니와 활기찬 야외 홀을 갖춘 펍 다이닝으로, 이스트웨스트 협업 수제 맥주와 미야기 굴, 바비큐 플래터가 인기다.",
+      "story": "선셋 타운 아말피 거리에 활기찬 미식·크래프트 비어 문화를 불어넣은 더 갱스 선셋은 탁 트인 야외 테이블과 오션뷰 발코니를 함께 갖추고 있다. 유명 브루어리 이스트웨스트(East West)와 협업한 전용 수제 맥주에 신선한 일본 미야기 생굴 사시미, 프렌치 소스 달팽이 구이, 풍성한 해산물·육류 그릴 플래터를 곁들이는 즐거움이 크다.",
+      "signatureDishes": [
+        "더 갱스 × 이스트웨스트 수제 맥주",
+        "미야기 굴 사시미 & 프렌치 향라오 구이",
+        "해산물·스테이크 그릴 플래터"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "green-tree-buffet-sunset-town": {
+      "name": "그린 트리 뷔페 시푸드 – 선셋 타운 (Green Tree)",
+      "shortName": "그린 트리 뷔페",
+      "zoneLabel": "선셋 타운, 섬 남부",
+      "address": "FB3-03, 선셋 타운(Sunset Town), An Thoi 동, 푸꾸옥",
+      "hours": "08:00 – 22:00",
+      "summary": "노을 전망을 품고 갯가재, 부채새우, 꽃게, 사시미, 육류 바비큐 등 100여 종 이상의 신선한 해산물 요리를 무제한으로 즐기는 뷔페.",
+      "story": "FB3-03 구역에 자리해 아늑한 실내와 선셋 타운 전경을 바라보는 야외 테라스를 모두 갖춘 그린 트리 뷔페 시푸드는 가족 단위 방문객에게 각광받는다. 총알오징어, 갯가재, 부채새우, 꽃게, 연어·참치 사시미 등 100가지가 넘는 푸꾸옥 해산물 코너와 바비큐 그릴, 젤라또·전통 디저트·과일이 풍성하게 마련된다.",
+      "signatureDishes": [
+        "100여 종 푸꾸옥 활해산물 뷔페",
+        "부채새우·갯가재·꽃게 & 사시미",
+        "무제한 육류 그릴 & 디저트 바"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "draft-beer-sunset-town": {
+      "name": "드래프트 비어 푸꾸옥 – 해산물 & 생맥주 (Draft Beer)",
+      "shortName": "드래프트 비어 선셋",
+      "zoneLabel": "아인즈엉역, 선셋 타운",
+      "address": "FB 03-02, Anh Duong 케이블카역 일대, Sunset Town, An Thoi 동, 푸꾸옥",
+      "hours": "09:30 – 23:00",
+      "summary": "키스 브리지와 '키스 오브 더 시' 무대를 정면으로 보며 청어 샐러드, 푸꾸옥 어묵, 갈릭 갯가재와 생맥주, 불꽃놀이를 함께 즐긴다.",
+      "story": "아인즈엉 케이블카역 바로 앞 명당에 자리해 키스 브리지와 멀티미디어 쇼 무대가 시원하게 내려다보이는 드래프트 비어는 매일 밤 불꽃놀이를 감상하며 저녁 식사를 즐기기에 최적이다. 청어 샐러드, 푸꾸옥 수제 어묵, 갈릭 버터 갯가재, 간장 찜 다금바리, 건어물 볶음밥 등 현지 풍미 가득한 메뉴에 시원한 수입 생맥주가 완벽하게 어울린다.",
+      "signatureDishes": [
+        "청어 샐러드 & 푸꾸옥 수제 어묵",
+        "갈릭 갯가재 볶음 & 다금바리 간장찜",
+        "불꽃놀이와 함께하는 수입 생맥주"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sun World Sunset Town"
+    },
+    "yushima-japanese-sunset-town": {
+      "name": "유시마 재패니즈 레스토랑 (Yushima)",
+      "shortName": "유시마 일식당",
+      "zoneLabel": "지중해 마을, 선셋 타운",
+      "address": "FB3-04B, Sun Premier Village Primavera, An Thoi 동, 푸꾸옥",
+      "hours": "14:00 – 22:00",
+      "summary": "정갈한 오픈 키친에서 푸꾸옥산 다금바리·바라쿠다 사시미와 정통 일본 라멘, 사케를 선보이는 일식 파인다이닝.",
+      "story": "유시마는 절제된 미니멀 인테리어와 셰프의 정교한 손길을 직접 볼 수 있는 오픈 키친을 통해 선셋 타운에 정통 일식 문화를 전한다. 푸꾸옥 바다에서 갓 잡은 다금바리, 바라쿠다, 삼치, 오징어를 최상의 신선도로 손질한 사시미에 정성껏 우린 정통 라멘과 냉소바, 에츠노 사케 및 일본 매실주를 곁들일 수 있다.",
+      "signatureDishes": [
+        "푸꾸옥 다금바리·바라쿠다 사시미",
+        "일본 정통 라멘 & 냉소바",
+        "에츠노 사케 & 일본산 우메슈"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "lucia-phu-quoc-sunset-town": {
+      "name": "루시아 푸꾸옥 – 레스토랑 & 바 (Lucia)",
+      "shortName": "루시아 푸꾸옥",
+      "zoneLabel": "베니스 거리, 선셋 타운",
+      "address": "FB2-06, Venice 거리, 선셋 타운, An Thoi 동, 푸꾸옥",
+      "hours": "15:00 – 01:30",
+      "summary": "키스 브리지를 마주한 럭셔리 다이닝 & 라운지 바로, 치즈 크랩 오븐 구이와 이베리코 스테이크, 라이브 밴드, 디제이 파티가 이어진다.",
+      "story": "화려한 지중해풍 색채 위에 고전미와 현대적 감각을 결합한 루시아 푸꾸옥은 키스 브리지와 해상 불꽃놀이를 감상하기 좋은 최적의 테라스를 보유하고 있다. 신선한 생굴과 치즈 구이 꽃게, 오븐 생선 요리, 최상급 이베리코 흑돼지·소고기 스테이크와 수준 높은 바 메뉴가 어우러지며 밤마다 라이브 밴드와 DJ 공연이 열기를 더한다.",
+      "signatureDishes": [
+        "치즈 구이 꽃게 & 오븐 생선 요리",
+        "이베리코 스테이크 & 신선한 생굴",
+        "시그니처 바, 라이브 밴드 & 불꽃놀이 뷰"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "sorrento-restaurant-bar-sunset-town": {
+      "name": "소렌토 레스토랑 & 바 – 선셋 타운 (Sorrento)",
+      "shortName": "소렌토 레스토랑",
+      "zoneLabel": "소렌토 거리, 선셋 타운",
+      "address": "FB03-01, Sorrento 거리, 선셋 타운, An Thoi 동, 푸꾸옥",
+      "hours": "09:00 – 23:00",
+      "summary": "아인즈엉역과 공연장 바로 옆에 위치한 5성급 레스토랑으로 특제 소렌토 해삼 전골, 꽃게 전골, 전복 짬 버섯 전골이 명물이다.",
+      "story": "선셋 타운에서 가장 활기찬 거리의 이름을 딴 소렌토 레스토랑 & 바는 클래식하고 따뜻한 공간 속에서 시원하게 펼쳐진 바다 전망과 불꽃놀이를 감상할 수 있는 5성급 다이닝이다. 진주섬 특산물과 동서양 조리 기법을 결합해 완성한 소렌토 해삼 전골, 소렌토 꽃게 전골, 전복 짬 버섯 전골, 특제 소스 랍스터가 와인·칵테일과 조화를 이룬다.",
+      "signatureDishes": [
+        "소렌토 특제 해삼 전골 & 꽃게 전골",
+        "전복 짬 버섯 전골 & 랍스터",
+        "와인·칵테일과 키스 오브 더 시 감상"
+      ],
+      "imageCredit": "Phu Quoc Trip · Sunset Town"
+    },
+    "sun-bavaria-gastropub": {
+      "name": "선 바바리아 개스트로펍 – 선셋 타운 (Sun Bavaria)",
+      "shortName": "선 바바리아 개스트로펍",
+      "zoneLabel": "바다 광장, 선셋 타운",
+      "address": "선셋 타운 해변, An Thoi 동, 푸꾸옥 남부",
+      "hours": "10:00 – 00:00",
+      "summary": "키스 브리지를 마주한 붉은 돔 지붕의 랜드마크 펍 레스토랑으로 독일식 수제 생맥주와 푸꾸옥 해산물, '심포니 오브 더 시' 디너쇼를 함께 즐긴다.",
+      "story": "선셋 타운 해변에서 선명한 붉은 아치형 지붕으로 단연 눈길을 끄는 선 바바리아 개스트로펍은 2개 층과 시원한 유리 천장 메자닌으로 이루어진 웅장한 공간을 자랑한다. 정통 바이에른 양조법으로 빚은 수제 맥주와 유럽식 요리·푸꾸옥 해산물 페어링을 맛보며 바로 앞 무대에서 펼쳐지는 '심포니 오브 더 시' 쇼의 생동감을 온전히 누릴 수 있다.",
+      "signatureDishes": [
+        "바이에른 정통 수제 생맥주",
+        "유러피안 다이닝 & 푸꾸옥 해산물",
+        "디너쇼 '심포니 오브 더 시' 관람"
+      ],
+      "imageCredit": "Sun World · Sunset Town"
+    },
+    "gion-bar-sunset-town": {
+      "name": "지온 바 – 부이펫 야시장 (Gion Bar)",
+      "shortName": "지온 바 선셋",
+      "zoneLabel": "부이펫 야시장, 선셋 타운",
+      "address": "VUI-Fest Bazaar 야시장, 선셋 타운, An Thoi 동, 푸꾸옥",
+      "hours": "16:00 – 00:00",
+      "summary": "부이펫 야시장 안에서 시원한 음료와 갈릭 감자튀김, 향긋한 양고기 구이를 곁들이며 해변 밤 음악을 즐기는 자유로운 감성 바.",
+      "story": "부이펫 야시장의 축제 같은 분위기 한가운데 자리한 지온 바는 야시장을 둘러보고 일몰을 감상한 뒤 편안히 쉬어가기 좋은 개성 있는 오픈 바이다. 시원한 주류·음료와 함께 노릇하게 구운 양고기 요리, 바삭한 갈릭 솔트 감자튀김 등 여럿이 나누기 좋은 안주 메뉴와 해변 밤 음악이 완벽한 휴식을 선물한다.",
+      "signatureDishes": [
+        "특제 양념 양고기 구이",
+        "마늘 소금 감자튀김",
+        "야시장 밤 음악과 칠링 드링크"
+      ],
+      "imageCredit": "Sun World · Sunset Town"
+    },
+    "eric-kayser-sunset-town": {
+      "name": "에릭 카이저 베이커리 – 선셋 바자르 (Eric Kayser)",
+      "shortName": "에릭 카이저 선셋",
+      "zoneLabel": "선셋 바자르, 선셋 타운",
+      "address": "Sunset Bazaar 구역, 선셋 타운, An Thoi 동, 푸꾸옥",
+      "hours": "08:00 – 22:00",
+      "summary": "진주섬에 상륙한 첫 메종 카이저 매장으로, 천연 발효 사워도우와 정통 프랑스 페이스트리, 남부 해안 애프터눈 티를 선보인다.",
+      "story": "세계적인 프랑스 베이커리 브랜드 메종 카이저의 푸꾸옥 1호점인 에릭 카이저 선셋은 선셋 바자르 거리에 파리의 정통 빵과 디저트 문화를 전한다. 바닷바람이 감도는 세련된 공간에서 버터 풍미 가득한 크루아상과 수제 타르트, 홍차·커피를 곁들이며 우아한 티타임이나 저녁 식사 후 달콤한 디저트를 즐길 수 있다.",
+      "signatureDishes": [
+        "프랑스 정통 바게트 & 크루아상",
+        "메종 카이저 수제 디저트 페이스트리",
+        "오션뷰 애프터눈 티 & 커피"
+      ],
+      "imageCredit": "Sun World · Sunset Town"
+    },
+    "tau-hu-di-tu-sunset-town": {
+      "name": "따우후 지뜨 – 부이펫 야시장 (Tau Hu Di Tu)",
+      "shortName": "따우후 지뜨",
+      "zoneLabel": "부이펫 야시장, 선셋 타운",
+      "address": "VUI-Fest Bazaar 야시장, 선셋 타운, An Thoi 동, 푸꾸옥",
+      "hours": "16:30 – 23:30",
+      "summary": "야시장 산책 중 가볍고 따뜻하게 즐기는 소박한 간식으로, 고소한 두부 푸딩과 달콤한 생강 시럽, 수제 타피오카 토핑이 어우러진다.",
+      "story": "화려하고 분주한 부이펫 야시장 안에서 따우후 지뜨는 속을 편안하게 달래주는 정겨운 베트남식 전통 디저트로 발길을 붙잡는다. 매끄럽고 따뜻한 순두부에 알싸하고 달큰한 생강 흑설탕 시럽을 붓고 직접 만든 판단 잎 펄과 젤리 토핑을 얹어내어 저녁 나들이를 기분 좋게 마무리해 준다.",
+      "signatureDishes": [
+        "따뜻한 생강 시럽 순두부 푸딩(따우후)",
+        "수제 판단 펄 따우후",
+        "야시장 가벼운 전통 디저트"
+      ],
+      "imageCredit": "편집 참고 사진 · Sun World 추천"
+    },
+    "sunset-tiger-tea-sunset-town": {
+      "name": "선셋 타이거 티 – 선셋 타운 (Sunset Tiger Tea)",
+      "shortName": "선셋 타이거 티",
+      "zoneLabel": "선셋 타운, 섬 남부",
+      "address": "선셋 타운 보행자 거리, An Thoi 동, 푸꾸옥",
+      "hours": "14:00 – 23:00",
+      "summary": "지중해풍 해안 거리를 거닐며 노을을 감상할 때 가볍게 들기 좋은 시그니처 밀크티와 열대 과일 티 전문점.",
+      "story": "선셋 타이거 티는 다채로운 색감의 선셋 타운 골목을 여유롭게 산책하며 시원한 음료를 곁들이려는 방문객을 위한 감각적인 티 하우스다. 진한 흑당 버블 밀크티부터 상큼한 열대 과일을 블렌딩한 시그니처 과일 차까지 남녀노소 부담 없이 즐길 수 있는 메뉴를 갖추고 있다.",
+      "signatureDishes": [
+        "흑당 펄 밀크티",
+        "시그니처 열대 과일 블렌딩 티",
+        "해안 거리 산책용 테이크아웃 음료"
+      ],
+      "imageCredit": "편집 참고 사진 · Sun World 추천"
+    },
+    "cafe-runam-sunset-town": {
+      "name": "카페 루남 – 선셋 타운 육각정 (Cafe RuNam)",
+      "shortName": "카페 루남",
+      "zoneLabel": "육각정 구역, 선셋 타운",
+      "address": "육각정(Nha Luc Giac), Kiss of the Sea 무대 옆, Sunset Town, An Thoi 동, 푸꾸옥",
+      "hours": "08:00 – 23:00",
+      "summary": "공연장 바로 옆 고요한 오픈 테라스에서 정통 베트남 스페셜티 커피를 마시며 키스 브리지와 일몰, 밤 불꽃놀이를 정면으로 감상한다.",
+      "story": "키스 오브 더 시 무대 옆 육각정 구역에 자리한 카페 루남은 선셋 타운의 축제 열기 속에서도 우아하고 차분한 휴식을 선사한다. 탁 트인 오션뷰 좌석에서 정성껏 내린 베트남 프리미엄 원두 커피와 애프터눈 티, 디저트를 음미하며 황혼 무렵부터 밤하늘을 수놓는 불꽃놀이까지 한자리에서 감상할 수 있다.",
+      "signatureDishes": [
+        "루남 베트남 스페셜티 커피",
+        "애프터눈 티·케이크 & 시그니처 음료",
+        "키스 브리지·불꽃놀이 정면 전망석"
+      ],
+      "imageCredit": "Sun World · Sunset Town"
+    },
+    "nha-be-thuan-kieu-2": {
+      "name": "투언끼우 2 수상 식당 – 함닌 (Thuan Kieu 2)",
+      "shortName": "투언끼우 2 수상 식당",
+      "zoneLabel": "함닌 어촌 부두",
+      "address": "함닌 어촌 부두 일대, Ham Ninh 면, 푸꾸옥",
+      "hours": "08:00 – 22:00",
+      "summary": "함닌 부두 바로 앞에 넓게 펼쳐진 유명 해상 식당으로, 수조에서 직접 고른 꽃게와 해산물을 원재료의 단맛이 살도록 정갈하게 조리한다.",
+      "story": "함닌 어촌 마을 부두 초입에 자리한 투언끼우 2 수상 식당은 시원하게 트인 동쪽 바다 전망과 정돈된 좌석 배치로 여행객들에게 높은 점수를 받는다. 어선에서 매일 직접 공수한 신선한 함닌 꽃게와 랍스터, 자연산 생선, 소라류를 불필요한 양념 없이 본연의 달큰한 맛을 살려 찜과 구이로 내어놓는다.",
+      "signatureDishes": [
+        "가두리 직선 함닌 꽃게 찜",
+        "랍스터 & 당일 조업 바다 생선",
+        "향라오 & 소금·고추 소라 구이"
+      ],
+      "imageCredit": "편집 참고 사진 · Sun Paradise Land 추천"
+    },
+    "nha-be-be-ghe-ham-ninh": {
+      "name": "베게 수상 식당 – 함닌 어촌 마을 (Be Ghe)",
+      "shortName": "베게 수상 식당",
+      "zoneLabel": "락함 마을, 함닌",
+      "address": "Rach Ham 마을, Ham Ninh 어촌 마을, Ham Ninh 면, 푸꾸옥",
+      "hours": "09:00 – 22:00",
+      "summary": "락함 일대에서 인기가 높은 합리적 가격대의 해상 식당으로 간장 찜 다금바리, 치즈 굴 구이, 성게, 짬 버섯 해산물 볶음이 돋보인다.",
+      "story": "함닌 어촌 마을 내 락함 지구에 위치한 베게 수상 식당은 친근하고 부담 없는 분위기 속에서도 다채로운 요리와 정직한 가격으로 손님들의 발길을 모은다. 살이 꽉 찬 함닌 꽃게와 게살 볶음밥뿐 아니라 부드럽고 맑은 다금바리 간장찜, 고소한 치즈 굴 구이, 갈릭 버터 부채새우, 향긋한 짬 버섯 해산물 볶음이 대표 메뉴로 꼽힌다.",
+      "signatureDishes": [
+        "간장 찜 다금바리 & 함닌 꽃게",
+        "치즈 굴 구이 & 파기름 성게",
+        "짬 버섯 해산물 볶음 & 게살 볶음밥"
+      ],
+      "imageCredit": "Sun Paradise Land · Ham Ninh Fishing Village"
+    },
+    "son-trang-quan-ham-ninh": {
+      "name": "선짱 꽌 – 함닌 어촌 마을 (Son Trang Quan)",
+      "shortName": "선짱 꽌",
+      "zoneLabel": "함닌 어촌 마을 끝자락",
+      "address": "Ham Ninh 어촌 마을 끝 구간, Ham Ninh 면, 푸꾸옥",
+      "hours": "09:00 – 22:00",
+      "summary": "함닌 어촌 끝자락의 한적한 해변 식당으로 파기름 갯가재 구이, 치즈 성게 구이, 속 채운 오징어 구이와 다금바리가 유명하다.",
+      "story": "번화한 중앙 부두보다 한층 고즈넉한 함닌 마을 끝자락에 자리한 선짱 꽌은 잔잔한 파도 소리를 들으며 여유롭게 해산물 만찬을 즐기기에 좋다. 재료의 뛰어난 선도와 합리적인 가격으로 호평받으며 파기름을 얹어 구운 갯가재, 진한 치즈 성게 구이, 속을 꽉 채운 통오징어 요리가 인기다.",
+      "signatureDishes": [
+        "파기름 직화 갯가재 구이",
+        "치즈 구이 바다 성게",
+        "속 채운 오징어 & 함닌 활 다금바리"
+      ],
+      "imageCredit": "Sun Paradise Land · Ham Ninh Fishing Village"
+    },
+    "nha-be-tinh-bien-ham-ninh": {
+      "name": "띤비엔 수상 식당 – 함닌 (Tinh Bien)",
+      "shortName": "띤비엔 수상 식당",
+      "zoneLabel": "함닌 어촌 마을",
+      "address": "Ham Ninh 어촌 마을, Ham Ninh 면, 푸꾸옥",
+      "hours": "08:30 – 22:00",
+      "summary": "바다 위에서 흔들리는 정취 속에 살이 꽉 찬 함닌 꽃게와 게, 오징어, 조개류를 본연의 단맛 그대로 맛보는 해상 식당.",
+      "story": "띤비엔 수상 식당은 함닌 어촌의 해산물을 논할 때 빠지지 않는 오랜 명소다. 해 질 녘 시원한 바닷바람이 부는 해상 뗏목 테이블 위에서 손님이 직접 고른 묵직한 함닌 꽃게와 바다게, 생오징어, 소라를 즉석 조리해 주어 해산물 특유의 맑고 달큰한 감칠맛을 온전히 느낄 수 있다.",
+      "signatureDishes": [
+        "통통한 함닌 꽃게 찜",
+        "생강 찜 바다게 & 활오징어",
+        "즉석 조리 함닌 소라·조개 요리"
+      ],
+      "imageCredit": "Sun Paradise Land · Ham Ninh Fishing Village"
+    },
+    "nha-hang-bien-xanh-ham-ninh": {
+      "name": "비엔싸인 레스토랑 – 함닌 (Bien Xanh)",
+      "shortName": "비엔싸인 레스토랑",
+      "zoneLabel": "함닌 어촌 중심가",
+      "address": "Ham Ninh 어촌 마을 중심, Ham Ninh 면, 푸꾸옥",
+      "hours": "08:00 – 22:00",
+      "summary": "함닌 중심가의 이름난 해산물 식당으로 진한 꽃게 전골과 날새기 찹스테이크, 청어 샐러드, 버섯 소스 꽃게 완자, 갈릭 갯가재가 유명하다.",
+      "story": "함닌 어촌 마을 한복판에 자리한 비엔싸인 레스토랑은 다양한 메뉴 구성과 빠른 서빙, 합리적인 가격 덕분에 단체 관광객과 가족 손님 모두에게 사랑받는다. 구수하고 진한 꽃게 전골, 라이스페이퍼와 함께 싸 먹는 청어 샐러드, 버섯 소스 꽃게 완자, 갈릭 갯가재, 파기름 키조개 구이와 짬 버섯 해산물국이 두루 뛰어난 맛을 낸다.",
+      "signatureDishes": [
+        "꽃게 전골 & 버섯 소스 꽃게 완자",
+        "날새기 볶음 & 청어 샐러드",
+        "갈릭 갯가재 & 짬 버섯 해산물국"
+      ],
+      "imageCredit": "편집 참고 사진 · Sun Paradise Land 추천"
+    },
+    "be-ha-quyen-ham-ninh": {
+      "name": "하꾸옌 수상 식당 – 함닌 (Ha Quyen)",
+      "shortName": "하꾸옌 수상 식당",
+      "zoneLabel": "함닌 어촌 마을",
+      "address": "Ham Ninh 어촌 마을, Ham Ninh 면, 푸꾸옥",
+      "hours": "08:30 – 22:00",
+      "summary": "현지 어민들이 추천하는 믿을 수 있는 수상 식당으로, 매장 아래 가두리에서 기른 활해산물을 투명하게 계량해 합리적인 가격에 제공한다.",
+      "story": "다수의 푸꾸옥 현지인과 어민이 추천하는 하꾸옌 수상 식당은 식당 아래 바다 가두리에서 직접 관리하는 활해산물과 정직한 저울 계량, 숙련된 서비스로 두터운 신뢰를 쌓았다. 헤엄치는 꽃게와 어패류를 직접 고른 뒤 찜, 숯불구이, 타마린드 소스 볶음 등 취향에 맞는 조리법을 요청해 함닌 바다의 참맛을 누릴 수 있다.",
+      "signatureDishes": [
+        "가두리 정량 계량 활해산물",
+        "함닌 꽃게 찜 & 랍스터",
+        "합리적 가격의 오징어·조개 요리"
+      ],
+      "imageCredit": "Sun Paradise Land · Ham Ninh Fishing Village"
+    },
+    "nha-hang-kim-cuong-ham-ninh": {
+      "name": "낌끄엉 레스토랑 – 함닌 (Kim Cuong)",
+      "shortName": "낌끄엉 레스토랑",
+      "zoneLabel": "락함 마을, 함닌",
+      "address": "Rach Ham 마을, Ham Ninh 어촌 마을, Ham Ninh 면, 푸꾸옥",
+      "hours": "10:00 – 22:00",
+      "summary": "락함 일대에서 빠른 음식 준비와 한결같은 해산물 선도, 정성스러운 환대로 손님들의 만족도가 높은 식당.",
+      "story": "락함 마을에 자리한 낌끄엉 레스토랑은 오랜 대기 시간 없이 신선한 함닌 해산물을 빠르게 맛보고 싶은 가족과 단체 여행객에게 알맞은 곳이다. 주문 즉시 쪄낸 함닌 꽃게와 새우·오징어 구이, 따끈한 해산물 전골이 신속히 차려지며 스태프들의 세심하고 따뜻한 응대가 더해진다.",
+      "signatureDishes": [
+        "신속 서빙 함닌 꽃게 찜",
+        "선도를 살린 해산물 구이·찜",
+        "락함 가족형 해산물 전골"
+      ],
+      "imageCredit": "Sun Paradise Land · Ham Ninh Fishing Village"
+    },
+    "long-beach-resort-restaurant": {
+      "name": "롱 비치 리조트 & 레스토랑 (Long Beach)",
+      "shortName": "롱 비치 레스토랑",
+      "zoneLabel": "쩐흥다오, 즈엉동 · 바이사오 연계 코스",
+      "address": "124 Tran Hung Dao 거리, 7구역, Duong Dong 동, 푸꾸옥",
+      "hours": "07:00 – 22:30",
+      "summary": "해변 인접 대규모 다이닝 공간에서 활새우·꽃게·굴·성게 요리와 가족·단체를 위한 해변 바비큐 파티를 즐기는 곳.",
+      "story": "즈엉동과 바이사오 일정을 잇는 여행객들이 자주 선택하는 롱 비치 리조트 & 레스토랑은 바닷가와 맞닿은 넓은 부지에 쾌적한 실내외 다이닝 구역을 갖추고 있다. 신선한 새우, 꽃게, 굴, 성게, 바다 생선을 활용한 다채로운 메뉴와 더불어 모래사장 위에서 펼쳐지는 흥겨운 야외 해변 BBQ 서비스도 인기가 높다.",
+      "signatureDishes": [
+        "해변 야외 해산물 BBQ 파티",
+        "활새우·꽃게·굴·성게 모둠 요리",
+        "단체용 해산물 그릴 & 전골"
+      ],
+      "imageCredit": "Sun World · Phu Quoc"
+    },
+    "quan-my-lan-bai-sao": {
+      "name": "꽌 미란 – 바이사오 해변 (My Lan)",
+      "shortName": "꽌 미란 바이사오",
+      "zoneLabel": "바이사오, 안터이",
+      "address": "4마을(Bai Sao), An Thoi 동, 푸꾸옥 남부",
+      "hours": "08:00 – 22:00",
+      "summary": "바이사오 파도 바로 앞 개방형 초가 정자에서 키조개 관자 구이, 상어 전골, 파기름 성게 구이와 베트남·서양 요리를 선보인다.",
+      "story": "바이사오 해변에서 해수욕과 해양 액티비티를 즐긴 여행객들이 가장 즐겨 찾는 쉼터가 꽌 미란이다. 새하얀 백사장 바로 옆 시원한 초가 정자에 앉아 바닷바람을 맞으며 쫄깃한 키조개 관자 구이, 특색 있는 상어 전골, 파기름 성게 구이와 남녀노소 모두에게 친숙한 베트남·유럽 메뉴를 한자리에서 즐길 수 있다.",
+      "signatureDishes": [
+        "키조개 관자 구이 & 상어 전골",
+        "파기름 바다 성게 구이",
+        "바이사오 해산물 & 베트남·유럽 요리"
+      ],
+      "imageCredit": "편집 참고 사진 · Sun World 추천"
+    },
+    "paradiso-bai-sao": {
+      "name": "파라디소 레스토랑 – 바이사오 (Paradiso)",
+      "shortName": "파라디소 바이사오",
+      "zoneLabel": "바이사오, 안터이",
+      "address": "4마을(Bai Sao), An Thoi 동, 푸꾸옥 남부",
+      "hours": "08:00 – 21:00",
+      "summary": "바이사오 순백의 모래사장과 야자수 아래 자리해 게살 볶음밥, 신선한 해산물과 바다를 향한 시그니처 그네 포토존으로 사랑받는 명소.",
+      "story": "고운 흰 모래와 오래된 야자수 그늘이 어우러진 바이사오 해변 바로 위에 자리한 파라디소는 여유로운 해산물 다이닝과 푸른 바다 위로 뻗은 명물 나무 그네 포토존을 동시에 갖춘 곳이다. 물놀이 후 고소하게 볶아낸 게살 볶음밥과 신선한 해산물 요리, 시원한 생 코코넛 음료를 부담 없는 가격에 즐기기 좋다.",
+      "signatureDishes": [
+        "바이사오 게살 볶음밥",
+        "신선한 해산물 & 시원한 생 코코넛",
+        "해변 나무 그네 & 야자수 포토존"
+      ],
+      "imageCredit": "편집 참고 사진 · Sun World 추천"
+    },
+    "quan-bai-sao": {
+      "name": "꽌 바이사오 – 해변 해산물 (Quan Bai Sao)",
+      "shortName": "꽌 바이사오",
+      "zoneLabel": "바이사오, 안터이",
+      "address": "Bai Sao 해변, An Thoi 동, 푸꾸옥 남부",
+      "hours": "08:00 – 21:30",
+      "summary": "바이사오 백사장 바로 앞의 넓고 쾌적한 실속형 식당으로 게살 볶음밥, 청어 샐러드, 키조개 관자 구이와 동서양 메뉴를 고루 갖춘 곳.",
+      "story": "바이사오 해변가 바로 옆에 위치한 꽌 바이사오는 합리적인 여행 예산을 중시하는 자유 여행객과 가족에게 친화적인 식당이다. 게살 볶음밥, 청어 샐러드, 키조개 관자 구이 같은 현지 인기 별미부터 베트남·유럽·러시아식 간편 요리까지 고루 갖추고 있어 에메랄드빛 바다를 바라보며 편하게 식사할 수 있다.",
+      "signatureDishes": [
+        "바이사오 게살 볶음밥 & 청어 샐러드",
+        "키조개 관자 구이",
+        "해변 앞 실속 활해산물 요리"
+      ],
+      "imageCredit": "Sun World · Bai Sao Phu Quoc"
+    },
+    "quan-ai-si-bungalow-bai-sao": {
+      "name": "아이시 방갈로 – 바이사오 (Ai Si Bungalow)",
+      "shortName": "아이시 방갈로",
+      "zoneLabel": "바이사오, 안터이",
+      "address": "Bai Sao 해변, An Thoi 동, 푸꾸옥 남부",
+      "hours": "07:30 – 21:30",
+      "summary": "바이사오 해변 인근의 고요하고 소박한 식당으로 정성스레 차려낸 베트남 전통 가정식과 부담 없는 가격이 강점이다.",
+      "story": "다국적 요리를 내세운 주변 해변 레스토랑들과 달리 아이시 방갈로는 집밥의 온기가 느껴지는 정통 베트남 요리 본연의 맛을 지켜가고 있다. 자연 친화적이고 차분한 분위기 속에서 시원한 해풍을 맞으며 정갈한 백반과 해산물 요리를 합리적인 가격에 즐길 수 있어 오전 해수욕 뒤 조용한 휴식을 취하기에 알맞다.",
+      "signatureDishes": [
+        "진주섬 베트남 전통 가정식 상차림",
+        "구수한 향토 해산물 조리",
+        "해변가 고요한 방갈로 다이닝"
+      ],
+      "imageCredit": "Sun World · Bai Sao Phu Quoc"
+    }
+  }
+}
